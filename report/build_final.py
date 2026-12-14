@@ -373,11 +373,10 @@ bullets([f"Собран и проверен весь путь данных от 
 
 # ------------------------------------------------------------------ 10
 h1("Источники и ссылки на код и данные")
-para("Код, данные и инструкция лежат в архиве Дмитриев_IoT_ML_код_и_данные.zip, который сдаётся вместе с отчётом. Исходные ряды – "
-     "data/raw/, метрики – results/, ноутбуки по разделам – notebooks/01…07, запуск – README.md и приложение Д. Внешние "
-     "наборы данных не использовались. Для просмотра без запуска те же семь ноутбуков собраны в один файл "
-     "Дмитриев_IoT_ML_все_этапы.ipynb.")
-para("Все числа в отчёте получены запуском кода из архива. Из готовых библиотек использованы scikit-learn, XGBoost, PyTorch, pandas, "
+para("Код, данные, ноутбуки и инструкция лежат в открытом репозитории: https://github.com/Ld050/microclimate-iot. Исходные ряды – "
+     "data/raw/ (описание столбцов – data/README.md), метрики – results/, выполненные ноутбуки по разделам – notebooks/01…07, "
+     "запуск – README.md и приложение Д. Внешние наборы данных не использовались.")
+para("Все числа в отчёте получены запуском кода из репозитория. Из готовых библиотек использованы scikit-learn, XGBoost, PyTorch, pandas, "
      "amqtt, paho-mqtt, cryptography и matplotlib.")
 for r_ in ["1. Sensirion. Datasheet SHT3x-DIS: Humidity and Temperature Sensor. – 2022.",
            "2. Sensirion. Datasheet SCD30: CO₂, humidity and temperature sensor module. – 2020.",
@@ -462,8 +461,8 @@ table([["№", "Проверка", "Результат", "Как ожидало�
 
 h1("Приложение Д. Инструкция запуска", numbered=False)
 para("Нужен Python 3.10 или новее. Всё работает на 127.0.0.1, Docker не нужен, интернет – только для установки пакетов. Команды "
-     "выполняются из папки Microclimate:")
-for c in ["python -m venv .venv", r".venv\Scripts\activate", "pip install -r requirements.txt",
+     "выполняются из папки репозитория:")
+for c in ["git clone https://github.com/Ld050/microclimate-iot", "cd microclimate-iot", "python -m venv .venv", r".venv\Scripts\activate", "pip install -r requirements.txt",
           "pip install torch --index-url https://download.pytorch.org/whl/cpu",
           "python src/make_security.py      # свои ключи и пароли, один раз",
           "python src/run_live.py           # живой стенд, http://127.0.0.1:8050",

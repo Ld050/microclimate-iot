@@ -317,7 +317,8 @@ for x, hd, c, it in [(0.6, "Получилось", TEAL, ["путь данных
     bx.shadow.inherit = False
     text(s, x + 0.3, 1.8, 5.3, 0.5, hd, size=24, bold=True, color=c)
     text(s, x + 0.3, 2.45, 5.3, 3.0, it, size=18, bullet=True)
-text(s, 0.6, 5.85, 12.1, 0.9, [[("Дальше: ", True), "настоящий ESP32 на неделю в аудитории, второй датчик CO₂, датчик на окне"]], size=18)
+text(s, 0.6, 5.85, 12.1, 0.9, [[("Дальше: ", True), "настоящий ESP32 на неделю в аудитории, второй датчик CO₂, датчик на окне"],
+                               [("Код и данные: ", True), "github.com/Ld050/microclimate-iot"]], size=18)
 
 OUT.parent.mkdir(exist_ok=True)
 prs.core_properties.author, prs.core_properties.title = "Дмитриев Богдан", "Микроклимат: IoT and ML, итоговый проект"
