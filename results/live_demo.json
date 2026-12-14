@@ -1,0 +1,72 @@
+{
+  "minutes": 240,
+  "lwt_s": 0.02,
+  "no_data_s": 4.46,
+  "rows": {
+    "esp32-a101-01": 240,
+    "esp32-b204-01": 99
+  },
+  "status": {
+    "esp32-a101-01": "offline",
+    "esp32-b204-01": "offline"
+  },
+  "live_error": {
+    "CO2_15": {
+      "n": 33,
+      "mae": 32.92,
+      "mae_persistence": 76.376
+    },
+    "CO2_30": {
+      "n": 30,
+      "mae": 44.075,
+      "mae_persistence": 142.487
+    },
+    "CO2_60": {
+      "n": 24,
+      "mae": 126.153,
+      "mae_persistence": 245.092
+    },
+    "T_15": {
+      "n": 33,
+      "mae": 0.041,
+      "mae_persistence": 0.071
+    },
+    "T_30": {
+      "n": 30,
+      "mae": 0.068,
+      "mae_persistence": 0.108
+    },
+    "T_60": {
+      "n": 24,
+      "mae": 0.17,
+      "mae_persistence": 0.191
+    }
+  },
+  "log": [
+    {
+      "ts": "-",
+      "node": "esp32-a101-01",
+      "text": "узел online"
+    },
+    {
+      "ts": "-",
+      "node": "esp32-b204-01",
+      "text": "узел online"
+    },
+    {
+      "ts": "09:38",
+      "node": "esp32-b204-01",
+      "text": "узел offline (Last Will)"
+    },
+    {
+      "ts": "09:38",
+      "node": "esp32-b204-01",
+      "text": "нет данных больше 5 мин"
+    },
+    {
+      "ts": "11:59",
+      "node": "esp32-a101-01",
+      "text": "узел offline (штатно)"
+    }
+  ]
+}

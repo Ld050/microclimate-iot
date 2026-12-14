@@ -1,0 +1,14 @@
+# Разграничение доступа по топикам (ACL). Имя пользователя = CN клиентского сертификата.
+# Схема топиков: building/<комната>/<узел>/{telemetry,status,cmd}
+# Если пользователя нет в списке - доступ запрещён.
+
+publish:
+  esp32-a101-01: ["building/A101/esp32-a101-01/telemetry", "building/A101/esp32-a101-01/status"]
+  esp32-b204-01: ["building/B204/esp32-b204-01/telemetry", "building/B204/esp32-b204-01/status"]
+  # ingest и dashboard только читают, публиковать им нечего
+
+subscribe:
+  esp32-a101-01: ["building/A101/esp32-a101-01/cmd"]
+  esp32-b204-01: ["building/B204/esp32-b204-01/cmd"]
+  ingest: ["building/+/+/telemetry", "building/+/+/status"]
+  dashboard: ["building/+/+/telemetry", "building/+/+/status"]

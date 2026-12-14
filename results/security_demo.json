@@ -1,0 +1,80 @@
+[
+  {
+    "test": "plain MQTT on 1883",
+    "expected": "connection refused",
+    "observed": "refused",
+    "passed": true
+  },
+  {
+    "test": "no TLS on 8883",
+    "expected": "rejected",
+    "observed": "no CONNACK (connection dropped by broker)",
+    "passed": true
+  },
+  {
+    "test": "TLS without client cert (mTLS)",
+    "expected": "rejected in TLS handshake",
+    "observed": "no CONNACK (connection dropped by broker); raw TLS: handshake failed: SSLEOFError",
+    "passed": true
+  },
+  {
+    "test": "client cert not signed by our CA",
+    "expected": "rejected",
+    "observed": "no CONNACK (connection dropped by broker); raw TLS: handshake failed: SSLEOFError",
+    "passed": true
+  },
+  {
+    "test": "valid cert, wrong password",
+    "expected": "CONNACK not authorized",
+    "observed": "CONNACK refused: Not authorized",
+    "passed": true
+  },
+  {
+    "test": "valid cert + password",
+    "expected": "connected",
+    "observed": "connected; raw TLS: handshake ok (TLSv1.2)",
+    "passed": true
+  },
+  {
+    "test": "cert of A101 + login of B204",
+    "expected": "CONNACK not authorized",
+    "observed": "CONNACK refused: Not authorized",
+    "passed": true
+  },
+  {
+    "test": "same attack reusing B204 session",
+    "expected": "CONNACK not authorized",
+    "observed": "CONNACK refused: Not authorized",
+    "passed": true
+  },
+  {
+    "test": "client checks broker hostname",
+    "expected": "verification fails for wrong name",
+    "observed": "SSLCertVerificationError: Hostname mismatch, certificate is not valid for 'evil.example.com'.",
+    "passed": true
+  },
+  {
+    "test": "node publishes to its own topic",
+    "expected": "delivered",
+    "observed": "delivered",
+    "passed": true
+  },
+  {
+    "test": "node A101 spoofs node B204 topic",
+    "expected": "dropped by ACL",
+    "observed": "dropped",
+    "passed": true
+  },
+  {
+    "test": "dashboard subscribes to telemetry",
+    "expected": "granted",
+    "observed": "['Granted QoS 1']",
+    "passed": true
+  },
+  {
+    "test": "dashboard subscribes to cmd topics",
+    "expected": "SUBACK failure (0x80)",
+    "observed": "['Unspecified error']",
+    "passed": true
+  }
+]

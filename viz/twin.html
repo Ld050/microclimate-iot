@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цифровой двойник A101</title>
+<style>
+:root {
+  --bg: #f4f3ef; --surface: #fcfcfb; --surface-2: #f0efec; --line: #dedcd5; --grid: #e9e8e3;
+  --text: #0b0b0b; --text-2: #52514e; --muted: #8a8985;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s7: #6250d6;
+  --good: #0ca30c; --warning: #c98500; --serious: #ec835a; --critical: #d03b3b;
+  --floor: #ffffff; --seat: #e4e2dc; --person: #2a78d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121211; --surface: #1a1a19; --surface-2: #232321; --line: #383835; --grid: #2a2a28;
+    --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e88;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s7: #9085e9;
+    --floor: #22221f; --seat: #34342f; --person: #5598e7;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121211; --surface: #1a1a19; --surface-2: #232321; --line: #383835; --grid: #2a2a28;
+  --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e88;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s7: #9085e9;
+  --floor: #22221f; --seat: #34342f; --person: #5598e7;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); background: var(--surface); position: sticky; top: 0; z-index: 5; }
+h1 { font-size: 17px; margin: 0; font-weight: 650; }
+.clock { font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 600; }
+.sub { color: var(--text-2); font-size: 12.5px; }
+.group { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+button, select { font: inherit; font-size: 13px; color: var(--text); background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; cursor: pointer; }
+button:hover { border-color: var(--muted); }
+button.on { background: var(--s1); color: #fff; border-color: var(--s1); }
+button.warn.on { background: var(--critical); border-color: var(--critical); }
+main { display: grid; grid-template-columns: minmax(320px, 440px) 1fr; gap: 16px; padding: 16px; max-width: 1500px; margin: 0 auto; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-2); margin: 0 0 8px; font-weight: 600; }
+.col { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+svg { width: 100%; height: auto; display: block; }
+.ctl-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.ctl-row label { color: var(--text-2); font-size: 12.5px; min-width: 92px; }
+input[type=range] { flex: 1; min-width: 120px; accent-color: var(--s1); }
+.val { font-variant-numeric: tabular-nums; min-width: 56px; text-align: right; font-size: 13px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.tile .k { color: var(--text-2); font-size: 12px; }
+.tile .v { font-size: 21px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .d { color: var(--muted); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.chart-wrap { position: relative; }
+canvas { width: 100%; height: 170px; display: block; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--text-2); margin-bottom: 2px; }
+.legend i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; vertical-align: middle; margin-right: 5px; }
+.legend i.dash { border-top-style: dashed; }
+.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font-size: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.12); display: none; white-space: nowrap; font-variant-numeric: tabular-nums; z-index: 3; }
+.alerts { list-style: none; margin: 0; padding: 0; max-height: 190px; overflow: auto; font-size: 12.5px; }
+.alerts li { padding: 4px 0; border-bottom: 1px solid var(--grid); display: flex; gap: 8px; align-items: baseline; }
+.sev { font-size: 11px; font-weight: 650; padding: 1px 6px; border-radius: 5px; color: #fff; white-space: nowrap; }
+.sev.info { background: var(--muted); } .sev.warning { background: var(--warning); } .sev.critical { background: var(--critical); }
+.closed { opacity: .55; }
+pre.log { margin: 0; font-size: 11.5px; line-height: 1.35; max-height: 170px; overflow: auto; color: var(--text-2); white-space: pre-wrap; word-break: break-all; }
+.why { font-size: 12.5px; color: var(--text-2); min-height: 2.6em; }
+.badge { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--text-2); }
+.badge.ok { color: var(--good); border-color: var(--good); }
+.badge.bad { color: var(--critical); border-color: var(--critical); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 1200px) { .two { grid-template-columns: 1fr; } }
+footer { color: var(--muted); font-size: 12px; padding: 0 16px 20px; max-width: 1500px; margin: 0 auto; }
+.room-cap { font-size: 12px; color: var(--text-2); margin-top: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Цифровой двойник аудитории A101</h1>
+    <div class="sub">модель помещения из <code>src/room_sim.py</code>, прогноз CO2 - XGBoost из этапа 3</div>
+  </div>
+  <div class="clock" id="clock">-</div>
+  <div class="group" id="speed">
+    <span class="sub">скорость:</span>
+    <button data-s="0">пауза</button>
+    <button data-s="1">1 мин/с</button>
+    <button data-s="10" class="on">10</button>
+    <button data-s="60">60</button>
+    <button data-s="240">240</button>
+  </div>
+  <div class="group">
+    <span class="sub">управление:</span>
+    <select id="strategy">
+      <option value="legacy">как сейчас (расписание)</option>
+      <option value="threshold">пороговое правило</option>
+      <option value="pid">PID</option>
+      <option value="mpc" selected>MPC на прогнозе</option>
+    </select>
+  </div>
+  <span class="badge" id="selftest">модель: проверка...</span>
+  <button id="theme" title="светлая/тёмная тема">тема</button>
+</header>
+
+<main>
+  <div class="col">
+    <div class="card">
+      <h2>Аудитория (вид сверху, 12 x 8 м)</h2>
+      <svg id="room" viewBox="0 0 480 340" role="img" aria-label="план аудитории"></svg>
+      <div class="room-cap">Нажмите на окно, чтобы открыть или закрыть его. Цвет пола - уровень CO2.</div>
+    </div>
+
+    <div class="card">
+      <h2>Люди</h2>
+      <div class="ctl-row">
+        <button id="auto" class="on">по расписанию пар</button>
+        <button data-p="10">+10 человек</button>
+        <button data-p="1">+1</button>
+        <button data-p="-10">-10</button>
+        <button data-p="out">все вышли</button>
+      </div>
+      <div class="sub" id="nextClass">-</div>
+    </div>
+
+    <div class="card">
+      <h2>Условия</h2>
+      <div class="ctl-row"><label for="tout">улица, °C</label><input type="range" id="tout" min="-30" max="10" step="1" value="-10"><span class="val" id="toutV"></span></div>
+      <div class="ctl-row"><label for="lim">лимит CO2</label><input type="range" id="lim" min="800" max="1400" step="50" value="1000"><span class="val" id="limV"></span></div>
+      <div class="sub">Лимит CO2 - это и граница комфорта в счётчике, и цель для регуляторов (порог = лимит - 100, PID = лимит - 150).</div>
+    </div>
+
+    <div class="card">
+      <h2>Неисправности и связь</h2>
+      <div class="ctl-row"><label>датчик CO2</label>
+        <button class="warn" data-f="co2:stuck">залипание</button>
+        <button class="warn" data-f="co2:drift">дрейф</button>
+        <button class="warn" data-f="co2:bias">смещение +200</button>
+        <button data-f="co2:spike">всплеск</button>
+      </div>
+      <div class="ctl-row"><label>датчик T</label>
+        <button class="warn" data-f="t:stuck">залипание</button>
+        <button class="warn" data-f="t:bias">смещение +2 °C</button>
+        <button data-f="t:spike">всплеск</button>
+      </div>
+      <div class="ctl-row"><label>узел</label>
+        <button class="warn" id="wifi">обрыв Wi-Fi</button>
+        <button class="warn" id="power">выключить узел</button>
+        <button id="repair">починить всё</button>
+      </div>
+      <div class="sub" id="nodeState">-</div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="tiles" id="tiles"></div>
+
+    <div class="card">
+      <h2>CO2, ppm</h2>
+      <div class="legend"><span><i style="border-color:var(--muted)"></i>на самом деле</span><span><i style="border-color:var(--s1)"></i>датчик (что видит сервер)</span><span><i class="dash" style="border-color:var(--s2)"></i>прогноз XGBoost на +30 мин</span><span><i class="dash" style="border-color:var(--critical)"></i>лимит</span></div>
+      <div class="chart-wrap"><canvas id="cCO2"></canvas><div class="tip"></div></div>
+    </div>
+    <div class="two">
+      <div class="card">
+        <h2>Температура, °C</h2>
+        <div class="legend"><span><i style="border-color:var(--muted)"></i>на самом деле</span><span><i style="border-color:var(--s1)"></i>датчик</span><span><i class="dash" style="border-color:var(--s3)"></i>границы 20-24</span></div>
+        <div class="chart-wrap"><canvas id="cT"></canvas><div class="tip"></div></div>
+      </div>
+      <div class="card">
+        <h2>Управление, %</h2>
+        <div class="legend"><span><i style="border-color:var(--s3)"></i>вентиляция</span><span><i style="border-color:var(--s2)"></i>отопление</span></div>
+        <div class="chart-wrap"><canvas id="cU"></canvas><div class="tip"></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Почему регулятор так решил</h2>
+      <div class="why" id="why">-</div>
+    </div>
+
+    <div class="two">
+      <div class="card">
+        <h2>Оповещения</h2>
+        <ul class="alerts" id="alerts"><li class="sub">пока тихо</li></ul>
+      </div>
+      <div class="card">
+        <h2>MQTT: building/A101/esp32-a101-01/telemetry</h2>
+        <pre class="log" id="log"></pre>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  Это синтетическая среда: люди, погода и неисправности моделируются. Физика помещения, модель датчиков, стратегии
+  управления и правила оповещений - те же, что в ноутбуках 01-05 (перенесены в JavaScript). Прогноз CO2 - выгруженные деревья
+  XGBoost (<code>viz/model_co2_h30.js</code>); при загрузке страница сверяет свой прогноз с Python на 20 тестовых строках.
+  Прогноз температуры в двойнике не используется: MPC оценивает тепло по факту (наблюдатель).
+</footer>
+
+<script src="model_co2_h30.js"></script>
+<script>
+"use strict";
+// ============================================================ параметры (как ROOMS["A101"] в room_sim.py)
+const P = { V: 336, C_air: 2.0e6, C_mass: 2.5e7, H_am: 800, H_win: 60, H_wall: 45, q_inf: 0.019, q_vent_max: 0.32,
+  q_window: 0.15, hr_eff: 0.5, P_heat_max: 10000, fan_kw_max: 0.5, co2_gen: 5.2e-6, heat_person: 75,
+  moist_person: 50 / 3600, moist_buffer: 3.0, co2_out: 420, solar_peak: 1500, capacity: 40 };
+const RHO_CP = 1.2 * 1005;
+const SLOTS = [[8,30,9,50],[10,0,11,20],[11,30,12,50],[13,40,15,0],[15,10,16,30],[16,40,18,0]];
+const SLOT_STARTS = SLOTS.map(s => s[0] * 60 + s[1]);
+const START = Date.UTC(2026, 1, 22, 0, 0);       // воскресенье 22.02.2026, прогрев до понедельника
+const WARM_TO = Date.UTC(2026, 1, 23, 7, 0);
+const MIN = 60000;
+
+// ============================================================ случайность (фиксированное зерно)
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const rnd = mulberry32(2026);
+function randn() { let u = 0, v = 0; while (u === 0) u = rnd(); while (v === 0) v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+const randint = (a, b) => a + Math.floor(rnd() * (b - a + 1));
+function binom(n, p) { let k = 0; for (let i = 0; i < n; i++) if (rnd() < p) k++; return k; }
+const clip = (x, a, b) => Math.max(a, Math.min(b, x));
+
+// ============================================================ психрометрия
+function satAbs(T) { const e = 6.112 * Math.exp(17.62 * T / (243.12 + T)); return 216.7 * e / (T + 273.15); }
+const rhFromW = (w, T) => clip(100 * w / satAbs(T), 0, 100);
+
+// ============================================================ время
+const dt = t => new Date(t);
+const dow = t => (dt(t).getUTCDay() + 6) % 7;        // 0 = понедельник, как в pandas
+const hourF = t => dt(t).getUTCHours() + dt(t).getUTCMinutes() / 60;
+const minOfDay = t => dt(t).getUTCHours() * 60 + dt(t).getUTCMinutes();
+const DAYS = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
+const pad = x => String(x).padStart(2, "0");
+const fmtHM = t => `${pad(dt(t).getUTCHours())}:${pad(dt(t).getUTCMinutes())}`;
+const fmtFull = t => `${DAYS[dow(t)]} ${pad(dt(t).getUTCDate())}.${pad(dt(t).getUTCMonth() + 1)} ${fmtHM(t)}`;
+function scheduleOccupied(t) { const h = hourF(t), d = dow(t); return (d < 5 && h >= 6.5 && h < 18.5) || (d === 5 && h >= 7.5 && h < 14); }
+function baselineVent(t) { const h = hourF(t); return (dow(t) < 5 && h >= 8 && h < 18) ? 0.5 : 0; }
+
+// ============================================================ состояние мира
+const S = {
+  t: START, room: { Ta: 20.5, Tm: 20.0, C: 450, w: 3.5 },
+  people: [], auto: true, window: false, toutBase: -10, co2Limit: 1000,
+  cloud: 0.6, synT: 0, strategy: "mpc", u: [0.5, 0], speed: 10,
+  sensor: { co2Lag: 450, seq: 0, faults: {}, wifi: true, power: true, buffer: [] },
+  server: { hist: [], lastRx: null, pi: null, why: "", fc: [], safe: false },
+  energy: { day: 0, total: 0 }, disc: { day: 0, total: 0, dayKey: null },
+  alerts: [], alertState: {}, log: [],
+};
+const timetable = {};
+for (let d = 0; d < 6; d++) for (let k = 0; k < SLOTS.length; k++) {
+  let p = d < 5 ? 0.72 : (k < 3 ? 0.35 : 0); if (d < 5 && k === 5) p = 0.4;
+  if (rnd() < p) timetable[d + ":" + k] = randint(Math.round(0.3 * P.capacity), Math.round(0.95 * P.capacity));
+}
+let plannedDay = null;
+function planDay(t) {      // как make_occupancy: люди приходят и уходят по одному
+  const day0 = t - minOfDay(t) * MIN, d = dow(t);
+  for (let k = 0; k < SLOTS.length; k++) {
+    const size = timetable[d + ":" + k]; if (!size || rnd() < 0.07) continue;
+    const st = day0 + SLOT_STARTS[k] * MIN, en = day0 + (SLOTS[k][2] * 60 + SLOTS[k][3]) * MIN;
+    for (let i = 0, n = binom(size, 0.85); i < n; i++) S.people.push({ a: st + randint(-10, 5) * MIN, b: en + randint(-3, 3) * MIN, auto: true });
+  }
+  if (d < 5 && rnd() < 0.3) { const st = day0 + (18 * 60 + 30) * MIN, n = randint(16, 40);
+    for (let i = 0; i < n; i++) S.people.push({ a: st + randint(-10, 5) * MIN, b: st + 120 * MIN + randint(-3, 3) * MIN, auto: true, ev: true }); }
+  S.cloud = 0.15 + 0.85 * rnd();
+}
+const nPeople = t => S.people.reduce((s, p) => s + (p.a <= t && t < p.b ? 1 : 0), 0);
+
+// ============================================================ погода
+function weather(t) {
+  S.synT = Math.exp(-1 / 4320) * S.synT + randn() * 4.5 * Math.sqrt(1 - Math.exp(-2 / 4320));
+  const h = hourF(t);
+  const T_out = S.toutBase + 4 * Math.cos(2 * Math.PI * (h - 15) / 24) + S.synT;
+  const rh = clip(82 - 8 * Math.cos(2 * Math.PI * (h - 15) / 24), 45, 98);
+  let sun = Math.sin(Math.PI * (h - 8.6) / (17.4 - 8.6)); if (h < 8.6 || h > 17.4) sun = 0;
+  return { T_out, w_out: rh / 100 * satAbs(T_out), solar: Math.max(0, sun) * S.cloud * P.solar_peak };
+}
+
+// ============================================================ один шаг физики (= room_sim.step)
+function step(s, dts, wx, N, uv, uh, win) {
+  const qv = P.q_vent_max * uv, qn = P.q_inf + (win ? P.q_window : 0), Ph = P.P_heat_max * uh, To = wx.T_out;
+  const Qa = P.H_am * (s.Tm - s.Ta) + P.H_win * (To - s.Ta) + RHO_CP * qn * (To - s.Ta)
+    + RHO_CP * qv * (1 - P.hr_eff) * (To - s.Ta) + Ph + P.heat_person * N + 0.6 * wx.solar;
+  const Qm = P.H_am * (s.Ta - s.Tm) + P.H_wall * (To - s.Tm) + 0.4 * wx.solar;
+  const qt = qv + qn;
+  const dC = (N * P.co2_gen * 1e6 + qt * (P.co2_out - s.C)) / P.V;
+  const dw = (N * P.moist_person + qt * (wx.w_out - s.w)) / (P.V * P.moist_buffer);
+  return { Ta: s.Ta + dts * Qa / P.C_air, Tm: s.Tm + dts * Qm / P.C_mass, C: s.C + dts * dC, w: Math.max(0.5, s.w + dts * dw) };
+}
+const energyKwh = (uh, uv, dts) => P.P_heat_max * uh * dts / 3.6e6 + P.fan_kw_max * uv ** 3 * dts / 3600;
+
+// ============================================================ узел ESP32: датчики + неисправности
+function measure(t, N) {
+  const s = S.room, sn = S.sensor, f = sn.faults;
+  sn.co2Lag += (1 - Math.exp(-60 / 90)) * (s.C - sn.co2Lag);
+  const reads = [0, 1, 2].map(() => sn.co2Lag + randn() * (8 + 0.01 * sn.co2Lag)).sort((a, b) => a - b);
+  let co2 = reads[1], T = s.Ta + 0.05 + 0.05 * randn();
+  const m = { ts: t, temp2_c: +(s.Ta + 0.9 + 0.15 * randn()).toFixed(2),
+    rh_pct: +clip(rhFromW(s.w, s.Ta) + 0.8 + 0.5 * randn(), 0, 100).toFixed(1),
+    pir: (N > 0 && rnd() < 1 - Math.exp(-0.9 * N)) || rnd() < 0.003 ? 1 : 0 };
+  if (f["co2:stuck"]) co2 = f["co2:stuck"].v ?? (f["co2:stuck"].v = co2);
+  if (f["co2:drift"]) co2 += 1.0 * (t - f["co2:drift"].since) / MIN;          // +1 ppm в минуту
+  if (f["co2:bias"]) co2 += 200;
+  if (f["co2:spike"]) { co2 += 900; delete f["co2:spike"]; }
+  if (f["t:stuck"]) T = f["t:stuck"].v ?? (f["t:stuck"].v = T);
+  if (f["t:bias"]) T += 2.0;
+  if (f["t:spike"]) { T += 6; delete f["t:spike"]; }
+  m.co2_ppm = Math.round(Math.max(0, co2)); m.temp_c = +T.toFixed(2);
+  m.seq = ++sn.seq; m.edge_co2_alarm = m.co2_ppm > 1500;
+  return m;
+}
+
+// ============================================================ сервер: приём, история, 5-мин окна
+function receive(m, late) {
+  const H = S.server.hist;
+  const i = Math.round((m.ts - START) / MIN);
+  H[i] = m; S.server.lastRx = Math.max(S.server.lastRx ?? 0, m.ts);
+  S.log.unshift({ m, late }); if (S.log.length > 6) S.log.pop();
+}
+function bucket(k) {        // k-й 5-минутный интервал от START: средние по пришедшим минутам
+  const H = S.server.hist, out = { T: 0, CO2: 0, RH: 0, pir: 0, n: 0 };
+  for (let j = 0; j < 5; j++) { const m = H[k * 5 + j]; if (!m) continue;
+    out.T += m.temp_c; out.CO2 += m.co2_ppm; out.RH += m.rh_pct; out.pir += m.pir; out.n++; }
+  if (out.n < 3) return null;
+  for (const key of ["T", "CO2", "RH", "pir"]) out[key] /= out.n;
+  return out;
+}
+
+// ============================================================ признаки как в prep.make_features (последний закрытый интервал)
+const toutHist = [];   // уличная температура по минутам (с погодного сервиса)
+function features(kLast) {
+  const b = []; for (let k = kLast - 25; k <= kLast; k++) { const x = bucket(k); if (!x) return null; b.push(x); }
+  let to = 0; for (let j = 0; j < 5; j++) to += toutHist[kLast * 5 + j] ?? toutHist[toutHist.length - 1];
+  return featuresFromBuckets(b, START + kLast * 5 * MIN, to / 5);
+}
+function featuresFromBuckets(b, t0, tOut) {
+  const f = {}, L = [1, 2, 3, 6, 12], last = 25;
+  for (const [key, sh] of [["T", "T"], ["CO2", "CO2"], ["RH", "RH"]]) {
+    const v = b.map(x => x[key]);
+    f[sh] = v[last]; for (const l of L) f[`${sh}_lag${l}`] = v[last - l];
+    f[`${sh}_d1`] = v[last] - v[last - 1]; f[`${sh}_d3`] = v[last] - v[last - 3];
+    const w = v.slice(last - 11), mu = w.reduce((a, c) => a + c, 0) / 12;
+    f[`${sh}_mean12`] = mu; f[`${sh}_std12`] = Math.sqrt(w.reduce((a, c) => a + (c - mu) ** 2, 0) / 11);
+  }
+  const pir = b.map(x => x.pir);
+  f.pir = pir[last]; f.pir_mean6 = pir.slice(last - 5).reduce((a, c) => a + c, 0) / 6;
+  f.pir_mean12 = pir.slice(last - 11).reduce((a, c) => a + c, 0) / 12;
+  const h = hourF(t0), m = minOfDay(t0);
+  f.hour_sin = Math.sin(2 * Math.PI * h / 24); f.hour_cos = Math.cos(2 * Math.PI * h / 24);
+  f.dow = dow(t0); f.weekend = f.dow >= 5 ? 1 : 0;
+  let best = 10000; for (const s of SLOT_STARTS) if (s - m >= 0) best = Math.min(best, s - m);
+  f.min_to_slot = Math.min(best, 240);
+  f.T_out = tOut;
+  return window.CO2_MODEL.features.map(n => f[n]);
+}
+function xgbPredict(x) {
+  const M = window.CO2_MODEL; let s = M.base;
+  for (const tr of M.trees) { let i = 0;
+    while (tr.f[i] >= 0) { const v = x[tr.f[i]]; i = Number.isNaN(v) ? tr.m[i] : (Math.fround(v) < Math.fround(tr.t[i]) ? tr.y[i] : tr.n[i]); }
+    s += tr.t[i]; }
+  return s;
+}
+
+// ============================================================ стратегии управления (как src/hvac.py)
+function PI(kp, tiMin, sign) { return { kp, ti: tiMin * 60, sign, i: 0 }; }
+function piStep(c, sp, y, dts = 60) {
+  const e = c.sign * (sp - y), u = c.kp * e + c.i;
+  if ((u > 0 && u < 1) || (u <= 0 && e > 0) || (u >= 1 && e < 0)) c.i += c.kp * e * dts / c.ti;
+  return clip(c.kp * e + c.i, 0, 1);
+}
+const levels = [0, 0.25, 0.5, 0.75, 1];
+function comfortMode(t) {
+  if (scheduleOccupied(t)) return true;
+  let s = 0; for (let j = 0; j < 15; j++) { const m = S.server.hist[Math.round((t - START) / MIN) - j]; if (m) s += m.pir; }
+  return s >= 2;
+}
+let thrState = { heat: 0, vent: 0 };
+function control(t, wx) {
+  const srv = S.server, last = srv.hist[Math.round((t - START) / MIN)];
+  const age = srv.lastRx == null ? Infinity : (t - srv.lastRx) / MIN;
+  const legacyU = Tm => [clip(((scheduleOccupied(t) ? 21 : 17) + 1 - Tm) / 2, 0, 1), baselineVent(t)];
+  if (S.strategy === "legacy") { srv.safe = false; srv.why = "Термостаты на радиаторах (уставка 21 °C днём, 17 ночью), вентиляция 50 % по расписанию 08-18 - без учёта людей."; return legacyU(S.room.Ta); }
+  if (age > 5 || !last) {
+    srv.safe = true;
+    srv.why = `Нет свежих данных от узла ${isFinite(age) ? Math.round(age) + " мин" : ""} - безопасный режим: термостаты радиаторов и вентиляция по расписанию.`;
+    return legacyU(S.room.Ta);
+  }
+  srv.safe = false;
+  const comfort = comfortMode(t), sp = comfort ? 21 : 17, T = last.temp_c, C = last.co2_ppm;
+  if (S.strategy === "threshold") {
+    const on = S.co2Limit - 100;
+    if (T < sp - 0.5) thrState.heat = 1; else if (T > sp + 0.5) thrState.heat = 0;
+    if (C > on) thrState.vent = 1; else if (C < on - 200) thrState.vent = 0;
+    srv.why = `Порог: отопление ${thrState.heat ? "вкл" : "выкл"} (T ${T.toFixed(1)} при уставке ${sp}±0.5), вентиляция ${thrState.vent ? "100 %" : "выкл"} (CO2 ${C} при пороге ${on}, выкл ниже ${on - 200}).`;
+    return [thrState.heat, thrState.vent];
+  }
+  if (S.strategy === "pid") {
+    if (!srv.pi) srv.pi = { t: PI(0.6, 40, 1), c: PI(1 / 300, 20, -1) };
+    const target = S.co2Limit - 150;
+    const u = [piStep(srv.pi.t, sp, T), piStep(srv.pi.c, target, C)];
+    srv.why = `PID: T ${T.toFixed(1)} -> уставка ${sp} °C, отопление ${Math.round(100 * u[0])} %; CO2 ${C} -> уставка ${target} ppm, вентиляция ${Math.round(100 * u[1])} %.`;
+    return u;
+  }
+  // ---------------- MPC: решение раз в 5 минут
+  if (minOfDay(t) % 5 !== 0) return S.u;
+  const k = Math.round((t - START) / MIN / 5) - 1, b0 = bucket(k), b1 = bucket(k - 1);
+  if (!b0 || !b1) { srv.why = "MPC: мало истории, режим как в расписании."; return legacyU(S.room.Ta); }
+  const H = 1800, CEFF = 3.0e6, co = P.co2_out, c0 = b0.CO2, t0 = b0.T;
+  const x = features(k); let fc = null, Gml = 0;
+  if (x && !x.some(v => v == null || Number.isNaN(v))) {
+    fc = c0 + xgbPredict(x);
+    srv.fc.push({ t: START + (k * 5 + 30 + 2.5) * MIN, v: fc, made: t });
+    const qb = P.q_inf + P.q_vent_max * baselineVent(t), eb = Math.exp(-qb / P.V * H);
+    Gml = Math.max(0, qb * ((fc - c0 * eb) / (1 - eb) - co));
+  }
+  const qNow = P.q_inf + P.q_vent_max * S.u[1];
+  const Gobs = Math.max(0, P.V * (c0 - b1.CO2) / 300 + qNow * (c0 - co));
+  const G = Math.max(Gml, Gobs), people = G / (P.co2_gen * 1e6);
+  const ventLoss = uv => RHO_CP * P.q_vent_max * uv * (1 - P.hr_eff) * (t0 - wx.T_out);
+  const Qd = CEFF * (t0 - b1.T) / 300 - P.P_heat_max * S.u[0] + ventLoss(S.u[1]);
+  const peopleExpected = people > 0.5 || b0.pir > 0, target = S.co2Limit - 100, w = 10;
+  let best = Infinity, bu = S.u, bc = 0, bt = 0;
+  for (const uv of levels) {
+    const q = P.q_inf + P.q_vent_max * uv, e = Math.exp(-q / P.V * H);
+    const c30 = (co + G / q) + (c0 - co - G / q) * e;
+    for (const uh of levels) {
+      const t30 = t0 + (Qd + P.P_heat_max * uh - ventLoss(uv)) * H / CEFF;
+      const lo = comfort ? sp - 0.5 : 16.5;
+      const tp = Math.max(0, lo - t30) ** 2 + Math.max(0, t30 - 23.5) ** 2;
+      const cp = peopleExpected ? (Math.max(0, c30 - target) / 100) ** 2 : 0;
+      const J = energyKwh(uh, uv, H) + w * (4 * tp + cp);
+      if (J < best) { best = J; bu = [uh, uv]; bc = c30; bt = t30; }
+    }
+  }
+  srv.why = `MPC (${fmtHM(t)}): XGBoost даёт CO2 через 30 мин ${fc ? Math.round(fc) + " ppm" : "- (нет истории)"}; ` +
+    `выделение CO2 ≈ ${people.toFixed(0)} чел. (${Gml >= Gobs ? "по прогнозу" : "по факту за 5 мин"}). ` +
+    `Перебрал 25 режимов, выбрал вентиляцию ${Math.round(bu[1] * 100)} % и отопление ${Math.round(bu[0] * 100)} %: ` +
+    `ожидается CO2 ${Math.round(bc)} ppm (цель ${target}) и T ${bt.toFixed(1)} °C.`;
+  return bu;
+}
+
+// ============================================================ правила неисправностей и оповещения (как этап 4)
+const HOLD = { data_loss: 5, range: 2, flatline: 1, cross_sensor: 20, co2_no_people: 5, spike: 1 };
+const SEV = { data_loss: "warning", range: "critical", flatline: "warning", cross_sensor: "warning", co2_no_people: "warning", spike: "info" };
+const TEXT = { data_loss: "нет данных от узла", range: "значение вне физического диапазона", flatline: "значение не меняется 15 мин (залипание)",
+  cross_sensor: "SHT31 и термометр SCD30 расходятся > 0.8 °C", co2_no_people: "CO2 растёт, а движения нет (дрейф/смещение?)", spike: "скачок за минуту (всплеск)" };
+function rules(t) {
+  const H = S.server.hist, i = Math.round((t - START) / MIN), m = H[i], p = H[i - 1];
+  const r = {};
+  r.data_loss = !m && !p;
+  if (m) {
+    r.range = m.co2_ppm < 350 || m.co2_ppm > 5000 || m.temp_c < 5 || m.temp_c > 35;
+    r.spike = !!p && (Math.abs(m.co2_ppm - p.co2_ppm) > 250 || Math.abs(m.temp_c - p.temp_c) > 1);
+    let same = true, sameT = true, cnt = 0;
+    for (let j = 1; j < 15; j++) { const q = H[i - j]; if (!q) { same = sameT = false; break; } cnt++;
+      if (q.co2_ppm !== m.co2_ppm) same = false; if (q.temp_c !== m.temp_c) sameT = false; }
+    r.flatline = cnt === 14 && (same || sameT);
+    let cross = 0; for (let j = 0; j < 10; j++) { const q = H[i - j]; if (q && Math.abs(q.temp_c - (q.temp2_c - 0.9)) > 0.8) cross++; }
+    r.cross_sensor = cross === 10;
+    const q15 = H[i - 15]; let pirSum = 0; for (let j = 0; j < 15; j++) pirSum += H[i - j]?.pir ?? 0;
+    r.co2_no_people = !!q15 && m.co2_ppm - q15.co2_ppm > 150 && pirSum === 0;
+  }
+  for (const [cause, on] of Object.entries(r)) {
+    const st = S.alertState[cause] ??= { run: 0, normal: 0, open: null };
+    st.run = on ? st.run + 1 : 0; st.normal = on ? 0 : st.normal + 1;
+    if (!st.open && st.run >= HOLD[cause]) {
+      if (cause === "spike") { st.spikes = (st.spikes || []).filter(x => t - x < 60 * MIN); st.spikes.push(t);
+        if (st.spikes.length < 3) { addAlert({ cause, sev: "info", opened: t, closed: t, text: TEXT[cause] + " - только в журнал" }); continue; } }
+      st.open = { cause, sev: SEV[cause], opened: t, closed: null, text: TEXT[cause] }; addAlert(st.open);
+    }
+    if (st.open && cause === "data_loss" && st.run >= 30) st.open.sev = "critical";
+    if (st.open && st.normal >= 15) { st.open.closed = t; st.open = null; }
+  }
+}
+function addAlert(a) { S.alerts.unshift(a); if (S.alerts.length > 40) S.alerts.pop(); }
+
+// ============================================================ один шаг мира
+const rec = [];   // история правды для графиков
+function tick() {
+  const t = S.t;
+  const dayKey = Math.floor((t - START) / 86400000);
+  if (plannedDay !== dayKey) { plannedDay = dayKey; if (S.auto) planDay(t); S.energy.day = 0; S.disc.day = 0; }
+  S.people = S.people.filter(p => p.b > t - 5 * MIN);
+  const N = nPeople(t), wx = weather(t);
+  toutHist[Math.round((t - START) / MIN)] = wx.T_out;
+
+  // узел измеряет и отправляет
+  const sn = S.sensor;
+  if (sn.power) {
+    const m = measure(t, N);
+    if (sn.wifi) { while (sn.buffer.length) receive(sn.buffer.shift(), true); receive(m, false); }
+    else { sn.buffer.push(m); if (sn.buffer.length > 2000) sn.buffer.shift(); }
+  }
+  rules(t);
+  const u = control(t, wx); S.u = u;
+  const e = energyKwh(u[0], u[1], 60); S.energy.day += e; S.energy.total += e;
+  if (N > 0 && (S.room.Ta < 20 || S.room.Ta > 24 || S.room.C > S.co2Limit)) { S.disc.day += 1; S.disc.total += 1; }
+  rec.push({ t, Ta: S.room.Ta, C: S.room.C, N, uh: u[0], uv: u[1] });
+  if (rec.length > 3 * 1440) rec.shift();
+  S.room = step(S.room, 60, wx, N, u[1], u[0], S.window);
+  S.wx = wx; S.N = N;
+  S.t += MIN;
+}
+
+// ============================================================ отрисовка: план аудитории
+const svg = document.getElementById("room");
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs, parent = svg) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+let roomEls;
+function buildRoom() {
+  svg.innerHTML = "";
+  const g = {};
+  g.floor = el("rect", { x: 20, y: 30, width: 440, height: 280, rx: 6, fill: "var(--floor)", stroke: "var(--muted)", "stroke-width": 3 });
+  g.tint = el("rect", { x: 21.5, y: 31.5, width: 437, height: 277, rx: 5, fill: "#1baf7a", opacity: 0 });
+  // окно (сверху), батарея под ним
+  g.win = el("rect", { x: 150, y: 24, width: 180, height: 12, rx: 3, fill: "#9ec5f4", stroke: "var(--s1)", "stroke-width": 1.5, style: "cursor:pointer" });
+  g.winLbl = el("text", { x: 240, y: 18, "text-anchor": "middle", "font-size": 11, fill: "var(--text-2)" }); g.winLbl.textContent = "окно (нажмите)";
+  g.rad = el("rect", { x: 160, y: 40, width: 160, height: 8, rx: 3, fill: "var(--seat)" });
+  // доска и стол преподавателя
+  el("rect", { x: 140, y: 292, width: 200, height: 8, rx: 2, fill: "var(--text-2)" });
+  el("text", { x: 240, y: 288, "text-anchor": "middle", "font-size": 10, fill: "var(--muted)" }).textContent = "доска";
+  // дверь
+  el("rect", { x: 456, y: 230, width: 8, height: 50, fill: "var(--surface-2)", stroke: "var(--muted)" });
+  el("text", { x: 452, y: 225, "text-anchor": "end", "font-size": 10, fill: "var(--muted)" }).textContent = "дверь";
+  // приточка: решётки с "лопастями"
+  g.fans = [];
+  for (const [x, y] of [[60, 70], [420, 70]]) {
+    el("circle", { cx: x, cy: y, r: 15, fill: "var(--surface-2)", stroke: "var(--muted)" });
+    const blade = el("g", { transform: `translate(${x},${y})` });
+    for (let a = 0; a < 3; a++) el("path", { d: "M0,0 L12,-3 L12,3 Z", fill: "var(--s3)", transform: `rotate(${a * 120})` }, blade);
+    g.fans.push(blade);
+  }
+  el("text", { x: 60, y: 100, "text-anchor": "middle", "font-size": 10, fill: "var(--muted)" }).textContent = "приток";
+  el("text", { x: 420, y: 100, "text-anchor": "middle", "font-size": 10, fill: "var(--muted)" }).textContent = "вытяжка";
+  // места: 5 рядов по 8
+  g.seats = [];
+  for (let r = 0; r < 5; r++) for (let c = 0; c < 8; c++) {
+    const x = 92 + c * 42 + (c >= 4 ? 12 : 0), y = 112 + r * 34;
+    el("rect", { x: x - 13, y: y + 7, width: 26, height: 6, rx: 2, fill: "var(--seat)" });
+    g.seats.push(el("circle", { cx: x, cy: y, r: 8, fill: "var(--person)", opacity: 0 }));
+  }
+  // узел с датчиками
+  g.node = el("rect", { x: 26, y: 190, width: 34, height: 26, rx: 4, fill: "var(--surface)", stroke: "var(--text-2)" });
+  g.led = el("circle", { cx: 43, cy: 203, r: 5, fill: "var(--good)" });
+  el("text", { x: 43, y: 230, "text-anchor": "middle", "font-size": 10, fill: "var(--muted)" }).textContent = "ESP32";
+  g.co2txt = el("text", { x: 240, y: 330, "text-anchor": "middle", "font-size": 12, fill: "var(--text-2)" });
+  g.win.addEventListener("click", () => { S.window = !S.window; render(); });
+  roomEls = g;
+}
+let fanAngle = 0;
+function renderRoom() {
+  const g = roomEls, N = S.N || 0;
+  g.seats.forEach((s, i) => s.setAttribute("opacity", i < N ? 1 : 0));
+  const c = S.room.C, col = c < 800 ? "#1baf7a" : c < 1000 ? "#eda100" : c < 1500 ? "#ec835a" : "#d03b3b";
+  g.tint.setAttribute("fill", col); g.tint.setAttribute("opacity", clip((c - 420) / 2600, 0.04, 0.38));
+  g.win.setAttribute("fill", S.window ? "var(--surface)" : "#9ec5f4");
+  g.win.setAttribute("stroke-dasharray", S.window ? "6 4" : "none");
+  g.winLbl.textContent = S.window ? "окно открыто (нажмите, чтобы закрыть)" : "окно закрыто (нажмите)";
+  g.rad.setAttribute("fill", S.u[0] > 0.05 ? `rgba(235,104,52,${0.25 + 0.75 * S.u[0]})` : "var(--seat)");
+  fanAngle = (fanAngle + 25 * S.u[1] * Math.min(S.speed, 30) / 10) % 360;
+  g.fans.forEach((f, i) => f.setAttribute("transform", `translate(${i ? 420 : 60},70) rotate(${fanAngle})`));
+  const sn = S.sensor;
+  g.led.setAttribute("fill", !sn.power ? "var(--muted)" : !sn.wifi ? "var(--warning)" : (S.server.hist[Math.round((S.t - MIN - START) / MIN)]?.edge_co2_alarm ? "var(--critical)" : "var(--good)"));
+  g.co2txt.textContent = `в комнате ${N} чел. · CO2 ${Math.round(c)} ppm · T ${S.room.Ta.toFixed(1)} °C · улица ${S.wx ? S.wx.T_out.toFixed(1) : "-"} °C`;
+}
+
+// ============================================================ графики (canvas)
+function setupCanvas(cv) { const r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+  if (cv.width !== Math.round(r.width * d)) { cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d); }
+  const ctx = cv.getContext("2d"); ctx.setTransform(d, 0, 0, d, 0, 0); return [ctx, r.width, r.height]; }
+const WIN_H = 6, FUT = 40;
+const charts = {};
+function drawChart(id, series, opts) {
+  const cv = document.getElementById(id), [ctx, W, H] = setupCanvas(cv);
+  const pad = { l: 44, r: 10, t: 6, b: 20 }, t1 = S.t + FUT * MIN, t0 = S.t - WIN_H * 3600000;
+  let lo = Infinity, hi = -Infinity;
+  for (const s of series) for (const p of s.pts) if (p.t >= t0 && p.v != null) { lo = Math.min(lo, p.v); hi = Math.max(hi, p.v); }
+  for (const y of opts.always || []) { lo = Math.min(lo, y); hi = Math.max(hi, y); }
+  if (!isFinite(lo)) { lo = 0; hi = 1; }
+  if (opts.fixed) [lo, hi] = opts.fixed;
+  const span = hi - lo || 1; lo -= span * 0.06; hi += span * 0.06;
+  const X = t => pad.l + (t - t0) / (t1 - t0) * (W - pad.l - pad.r), Y = v => pad.t + (1 - (v - lo) / (hi - lo)) * (H - pad.t - pad.b);
+  ctx.clearRect(0, 0, W, H);
+  ctx.font = "11px system-ui, sans-serif"; ctx.fillStyle = css("--text-2"); ctx.strokeStyle = css("--grid"); ctx.lineWidth = 1;
+  const step = niceStep((hi - lo) / 4);
+  for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) { const y = Y(v); ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+    ctx.textAlign = "right"; ctx.fillText(fmtNum(v, step), pad.l - 6, y + 4); }
+  ctx.textAlign = "center";
+  for (let h = Math.ceil((t0 - START) / 3600000); START + h * 3600000 <= t1; h++) { const t = START + h * 3600000, x = X(t);
+    if (x > pad.l + 14 && x < W - pad.r - 16) ctx.fillText(fmtHM(t), x, H - 5); ctx.beginPath(); ctx.moveTo(x, H - pad.b); ctx.lineTo(x, H - pad.b + 3); ctx.stroke(); }
+  // "сейчас"
+  ctx.strokeStyle = css("--muted"); ctx.setLineDash([2, 3]); ctx.beginPath(); ctx.moveTo(X(S.t), pad.t); ctx.lineTo(X(S.t), H - pad.b); ctx.stroke(); ctx.setLineDash([]);
+  for (const s of series) {
+    ctx.strokeStyle = css(s.color); ctx.lineWidth = s.w || 1.8; ctx.setLineDash(s.dash ? [5, 4] : []);
+    ctx.beginPath(); let pen = false, lastT = null;
+    for (const p of s.pts) { if (p.t < t0 || p.v == null) { pen = false; continue; }
+      if (lastT != null && p.t - lastT > (s.gap || 3) * MIN) pen = false;
+      const x = X(p.t), y = Y(p.v); pen ? ctx.lineTo(x, y) : ctx.moveTo(x, y); pen = true; lastT = p.t; }
+    ctx.stroke(); ctx.setLineDash([]);
+  }
+  charts[id] = { X, Y, t0, t1, series, pad, W, H, unit: opts.unit };
+}
+function niceStep(x) { const p = 10 ** Math.floor(Math.log10(x)), n = x / p; return (n < 1.5 ? 1 : n < 3 ? 2 : n < 7 ? 5 : 10) * p; }
+const fmtNum = (v, s) => s >= 1 ? Math.round(v).toString() : v.toFixed(s >= 0.1 ? 1 : 2);
+function hookTip(id) {
+  const cv = document.getElementById(id), tip = cv.parentElement.querySelector(".tip");
+  cv.addEventListener("mousemove", ev => {
+    const c = charts[id]; if (!c) return; const r = cv.getBoundingClientRect(), x = ev.clientX - r.left;
+    const t = c.t0 + (x - c.pad.l) / (c.W - c.pad.l - c.pad.r) * (c.t1 - c.t0);
+    const lines = [`<b>${fmtFull(Math.round(t / MIN) * MIN)}</b>`];
+    for (const s of c.series) { if (!s.name) continue; let best = null, bd = Infinity;
+      for (const p of s.pts) { const d = Math.abs(p.t - t); if (d < bd) { bd = d; best = p; } }
+      if (best && bd < (s.tol || 3) * MIN && best.v != null) lines.push(`${s.name}: ${best.v.toFixed(c.unit === "ppm" || c.unit === "%" ? 0 : 2)} ${c.unit}`); }
+    tip.innerHTML = lines.join("<br>"); tip.style.display = "block";
+    tip.style.left = Math.min(x + 12, r.width - 180) + "px"; tip.style.top = "8px";
+  });
+  cv.addEventListener("mouseleave", () => tip.style.display = "none");
+}
+function renderCharts() {
+  const t0 = S.t - WIN_H * 3600000, rr = rec.filter(p => p.t >= t0);
+  const H = S.server.hist, i0 = Math.max(0, Math.round((t0 - START) / MIN)), i1 = Math.round((S.t - START) / MIN);
+  const meas = []; for (let i = i0; i < i1; i++) if (H[i]) meas.push(H[i]);
+  const fc = S.server.fc.filter(p => p.t >= t0);
+  drawChart("cCO2", [
+    { name: "на самом деле", color: "--muted", w: 1.4, pts: rr.map(p => ({ t: p.t, v: p.C })) },
+    { name: "датчик", color: "--s1", pts: meas.map(m => ({ t: m.ts, v: m.co2_ppm })) },
+    { name: "прогноз +30", color: "--s2", dash: true, gap: 12, tol: 6, pts: fc.map(p => ({ t: p.t, v: p.v })) },
+    { color: "--critical", dash: true, w: 1, pts: [{ t: t0, v: S.co2Limit }, { t: S.t + FUT * MIN, v: S.co2Limit }], gap: 1e9 },
+  ], { unit: "ppm", always: [400, S.co2Limit + 50] });
+  drawChart("cT", [
+    { name: "на самом деле", color: "--muted", w: 1.4, pts: rr.map(p => ({ t: p.t, v: p.Ta })) },
+    { name: "датчик", color: "--s1", pts: meas.map(m => ({ t: m.ts, v: m.temp_c })) },
+    { color: "--s3", dash: true, w: 1, gap: 1e9, pts: [{ t: t0, v: 20 }, { t: S.t + FUT * MIN, v: 20 }] },
+    { color: "--s3", dash: true, w: 1, gap: 1e9, pts: [{ t: t0, v: 24 }, { t: S.t + FUT * MIN, v: 24 }] },
+  ], { unit: "°C", always: [17, 22] });
+  drawChart("cU", [
+    { name: "вентиляция", color: "--s3", pts: rr.map(p => ({ t: p.t, v: 100 * p.uv })) },
+    { name: "отопление", color: "--s2", pts: rr.map(p => ({ t: p.t, v: 100 * p.uh })) },
+  ], { unit: "%", fixed: [0, 100] });
+}
+
+// ============================================================ панели
+function tile(k, v, d) { return `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`; }
+function renderPanels() {
+  const last = S.server.hist[Math.round((S.t - MIN - START) / MIN)];
+  document.getElementById("clock").textContent = fmtFull(S.t);
+  document.getElementById("tiles").innerHTML =
+    tile("CO2", Math.round(S.room.C), `датчик: ${last ? last.co2_ppm : "нет данных"}`) +
+    tile("Температура", S.room.Ta.toFixed(1) + " °C", `датчик: ${last ? last.temp_c.toFixed(1) : "нет данных"}`) +
+    tile("Влажность", rhFromW(S.room.w, S.room.Ta).toFixed(0) + " %", "зимой сухо") +
+    tile("Людей", S.N ?? 0, `из ${P.capacity} мест`) +
+    tile("Вентиляция", Math.round(100 * S.u[1]) + " %", S.server.safe ? "безопасный режим" : "") +
+    tile("Отопление", Math.round(100 * S.u[0]) + " %", `${(S.u[0] * 10).toFixed(1)} кВт`) +
+    tile("Энергия", S.energy.day.toFixed(1), `кВт·ч за сутки · всего ${S.energy.total.toFixed(0)}`) +
+    tile("Дискомфорт", S.disc.day + " мин", `за сутки · всего ${(S.disc.total / 60).toFixed(1)} ч`);
+  document.getElementById("why").textContent = S.server.why || "-";
+  const ul = document.getElementById("alerts");
+  ul.innerHTML = S.alerts.length ? S.alerts.slice(0, 25).map(a =>
+    `<li class="${a.closed ? "closed" : ""}"><span class="sev ${a.sev}">${a.sev === "critical" ? "!! critical" : a.sev === "warning" ? "! warning" : "i info"}</span>` +
+    `<span>${fmtHM(a.opened)}${a.closed && a.closed !== a.opened ? "-" + fmtHM(a.closed) : a.closed ? "" : " (открыто)"}</span><span>${a.text}</span></li>`).join("")
+    : `<li class="sub">пока тихо</li>`;
+  document.getElementById("log").textContent = S.log.map(({ m, late }) =>
+    `${late ? "[из буфера] " : ""}${JSON.stringify({ ts: new Date(m.ts).toISOString().slice(0, 16), seq: m.seq, temp_c: m.temp_c, temp2_c: m.temp2_c,
+      rh_pct: m.rh_pct, co2_ppm: m.co2_ppm, pir: m.pir, edge_co2_alarm: m.edge_co2_alarm })}`).join("\n") || "нет сообщений";
+  const sn = S.sensor;
+  document.getElementById("nodeState").textContent = !sn.power ? "Узел выключен: брокер опубликовал Last Will status=offline, данных нет." :
+    !sn.wifi ? `Wi-Fi нет: узел копит показания в буфере (${sn.buffer.length} из 2000), отправит после восстановления связи.` :
+    `Узел online, seq ${sn.seq}. Активные неисправности: ${Object.keys(sn.faults).filter(k => !k.endsWith("spike")).map(k => k.replace("co2:", "CO2 ").replace("t:", "T ")).join(", ") || "нет"}.`;
+  // ближайшая пара
+  const nx = S.people.filter(p => p.a > S.t).sort((a, b) => a.a - b.a)[0];
+  document.getElementById("nextClass").textContent = S.auto ? (nx ? `Следующие люди придут примерно в ${fmtHM(nx.a)}${nx.ev ? " (вечернее мероприятие)" : ""}.` : "Сегодня больше никого не ждём.") : "Ручной режим: люди только по кнопкам.";
+  document.querySelectorAll("[data-f]").forEach(b => b.classList.toggle("on", !!sn.faults[b.dataset.f]));
+  document.getElementById("wifi").classList.toggle("on", !sn.wifi);
+  document.getElementById("power").classList.toggle("on", !sn.power);
+}
+function render() { renderRoom(); renderCharts(); renderPanels(); }
+
+// ============================================================ управление с клавиш/кнопок
+document.querySelectorAll("#speed button").forEach(b => b.addEventListener("click", () => {
+  S.speed = +b.dataset.s; document.querySelectorAll("#speed button").forEach(x => x.classList.toggle("on", x === b)); }));
+document.getElementById("strategy").addEventListener("change", e => { S.strategy = e.target.value; S.server.pi = null; thrState = { heat: 0, vent: 0 }; render(); });
+document.getElementById("auto").addEventListener("click", e => { S.auto = !S.auto; e.target.classList.toggle("on", S.auto);
+  if (!S.auto) S.people = S.people.filter(p => !p.auto || p.a <= S.t); else planDay(S.t); render(); });
+document.querySelectorAll("[data-p]").forEach(b => b.addEventListener("click", () => {
+  const v = b.dataset.p, t = S.t;
+  if (v === "out") S.people.forEach(p => { if (p.a <= t && p.b > t) p.b = t + randint(0, 3) * MIN; });
+  else if (+v > 0) { const free = P.capacity - nPeople(t); for (let i = 0; i < Math.min(+v, free); i++) S.people.push({ a: t + randint(0, 4) * MIN, b: t + 80 * MIN + randint(-3, 3) * MIN }); }
+  else { let k = -v; for (const p of S.people) if (k > 0 && p.a <= t && p.b > t) { p.b = t + MIN; k--; } }
+  render(); }));
+const tout = document.getElementById("tout"), lim = document.getElementById("lim");
+const syncCond = () => { S.toutBase = +tout.value; S.co2Limit = +lim.value;
+  document.getElementById("toutV").textContent = tout.value + " °C"; document.getElementById("limV").textContent = lim.value + " ppm"; };
+tout.addEventListener("input", () => { syncCond(); render(); }); lim.addEventListener("input", () => { syncCond(); render(); });
+document.querySelectorAll("[data-f]").forEach(b => b.addEventListener("click", () => {
+  const f = S.sensor.faults, k = b.dataset.f;
+  if (f[k] && !k.endsWith("spike")) delete f[k]; else f[k] = { since: S.t };
+  render(); }));
+document.getElementById("wifi").addEventListener("click", () => { S.sensor.wifi = !S.sensor.wifi; render(); });
+document.getElementById("power").addEventListener("click", () => { S.sensor.power = !S.sensor.power;
+  if (S.sensor.power) S.sensor.co2Lag = S.room.C; render(); });
+document.getElementById("repair").addEventListener("click", () => { S.sensor.faults = {}; S.sensor.wifi = true; S.sensor.power = true; render(); });
+document.getElementById("theme").addEventListener("click", () => {
+  const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  r.dataset.theme = dark ? "light" : "dark"; render(); });
+
+// ============================================================ самопроверка модели и запуск
+function selftest() {
+  const st = window.CO2_MODEL.selftest; let maxErr = 0;
+  st.X.forEach((x, i) => { maxErr = Math.max(maxErr, Math.abs(xgbPredict(x) - st.y[i])); });
+  const ft = window.CO2_MODEL.feattest;
+  const fb = featuresFromBuckets(ft.buckets.map(r => ({ T: r[0], CO2: r[1], RH: r[2], pir: r[3] })), Date.parse(ft.t0), ft.buckets[25][4]);
+  let featErr = 0; fb.forEach((v, i) => { featErr = Math.max(featErr, Math.abs(v - ft.expected[i]) / Math.max(1, Math.abs(ft.expected[i]))); });
+  const ok = maxErr < 0.01 && featErr < 1e-6;
+  const b = document.getElementById("selftest");
+  b.textContent = ok ? "модель и признаки сверены с Python" : `НЕ совпало с Python: прогноз ${maxErr.toFixed(3)} ppm, признаки ${featErr.toExponential(1)}`;
+  b.title = `20 контрольных прогнозов: max расхождение ${maxErr.toExponential(1)} ppm; 39 признаков: max относит. расхождение ${featErr.toExponential(1)}`;
+  b.className = "badge " + (ok ? "ok" : "bad");
+  console.log("selftest max error", maxErr, "feature error", featErr);
+}
+const Q = new URLSearchParams(location.search);       // ?theme=light|dark&until=2026-02-24T11:40&speed=0
+if (Q.get("theme")) document.documentElement.dataset.theme = Q.get("theme");
+syncCond(); buildRoom(); selftest();
+const until = Q.get("until") ? Date.parse(Q.get("until") + ":00Z") : WARM_TO;
+while (S.t < Math.max(WARM_TO, until)) tick();          // прогрев: история для графиков и признаков
+if (Q.get("speed") != null) { S.speed = +Q.get("speed");
+  document.querySelectorAll("#speed button").forEach(x => x.classList.toggle("on", +x.dataset.s === S.speed)); }
+render();
+if (location.hash === "#test") runScenario();
+function runScenario() {     // проверка логики без мыши: сутки с неисправностями, результат в консоль
+  const snap = JSON.stringify({ room: S.room, t: S.t, seq: S.sensor.seq });
+  const res = {};
+  for (const strat of ["legacy", "threshold", "pid", "mpc"]) {
+    S.strategy = strat; S.server.pi = null; thrState = { heat: 0, vent: 0 };
+    const e0 = S.energy.total, d0 = S.disc.total, t0 = S.t; let maxC = 0;
+    while (S.t < t0 + 14 * 60 * MIN) { tick(); if (S.N > 0) maxC = Math.max(maxC, S.room.C); }
+    res[strat] = { energy_kwh: +(S.energy.total - e0).toFixed(1), discomfort_min: S.disc.total - d0, maxCO2_occupied: Math.round(maxC) };
+  }
+  console.log("SCENARIO strategies (по 14 ч подряд, разные дни):", JSON.stringify(res));
+  // неисправности на MPC
+  S.strategy = "mpc";
+  const nA = () => S.alerts.length;
+  let a0 = nA(); S.sensor.wifi = false; for (let i = 0; i < 40; i++) tick();
+  const buffered = S.sensor.buffer.length, safe = S.server.safe; S.sensor.wifi = true; tick();
+  console.log("SCENARIO wifi: буфер", buffered, "-> после восстановления", S.sensor.buffer.length, "| новые оповещения:", S.alerts.slice(0, nA() - a0).map(a => a.text + "/" + a.sev).join("; "), "| безопасный режим во время обрыва:", safe);
+  a0 = nA(); S.sensor.faults["co2:stuck"] = { since: S.t }; for (let i = 0; i < 30; i++) tick(); delete S.sensor.faults["co2:stuck"];
+  console.log("SCENARIO stuck CO2:", S.alerts.slice(0, nA() - a0).map(a => a.text).join("; "));
+  for (let i = 0; i < 30; i++) tick();
+  a0 = nA(); S.sensor.faults["t:bias"] = { since: S.t }; for (let i = 0; i < 40; i++) tick(); delete S.sensor.faults["t:bias"];
+  console.log("SCENARIO bias T:", S.alerts.slice(0, nA() - a0).map(a => a.text).join("; "));
+  a0 = nA(); S.sensor.power = false; for (let i = 0; i < 35; i++) tick(); S.sensor.power = true;
+  console.log("SCENARIO node off 35 мин:", S.alerts.slice(0, nA() - a0).map(a => a.text + "/" + a.sev).join("; "), "| why:", S.server.why.slice(0, 60));
+  console.log("SCENARIO forecasts made:", S.server.fc.length, "last:", JSON.stringify(S.server.fc.slice(-1)));
+  render();
+}
+let acc = 0, lastFrame = performance.now(), lastRender = 0;
+function loop(now) {
+  const dts = Math.min(0.25, (now - lastFrame) / 1000); lastFrame = now;
+  acc += S.speed * dts; let n = 0;
+  while (acc >= 1 && n < 60) { tick(); acc -= 1; n++; }
+  if (n || now - lastRender > 120) { render(); lastRender = now; }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+window.addEventListener("resize", render);
+</script>
+</body>
+</html>

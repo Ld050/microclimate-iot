@@ -1,0 +1,7 @@
+# ключи, пароли и сертификаты создаются src/make_security.py
+security/
+data/*.sqlite
+__pycache__/
+.ipynb_checkpoints/
+run_all.log
+results/logs/

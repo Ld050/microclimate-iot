@@ -1,0 +1,78 @@
+{
+  "minutes_simulated": 90,
+  "speed": 60.0,
+  "outage_real_s": 20.0,
+  "nodes": {
+    "esp32-a101-01": {
+      "rows_in_db": 90,
+      "expected": 90,
+      "missing_seq": [],
+      "latency_ms_p50_live": 3.0,
+      "latency_ms_p95_live": 4.8,
+      "delivered_from_buffer": 26
+    },
+    "esp32-b204-01": {
+      "rows_in_db": 90,
+      "expected": 90,
+      "missing_seq": [],
+      "latency_ms_p50_live": 3.0,
+      "latency_ms_p95_live": 3.8,
+      "delivered_from_buffer": 26
+    }
+  },
+  "status_events": [
+    {
+      "node": "esp32-b204-01",
+      "state": "online"
+    },
+    {
+      "node": "esp32-a101-01",
+      "state": "online"
+    },
+    {
+      "node": "esp32-b204-01",
+      "state": "online"
+    },
+    {
+      "node": "esp32-a101-01",
+      "state": "online"
+    },
+    {
+      "node": "esp32-a101-01",
+      "state": "online"
+    },
+    {
+      "node": "esp32-b204-01",
+      "state": "offline"
+    },
+    {
+      "node": "esp32-a101-01",
+      "state": "offline"
+    }
+  ],
+  "node_A101_report": {
+    "node": "esp32-a101-01",
+    "published": 90,
+    "buffered_max": 23,
+    "dropped_from_buffer": 0,
+    "reconnects": 2,
+    "seq_last": 90
+  },
+  "node_B204_report": {
+    "node": "esp32-b204-01",
+    "published": 90,
+    "buffered_max": 24,
+    "dropped_from_buffer": 0,
+    "reconnects": 2,
+    "seq_last": 90
+  },
+  "ingest_report": {
+    "ingest": {
+      "messages": 180,
+      "inserted": 180,
+      "duplicates": 0,
+      "bad": 0,
+      "status": 7
+    }
+  }
+}

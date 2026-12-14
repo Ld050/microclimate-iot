@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Микроклимат: живой дашборд</title>
+<style>
+:root { --bg:#f4f3ef; --surface:#fcfcfb; --line:#dedcd5; --grid:#e9e8e3; --text:#0b0b0b; --text-2:#52514e; --muted:#8a8985;
+  --s1:#2a78d6; --s2:#eb6834; --good:#0ca30c; --warning:#c98500; --critical:#d03b3b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#121211; --surface:#1a1a19; --line:#383835; --grid:#2a2a28; --text:#f0efec;
+  --text-2:#c3c2b7; --muted:#8f8e88; --s1:#3987e5; --s2:#d95926; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:14px/1.4 system-ui,"Segoe UI",sans-serif; }
+header { display:flex; gap:18px; align-items:baseline; padding:12px 18px; background:var(--surface); border-bottom:1px solid var(--line); }
+h1 { font-size:17px; margin:0; } h2 { font-size:14px; margin:0 0 8px; display:flex; gap:10px; align-items:center; }
+main { display:grid; grid-template-columns:1fr 1fr 320px; gap:14px; padding:14px 18px; max-width:1500px; margin:0 auto; }
+@media (max-width:1000px) { main { grid-template-columns:1fr; } }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:12px 14px; min-width:0; }
+.tiles { display:flex; gap:22px; margin-bottom:8px; } .tile b { display:block; font-size:24px; font-weight:650; font-variant-numeric:tabular-nums; }
+.sub { color:var(--text-2); font-size:12.5px; }
+.dot { width:9px; height:9px; border-radius:50%; background:var(--muted); display:inline-block; }
+.dot.online { background:var(--good); } .dot.offline { background:var(--critical); }
+svg { width:100%; height:auto; display:block; } text { fill:var(--text-2); font-size:11px; }
+ul { list-style:none; margin:0; padding:0; } li { padding:5px 0; border-bottom:1px solid var(--grid); font-size:13px; }
+li.warning { color:var(--warning); font-weight:600; }
+table { border-collapse:collapse; width:100%; font-size:13px; font-variant-numeric:tabular-nums; } td,th { text-align:right; padding:3px 4px; }
+td:first-child,th:first-child { text-align:left; } th { color:var(--text-2); font-weight:500; }
+</style>
+</head>
+<body>
+<header><h1>Микроклимат здания</h1><span class="sub" id="clock">подключение…</span></header>
+<main>
+  <section class="card" id="n0"></section>
+  <section class="card" id="n1"></section>
+  <aside style="display:flex;flex-direction:column;gap:14px">
+    <div class="card"><h2>Прогноз A101 (XGBoost)</h2><div id="fc" class="sub">нужен час истории</div></div>
+    <div class="card"><h2>Ошибка прогноза на живом потоке</h2><div id="err" class="sub">ждём фактические значения</div></div>
+    <div class="card"><h2>События</h2><ul id="log"></ul></div>
+  </aside>
+</main>
+<script>
+document.documentElement.dataset.theme = new URLSearchParams(location.search).get("theme") || "";
+const W = 560, H = 190, L = 42, R = 46, T = 10, B = 22;
+function chart(ts, ys, color, lo, hi, limit, fc, unit) {
+  const ext = fc ? 60 : 0, n = Math.max(ts.length - 1, 1) + ext;
+  const vals = ys.filter(v => v != null).concat(fc ? fc.map(p => p.v) : []);
+  lo = Math.min(lo, ...vals); hi = Math.max(hi, ...vals);
+  const x = i => L + (W - L - R) * i / n, y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
+  let s = "";
+  for (let k = 0; k <= 3; k++) { const v = lo + (hi - lo) * k / 3;
+    s += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v.toFixed(unit === "°C" ? 1 : 0)}</text>`; }
+  ts.forEach((t, i) => { if (t.endsWith(":00")) s += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${t}</text>`; });
+  if (limit && limit < hi) s += `<line x1="${L}" x2="${W - R}" y1="${y(limit)}" y2="${y(limit)}" stroke="var(--critical)" stroke-dasharray="2 4"/>`;
+  let d = "", pen = false;
+  ys.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1); pen = true; });
+  s += `<path d="${d}" fill="none" stroke="${color}" stroke-width="2"/>`;
+  if (fc) { const i0 = ts.length - 1; let v0 = null; for (let i = i0; i >= 0 && v0 == null; i--) v0 = ys[i];
+    s += `<path d="M${x(i0)} ${y(v0)}` + fc.map(p => `L${x(i0 + p.m)} ${y(p.v)}`).join("") + `" fill="none" stroke="${color}" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+    fc.forEach(p => s += `<circle cx="${x(i0 + p.m)}" cy="${y(p.v)}" r="4" fill="var(--surface)" stroke="${color}" stroke-width="2"/>`);
+    const p = fc[2]; s += `<text x="${x(i0 + p.m) + 7}" y="${y(p.v) + 4}">${p.v.toFixed(unit === "°C" ? 1 : 0)}</text>`; }
+  return `<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
+}
+async function tick() {
+  let s; try { s = await (await fetch("/api/state")).json(); } catch { document.getElementById("clock").textContent = "нет связи с сервером"; return; }
+  const names = Object.keys(s.nodes), f = s.forecast;
+  names.forEach((k, j) => { const n = s.nodes[k], el = document.getElementById("n" + j); if (!el) return;
+    const own = k === s.model_node && f.CO2_60 != null;
+    const pts = v => own ? [15, 30, 60].map(h => ({ m: h - (f.lag_min || 0), v: f[v + "_" + h] })) : null;
+    el.innerHTML = `<h2><span class="dot ${n.status}"></span>${k}<span class="sub">${n.status}${n.how ? " · " + n.how : ""} · записей ${n.rows}</span></h2>
+      <div class="tiles"><div class="tile"><b>${n.now.co2.toFixed(0)}</b><span class="sub">CO₂, ppm</span></div><div class="tile"><b>${n.now.temp.toFixed(1)}</b><span class="sub">T, °C</span></div>
+      <div class="tile"><b>${n.now.rh.toFixed(0)}</b><span class="sub">RH, %</span></div><div class="tile"><b>${n.now.co2 > 1000 ? "душно" : "норма"}</b><span class="sub">лимит 1000 ppm</span></div></div>
+      <div class="sub">CO₂, ppm${own ? " (пунктир – прогноз на 15/30/60 мин)" : ""}</div>${chart(n.ts, n.co2, "var(--s1)", 400, 1100, 1000, pts("CO2"), "ppm")}
+      <div class="sub">Температура, °C</div>${chart(n.ts, n.temp, "var(--s2)", 19, 23, null, pts("T"), "°C")}`; });
+  if (names.length) document.getElementById("clock").textContent = "время модели " + s.nodes[names[0]].now.time;
+  if (f.CO2_60 != null) document.getElementById("fc").innerHTML = `<table><tr><th>от ${f.made_at}</th><th>+15</th><th>+30</th><th>+60</th></tr>
+    <tr><td>CO₂, ppm</td>${[15, 30, 60].map(h => `<td>${f["CO2_" + h].toFixed(0)}</td>`).join("")}</tr><tr><td>T, °C</td>${[15, 30, 60].map(h => `<td>${f["T_" + h].toFixed(1)}</td>`).join("")}</tr></table>`;
+  const e = s.live_error, ks = Object.keys(e);
+  if (ks.length) document.getElementById("err").innerHTML = `<table><tr><th>MAE</th><th>модель</th><th>persist.</th><th>n</th></tr>` + ks.map(k => { const [v, h] = k.split("_"), p = v === "T" ? 2 : 0;
+    return `<tr><td>${v === "T" ? "T, °C" : "CO₂, ppm"} +${h}</td><td>${e[k].mae.toFixed(p)}</td><td>${e[k].mae_persistence.toFixed(p)}</td><td>${e[k].n}</td></tr>`; }).join("") + `</table>`;
+  document.getElementById("log").innerHTML = s.log.map(l => `<li class="${l.level}">${l.ts} · ${l.node.slice(6, 10).toUpperCase()} · ${l.text}</li>`).join("") || `<li class="sub">пока тихо</li>`;
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>

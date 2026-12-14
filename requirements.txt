@@ -1,0 +1,14 @@
+numpy
+pandas
+pyarrow
+matplotlib
+scikit-learn
+xgboost
+# torch ставится отдельно (CPU): pip install torch --index-url https://download.pytorch.org/whl/cpu
+amqtt==0.12.1
+paho-mqtt>=2.1
+cryptography
+pyyaml
+nbformat
+nbconvert
+ipykernel

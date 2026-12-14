@@ -1,0 +1,3601 @@
+method,seed,type,channel,found,cover
+правила,100,stuck,temp_c,True,0.9375
+правила,100,stuck,temp_c,True,0.9142857142857143
+правила,100,spike,temp_c,True,1.0
+правила,100,stuck,co2_ppm,True,0.9161676646706587
+правила,100,dropout,both,True,0.975609756097561
+правила,100,spike,temp_c,True,0.5
+правила,100,drift,temp_c,True,0.40687160940325495
+правила,100,drift,temp_c,True,0.21647819063004847
+правила,100,spike,co2_ppm,True,1.0
+правила,100,spike,temp_c,True,0.3333333333333333
+правила,100,spike,temp_c,True,0.3333333333333333
+правила,100,bias,temp_c,True,0.9813519813519813
+правила,100,drift,temp_c,True,0.36694677871148457
+правила,100,spike,co2_ppm,True,1.0
+правила,100,dropout,both,True,0.9863013698630136
+правила,100,bias,co2_ppm,True,0.06756756756756757
+правила,100,bias,temp_c,True,0.9678714859437751
+правила,100,spike,temp_c,True,0.5
+правила,100,dropout,both,True,0.9888888888888889
+правила,100,spike,temp_c,True,0.3333333333333333
+правила,100,drift,temp_c,True,0.5123674911660777
+правила,100,spike,temp_c,True,0.5
+правила,100,dropout,both,True,0.9814814814814815
+правила,100,bias,temp_c,True,0.9829787234042553
+правила,100,dropout,both,True,0.9830508474576272
+правила,100,spike,temp_c,True,0.5
+правила,100,spike,co2_ppm,True,1.0
+правила,100,stuck,temp_c,True,0.8955223880597015
+правила,100,spike,co2_ppm,True,0.3333333333333333
+правила,100,stuck,co2_ppm,True,0.9292929292929293
+правила,100,bias,co2_ppm,False,0.0
+правила,100,spike,temp_c,True,0.3333333333333333
+правила,100,spike,co2_ppm,True,1.0
+правила,100,spike,temp_c,True,0.5
+правила,100,stuck,temp_c,True,0.940677966101695
+правила,100,dropout,both,True,0.9900990099009901
+zscore,100,stuck,temp_c,False,0.0
+zscore,100,stuck,temp_c,False,0.0
+zscore,100,spike,temp_c,True,1.0
+zscore,100,stuck,co2_ppm,False,0.0
+zscore,100,dropout,both,False,0.0
+zscore,100,spike,temp_c,True,0.5
+zscore,100,drift,temp_c,True,0.5298372513562387
+zscore,100,drift,temp_c,True,0.3861066235864297
+zscore,100,spike,co2_ppm,True,0.5
+zscore,100,spike,temp_c,True,0.3333333333333333
+zscore,100,spike,temp_c,True,0.3333333333333333
+zscore,100,bias,temp_c,True,0.9906759906759907
+zscore,100,drift,temp_c,True,0.4649859943977591
+zscore,100,spike,co2_ppm,True,1.0
+zscore,100,dropout,both,False,0.0
+zscore,100,bias,co2_ppm,True,0.0045045045045045045
+zscore,100,bias,temp_c,True,0.9879518072289156
+zscore,100,spike,temp_c,True,0.5
+zscore,100,dropout,both,False,0.0
+zscore,100,spike,temp_c,True,0.3333333333333333
+zscore,100,drift,temp_c,True,0.5918727915194346
+zscore,100,spike,temp_c,True,0.5
+zscore,100,dropout,both,False,0.0
+zscore,100,bias,temp_c,True,0.9936170212765958
+zscore,100,dropout,both,False,0.0
+zscore,100,spike,temp_c,True,0.5
+zscore,100,spike,co2_ppm,True,1.0
+zscore,100,stuck,temp_c,False,0.0
+zscore,100,spike,co2_ppm,True,0.3333333333333333
+zscore,100,stuck,co2_ppm,False,0.0
+zscore,100,bias,co2_ppm,True,0.0020833333333333333
+zscore,100,spike,temp_c,True,0.3333333333333333
+zscore,100,spike,co2_ppm,True,0.5
+zscore,100,spike,temp_c,True,0.5
+zscore,100,stuck,temp_c,False,0.0
+zscore,100,dropout,both,False,0.0
+iforest,100,stuck,temp_c,False,0.0
+iforest,100,stuck,temp_c,False,0.0
+iforest,100,spike,temp_c,True,1.0
+iforest,100,stuck,co2_ppm,False,0.0
+iforest,100,dropout,both,False,0.0
+iforest,100,spike,temp_c,True,1.0
+iforest,100,drift,temp_c,True,0.054249547920433995
+iforest,100,drift,temp_c,False,0.0
+iforest,100,spike,co2_ppm,True,0.5
+iforest,100,spike,temp_c,True,1.0
+iforest,100,spike,temp_c,True,0.6666666666666666
+iforest,100,bias,temp_c,True,0.31002331002331
+iforest,100,drift,temp_c,True,0.0014005602240896359
+iforest,100,spike,co2_ppm,True,1.0
+iforest,100,dropout,both,False,0.0
+iforest,100,bias,co2_ppm,False,0.0
+iforest,100,bias,temp_c,True,0.012048192771084338
+iforest,100,spike,temp_c,True,1.0
+iforest,100,dropout,both,False,0.0
+iforest,100,spike,temp_c,True,1.0
+iforest,100,drift,temp_c,True,0.015901060070671377
+iforest,100,spike,temp_c,True,1.0
+iforest,100,dropout,both,False,0.0
+iforest,100,bias,temp_c,True,0.023404255319148935
+iforest,100,dropout,both,False,0.0
+iforest,100,spike,temp_c,True,0.5
+iforest,100,spike,co2_ppm,True,1.0
+iforest,100,stuck,temp_c,False,0.0
+iforest,100,spike,co2_ppm,True,0.3333333333333333
+iforest,100,stuck,co2_ppm,False,0.0
+iforest,100,bias,co2_ppm,False,0.0
+iforest,100,spike,temp_c,True,0.6666666666666666
+iforest,100,spike,co2_ppm,True,0.5
+iforest,100,spike,temp_c,True,0.5
+iforest,100,stuck,temp_c,False,0.0
+iforest,100,dropout,both,False,0.0
+autoencoder,100,stuck,temp_c,False,0.0
+autoencoder,100,stuck,temp_c,False,0.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,stuck,co2_ppm,False,0.0
+autoencoder,100,dropout,both,False,0.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,drift,temp_c,True,0.8788426763110307
+autoencoder,100,drift,temp_c,True,0.8336025848142165
+autoencoder,100,spike,co2_ppm,True,1.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,bias,temp_c,True,1.0
+autoencoder,100,drift,temp_c,True,0.8795518207282913
+autoencoder,100,spike,co2_ppm,True,1.0
+autoencoder,100,dropout,both,False,0.0
+autoencoder,100,bias,co2_ppm,False,0.0
+autoencoder,100,bias,temp_c,True,1.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,dropout,both,False,0.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,drift,temp_c,True,0.8745583038869258
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,dropout,both,False,0.0
+autoencoder,100,bias,temp_c,True,1.0
+autoencoder,100,dropout,both,False,0.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,spike,co2_ppm,True,1.0
+autoencoder,100,stuck,temp_c,False,0.0
+autoencoder,100,spike,co2_ppm,True,1.0
+autoencoder,100,stuck,co2_ppm,False,0.0
+autoencoder,100,bias,co2_ppm,False,0.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,spike,co2_ppm,True,1.0
+autoencoder,100,spike,temp_c,True,1.0
+autoencoder,100,stuck,temp_c,False,0.0
+autoencoder,100,dropout,both,False,0.0
+правила + autoencoder,100,stuck,temp_c,True,0.9375
+правила + autoencoder,100,stuck,temp_c,True,0.9142857142857143
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,stuck,co2_ppm,True,0.9161676646706587
+правила + autoencoder,100,dropout,both,True,0.975609756097561
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,drift,temp_c,True,0.8788426763110307
+правила + autoencoder,100,drift,temp_c,True,0.8336025848142165
+правила + autoencoder,100,spike,co2_ppm,True,1.0
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,bias,temp_c,True,1.0
+правила + autoencoder,100,drift,temp_c,True,0.8795518207282913
+правила + autoencoder,100,spike,co2_ppm,True,1.0
+правила + autoencoder,100,dropout,both,True,0.9863013698630136
+правила + autoencoder,100,bias,co2_ppm,True,0.06756756756756757
+правила + autoencoder,100,bias,temp_c,True,1.0
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,dropout,both,True,0.9888888888888889
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,drift,temp_c,True,0.8745583038869258
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,dropout,both,True,0.9814814814814815
+правила + autoencoder,100,bias,temp_c,True,1.0
+правила + autoencoder,100,dropout,both,True,0.9830508474576272
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,spike,co2_ppm,True,1.0
+правила + autoencoder,100,stuck,temp_c,True,0.8955223880597015
+правила + autoencoder,100,spike,co2_ppm,True,1.0
+правила + autoencoder,100,stuck,co2_ppm,True,0.9292929292929293
+правила + autoencoder,100,bias,co2_ppm,False,0.0
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,spike,co2_ppm,True,1.0
+правила + autoencoder,100,spike,temp_c,True,1.0
+правила + autoencoder,100,stuck,temp_c,True,0.940677966101695
+правила + autoencoder,100,dropout,both,True,0.9900990099009901
+правила,101,bias,co2_ppm,True,0.03508771929824561
+правила,101,stuck,temp_c,True,0.888
+правила,101,dropout,both,True,0.9655172413793104
+правила,101,drift,co2_ppm,False,0.0
+правила,101,stuck,temp_c,True,0.888
+правила,101,spike,temp_c,True,0.3333333333333333
+правила,101,dropout,both,True,0.9166666666666666
+правила,101,drift,temp_c,True,0.41402337228714525
+правила,101,spike,co2_ppm,True,1.0
+правила,101,spike,temp_c,True,1.0
+правила,101,spike,co2_ppm,True,1.0
+правила,101,stuck,temp_c,True,0.8761061946902655
+правила,101,drift,co2_ppm,False,0.0
+правила,101,spike,temp_c,True,1.0
+правила,101,spike,temp_c,True,0.3333333333333333
+правила,101,bias,temp_c,True,0.9830148619957537
+правила,101,drift,co2_ppm,False,0.0
+правила,101,spike,temp_c,True,0.5
+правила,101,spike,temp_c,True,0.5
+правила,101,dropout,both,True,0.9807692307692307
+правила,101,stuck,temp_c,True,0.8939393939393939
+правила,101,dropout,both,True,0.9915966386554622
+правила,101,spike,temp_c,True,0.3333333333333333
+правила,101,dropout,both,True,0.9
+правила,101,bias,temp_c,True,0.961352657004831
+правила,101,spike,co2_ppm,True,1.0
+правила,101,spike,co2_ppm,True,1.0
+правила,101,bias,co2_ppm,False,0.0
+правила,101,spike,temp_c,True,0.5
+правила,101,spike,co2_ppm,True,1.0
+правила,101,stuck,co2_ppm,True,0.93
+правила,101,bias,temp_c,True,0.9686274509803922
+правила,101,spike,co2_ppm,True,1.0
+правила,101,spike,temp_c,True,0.3333333333333333
+правила,101,stuck,temp_c,True,0.8793103448275862
+правила,101,dropout,both,True,0.9777777777777777
+zscore,101,bias,co2_ppm,True,0.0035087719298245615
+zscore,101,stuck,temp_c,False,0.0
+zscore,101,dropout,both,False,0.0
+zscore,101,drift,co2_ppm,True,0.010769230769230769
+zscore,101,stuck,temp_c,False,0.0
+zscore,101,spike,temp_c,True,0.3333333333333333
+zscore,101,dropout,both,False,0.0
+zscore,101,drift,temp_c,True,0.5325542570951586
+zscore,101,spike,co2_ppm,True,1.0
+zscore,101,spike,temp_c,True,1.0
+zscore,101,spike,co2_ppm,True,1.0
+zscore,101,stuck,temp_c,False,0.0
+zscore,101,drift,co2_ppm,False,0.0
+zscore,101,spike,temp_c,True,1.0
+zscore,101,spike,temp_c,True,0.3333333333333333
+zscore,101,bias,temp_c,True,0.9936305732484076
+zscore,101,drift,co2_ppm,False,0.0
+zscore,101,spike,temp_c,True,0.5
+zscore,101,spike,temp_c,True,0.5
+zscore,101,dropout,both,False,0.0
+zscore,101,stuck,temp_c,True,0.3333333333333333
+zscore,101,dropout,both,False,0.0
+zscore,101,spike,temp_c,True,0.3333333333333333
+zscore,101,dropout,both,False,0.0
+zscore,101,bias,temp_c,True,0.9855072463768116
+zscore,101,spike,co2_ppm,True,0.5
+zscore,101,spike,co2_ppm,True,0.5
+zscore,101,bias,co2_ppm,True,0.003436426116838488
+zscore,101,spike,temp_c,True,0.5
+zscore,101,spike,co2_ppm,True,1.0
+zscore,101,stuck,co2_ppm,False,0.0
+zscore,101,bias,temp_c,True,0.9882352941176471
+zscore,101,spike,co2_ppm,True,0.3333333333333333
+zscore,101,spike,temp_c,True,0.3333333333333333
+zscore,101,stuck,temp_c,False,0.0
+zscore,101,dropout,both,False,0.0
+iforest,101,bias,co2_ppm,False,0.0
+iforest,101,stuck,temp_c,False,0.0
+iforest,101,dropout,both,False,0.0
+iforest,101,drift,co2_ppm,True,0.018461538461538463
+iforest,101,stuck,temp_c,False,0.0
+iforest,101,spike,temp_c,True,0.3333333333333333
+iforest,101,dropout,both,False,0.0
+iforest,101,drift,temp_c,True,0.00333889816360601
+iforest,101,spike,co2_ppm,True,1.0
+iforest,101,spike,temp_c,True,1.0
+iforest,101,spike,co2_ppm,True,1.0
+iforest,101,stuck,temp_c,False,0.0
+iforest,101,drift,co2_ppm,True,0.005610098176718092
+iforest,101,spike,temp_c,True,1.0
+iforest,101,spike,temp_c,True,0.3333333333333333
+iforest,101,bias,temp_c,True,0.0021231422505307855
+iforest,101,drift,co2_ppm,False,0.0
+iforest,101,spike,temp_c,True,0.5
+iforest,101,spike,temp_c,True,1.0
+iforest,101,dropout,both,False,0.0
+iforest,101,stuck,temp_c,False,0.0
+iforest,101,dropout,both,False,0.0
+iforest,101,spike,temp_c,True,1.0
+iforest,101,dropout,both,False,0.0
+iforest,101,bias,temp_c,False,0.0
+iforest,101,spike,co2_ppm,True,0.5
+iforest,101,spike,co2_ppm,True,0.5
+iforest,101,bias,co2_ppm,True,0.006872852233676976
+iforest,101,spike,temp_c,True,0.5
+iforest,101,spike,co2_ppm,True,1.0
+iforest,101,stuck,co2_ppm,False,0.0
+iforest,101,bias,temp_c,True,0.00392156862745098
+iforest,101,spike,co2_ppm,True,0.3333333333333333
+iforest,101,spike,temp_c,True,0.3333333333333333
+iforest,101,stuck,temp_c,False,0.0
+iforest,101,dropout,both,False,0.0
+autoencoder,101,bias,co2_ppm,False,0.0
+autoencoder,101,stuck,temp_c,False,0.0
+autoencoder,101,dropout,both,False,0.0
+autoencoder,101,drift,co2_ppm,True,0.004615384615384616
+autoencoder,101,stuck,temp_c,False,0.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,dropout,both,False,0.0
+autoencoder,101,drift,temp_c,True,0.8681135225375626
+autoencoder,101,spike,co2_ppm,True,1.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,spike,co2_ppm,False,0.0
+autoencoder,101,stuck,temp_c,False,0.0
+autoencoder,101,drift,co2_ppm,False,0.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,bias,temp_c,True,1.0
+autoencoder,101,drift,co2_ppm,False,0.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,dropout,both,False,0.0
+autoencoder,101,stuck,temp_c,True,0.3712121212121212
+autoencoder,101,dropout,both,False,0.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,dropout,both,False,0.0
+autoencoder,101,bias,temp_c,True,1.0
+autoencoder,101,spike,co2_ppm,True,1.0
+autoencoder,101,spike,co2_ppm,True,1.0
+autoencoder,101,bias,co2_ppm,False,0.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,spike,co2_ppm,False,0.0
+autoencoder,101,stuck,co2_ppm,False,0.0
+autoencoder,101,bias,temp_c,True,1.0
+autoencoder,101,spike,co2_ppm,True,1.0
+autoencoder,101,spike,temp_c,True,1.0
+autoencoder,101,stuck,temp_c,False,0.0
+autoencoder,101,dropout,both,False,0.0
+правила + autoencoder,101,bias,co2_ppm,True,0.03508771929824561
+правила + autoencoder,101,stuck,temp_c,True,0.888
+правила + autoencoder,101,dropout,both,True,0.9655172413793104
+правила + autoencoder,101,drift,co2_ppm,True,0.004615384615384616
+правила + autoencoder,101,stuck,temp_c,True,0.888
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,dropout,both,True,0.9166666666666666
+правила + autoencoder,101,drift,temp_c,True,0.8681135225375626
+правила + autoencoder,101,spike,co2_ppm,True,1.0
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,spike,co2_ppm,True,1.0
+правила + autoencoder,101,stuck,temp_c,True,0.8761061946902655
+правила + autoencoder,101,drift,co2_ppm,False,0.0
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,bias,temp_c,True,1.0
+правила + autoencoder,101,drift,co2_ppm,False,0.0
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,dropout,both,True,0.9807692307692307
+правила + autoencoder,101,stuck,temp_c,True,0.8939393939393939
+правила + autoencoder,101,dropout,both,True,0.9915966386554622
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,dropout,both,True,0.9
+правила + autoencoder,101,bias,temp_c,True,1.0
+правила + autoencoder,101,spike,co2_ppm,True,1.0
+правила + autoencoder,101,spike,co2_ppm,True,1.0
+правила + autoencoder,101,bias,co2_ppm,False,0.0
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,spike,co2_ppm,True,1.0
+правила + autoencoder,101,stuck,co2_ppm,True,0.93
+правила + autoencoder,101,bias,temp_c,True,1.0
+правила + autoencoder,101,spike,co2_ppm,True,1.0
+правила + autoencoder,101,spike,temp_c,True,1.0
+правила + autoencoder,101,stuck,temp_c,True,0.8793103448275862
+правила + autoencoder,101,dropout,both,True,0.9777777777777777
+правила,102,spike,co2_ppm,True,0.3333333333333333
+правила,102,spike,temp_c,True,1.0
+правила,102,drift,co2_ppm,False,0.0
+правила,102,stuck,temp_c,True,0.9
+правила,102,spike,temp_c,True,0.5
+правила,102,spike,temp_c,True,0.5
+правила,102,stuck,temp_c,True,0.9156626506024096
+правила,102,bias,co2_ppm,True,0.06930693069306931
+правила,102,dropout,both,True,0.9906542056074766
+правила,102,stuck,co2_ppm,True,0.8738738738738738
+правила,102,drift,temp_c,True,0.03398058252427184
+правила,102,bias,temp_c,True,0.9804878048780488
+правила,102,spike,co2_ppm,True,1.0
+правила,102,spike,co2_ppm,True,0.5
+правила,102,spike,co2_ppm,True,1.0
+правила,102,spike,co2_ppm,True,1.0
+правила,102,dropout,both,True,0.9838709677419355
+правила,102,bias,co2_ppm,True,0.025089605734767026
+правила,102,spike,temp_c,True,0.5
+правила,102,dropout,both,True,0.9896907216494846
+правила,102,spike,temp_c,True,1.0
+правила,102,stuck,temp_c,True,0.9135802469135802
+правила,102,dropout,both,True,0.9642857142857143
+правила,102,stuck,co2_ppm,True,0.9234972677595629
+правила,102,spike,temp_c,True,1.0
+правила,102,dropout,both,True,0.9880952380952381
+правила,102,bias,temp_c,True,0.9777777777777777
+правила,102,bias,temp_c,True,0.9703703703703703
+правила,102,spike,co2_ppm,True,1.0
+правила,102,spike,temp_c,True,0.5
+правила,102,spike,temp_c,True,1.0
+правила,102,spike,temp_c,True,1.0
+правила,102,stuck,temp_c,True,0.8861788617886179
+правила,102,drift,co2_ppm,False,0.0
+правила,102,drift,temp_c,True,0.49793388429752067
+правила,102,dropout,both,True,0.9904761904761905
+zscore,102,spike,co2_ppm,True,0.3333333333333333
+zscore,102,spike,temp_c,True,1.0
+zscore,102,drift,co2_ppm,True,0.0023923444976076554
+zscore,102,stuck,temp_c,True,0.7357142857142858
+zscore,102,spike,temp_c,True,0.5
+zscore,102,spike,temp_c,True,0.5
+zscore,102,stuck,temp_c,False,0.0
+zscore,102,bias,co2_ppm,True,0.0297029702970297
+zscore,102,dropout,both,False,0.0
+zscore,102,stuck,co2_ppm,False,0.0
+zscore,102,drift,temp_c,True,0.22330097087378642
+zscore,102,bias,temp_c,True,0.9926829268292683
+zscore,102,spike,co2_ppm,True,0.3333333333333333
+zscore,102,spike,co2_ppm,True,0.5
+zscore,102,spike,co2_ppm,True,0.5
+zscore,102,spike,co2_ppm,True,0.5
+zscore,102,dropout,both,False,0.0
+zscore,102,bias,co2_ppm,True,0.0035842293906810036
+zscore,102,spike,temp_c,True,0.5
+zscore,102,dropout,both,False,0.0
+zscore,102,spike,temp_c,True,1.0
+zscore,102,stuck,temp_c,False,0.0
+zscore,102,dropout,both,False,0.0
+zscore,102,stuck,co2_ppm,False,0.0
+zscore,102,spike,temp_c,True,1.0
+zscore,102,dropout,both,False,0.0
+zscore,102,bias,temp_c,True,0.9916666666666667
+zscore,102,bias,temp_c,True,0.9888888888888889
+zscore,102,spike,co2_ppm,True,0.5
+zscore,102,spike,temp_c,True,0.5
+zscore,102,spike,temp_c,True,1.0
+zscore,102,spike,temp_c,True,1.0
+zscore,102,stuck,temp_c,False,0.0
+zscore,102,drift,co2_ppm,False,0.0
+zscore,102,drift,temp_c,True,0.5847107438016529
+zscore,102,dropout,both,False,0.0
+iforest,102,spike,co2_ppm,True,0.3333333333333333
+iforest,102,spike,temp_c,False,0.0
+iforest,102,drift,co2_ppm,True,0.014354066985645933
+iforest,102,stuck,temp_c,False,0.0
+iforest,102,spike,temp_c,True,0.5
+iforest,102,spike,temp_c,False,0.0
+iforest,102,stuck,temp_c,False,0.0
+iforest,102,bias,co2_ppm,True,0.054455445544554455
+iforest,102,dropout,both,False,0.0
+iforest,102,stuck,co2_ppm,False,0.0
+iforest,102,drift,temp_c,True,0.0024271844660194173
+iforest,102,bias,temp_c,True,0.004878048780487805
+iforest,102,spike,co2_ppm,True,0.3333333333333333
+iforest,102,spike,co2_ppm,True,0.5
+iforest,102,spike,co2_ppm,True,0.5
+iforest,102,spike,co2_ppm,True,0.5
+iforest,102,dropout,both,False,0.0
+iforest,102,bias,co2_ppm,False,0.0
+iforest,102,spike,temp_c,True,1.0
+iforest,102,dropout,both,False,0.0
+iforest,102,spike,temp_c,True,1.0
+iforest,102,stuck,temp_c,True,0.024691358024691357
+iforest,102,dropout,both,True,0.5357142857142857
+iforest,102,stuck,co2_ppm,False,0.0
+iforest,102,spike,temp_c,True,1.0
+iforest,102,dropout,both,False,0.0
+iforest,102,bias,temp_c,True,0.002777777777777778
+iforest,102,bias,temp_c,True,0.007407407407407408
+iforest,102,spike,co2_ppm,True,0.5
+iforest,102,spike,temp_c,True,1.0
+iforest,102,spike,temp_c,True,1.0
+iforest,102,spike,temp_c,False,0.0
+iforest,102,stuck,temp_c,False,0.0
+iforest,102,drift,co2_ppm,False,0.0
+iforest,102,drift,temp_c,False,0.0
+iforest,102,dropout,both,False,0.0
+autoencoder,102,spike,co2_ppm,True,0.3333333333333333
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,drift,co2_ppm,True,0.004784688995215311
+autoencoder,102,stuck,temp_c,True,0.7785714285714286
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,stuck,temp_c,True,0.07228915662650602
+autoencoder,102,bias,co2_ppm,False,0.0
+autoencoder,102,dropout,both,False,0.0
+autoencoder,102,stuck,co2_ppm,False,0.0
+autoencoder,102,drift,temp_c,True,0.8179611650485437
+autoencoder,102,bias,temp_c,True,1.0
+autoencoder,102,spike,co2_ppm,True,0.3333333333333333
+autoencoder,102,spike,co2_ppm,True,1.0
+autoencoder,102,spike,co2_ppm,False,0.0
+autoencoder,102,spike,co2_ppm,True,0.5
+autoencoder,102,dropout,both,False,0.0
+autoencoder,102,bias,co2_ppm,True,0.007168458781362007
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,dropout,both,True,0.8247422680412371
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,stuck,temp_c,True,0.7407407407407407
+autoencoder,102,dropout,both,False,0.0
+autoencoder,102,stuck,co2_ppm,False,0.0
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,dropout,both,True,0.8690476190476191
+autoencoder,102,bias,temp_c,True,1.0
+autoencoder,102,bias,temp_c,True,1.0
+autoencoder,102,spike,co2_ppm,False,0.0
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,spike,temp_c,True,1.0
+autoencoder,102,stuck,temp_c,True,0.37398373983739835
+autoencoder,102,drift,co2_ppm,False,0.0
+autoencoder,102,drift,temp_c,True,0.871900826446281
+autoencoder,102,dropout,both,False,0.0
+правила + autoencoder,102,spike,co2_ppm,True,0.3333333333333333
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,drift,co2_ppm,True,0.004784688995215311
+правила + autoencoder,102,stuck,temp_c,True,0.9
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,stuck,temp_c,True,0.9156626506024096
+правила + autoencoder,102,bias,co2_ppm,True,0.06930693069306931
+правила + autoencoder,102,dropout,both,True,0.9906542056074766
+правила + autoencoder,102,stuck,co2_ppm,True,0.8738738738738738
+правила + autoencoder,102,drift,temp_c,True,0.8179611650485437
+правила + autoencoder,102,bias,temp_c,True,1.0
+правила + autoencoder,102,spike,co2_ppm,True,1.0
+правила + autoencoder,102,spike,co2_ppm,True,1.0
+правила + autoencoder,102,spike,co2_ppm,True,1.0
+правила + autoencoder,102,spike,co2_ppm,True,1.0
+правила + autoencoder,102,dropout,both,True,0.9838709677419355
+правила + autoencoder,102,bias,co2_ppm,True,0.03225806451612903
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,dropout,both,True,0.9896907216494846
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,stuck,temp_c,True,0.9135802469135802
+правила + autoencoder,102,dropout,both,True,0.9642857142857143
+правила + autoencoder,102,stuck,co2_ppm,True,0.9234972677595629
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,dropout,both,True,0.9880952380952381
+правила + autoencoder,102,bias,temp_c,True,1.0
+правила + autoencoder,102,bias,temp_c,True,1.0
+правила + autoencoder,102,spike,co2_ppm,True,1.0
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,spike,temp_c,True,1.0
+правила + autoencoder,102,stuck,temp_c,True,0.8861788617886179
+правила + autoencoder,102,drift,co2_ppm,False,0.0
+правила + autoencoder,102,drift,temp_c,True,0.871900826446281
+правила + autoencoder,102,dropout,both,True,0.9904761904761905
+правила,103,drift,temp_c,True,0.23604465709728867
+правила,103,stuck,co2_ppm,True,0.8205128205128205
+правила,103,drift,temp_c,True,0.09168443496801706
+правила,103,spike,temp_c,True,0.3333333333333333
+правила,103,spike,temp_c,True,0.3333333333333333
+правила,103,dropout,both,True,0.9886363636363636
+правила,103,spike,co2_ppm,True,0.5
+правила,103,dropout,both,True,0.9444444444444444
+правила,103,bias,temp_c,True,0.9764705882352941
+правила,103,spike,temp_c,True,0.3333333333333333
+правила,103,dropout,both,True,0.990909090909091
+правила,103,bias,co2_ppm,True,0.003968253968253968
+правила,103,stuck,co2_ppm,True,0.9125
+правила,103,bias,co2_ppm,False,0.0
+правила,103,bias,co2_ppm,True,0.006535947712418301
+правила,103,spike,temp_c,True,1.0
+правила,103,drift,temp_c,True,0.27053140096618356
+правила,103,spike,co2_ppm,True,1.0
+правила,103,dropout,both,True,0.9821428571428571
+правила,103,spike,co2_ppm,True,1.0
+правила,103,spike,temp_c,True,0.3333333333333333
+правила,103,stuck,temp_c,True,0.9156626506024096
+правила,103,spike,temp_c,True,1.0
+правила,103,stuck,co2_ppm,True,0.86
+правила,103,spike,temp_c,True,0.5
+правила,103,spike,temp_c,True,0.5
+правила,103,drift,temp_c,True,0.38802660753880264
+правила,103,stuck,co2_ppm,True,0.9247311827956989
+правила,103,dropout,both,True,0.9871794871794872
+правила,103,stuck,temp_c,True,0.910828025477707
+правила,103,bias,co2_ppm,False,0.0
+правила,103,spike,co2_ppm,True,1.0
+правила,103,spike,temp_c,True,0.3333333333333333
+правила,103,dropout,both,True,0.9911504424778761
+правила,103,spike,co2_ppm,True,1.0
+правила,103,spike,co2_ppm,True,1.0
+zscore,103,drift,temp_c,True,0.379585326953748
+zscore,103,stuck,co2_ppm,False,0.0
+zscore,103,drift,temp_c,True,0.29850746268656714
+zscore,103,spike,temp_c,True,0.3333333333333333
+zscore,103,spike,temp_c,True,0.3333333333333333
+zscore,103,dropout,both,False,0.0
+zscore,103,spike,co2_ppm,True,0.5
+zscore,103,dropout,both,False,0.0
+zscore,103,bias,temp_c,True,0.9911764705882353
+zscore,103,spike,temp_c,True,0.3333333333333333
+zscore,103,dropout,both,False,0.0
+zscore,103,bias,co2_ppm,True,0.003968253968253968
+zscore,103,stuck,co2_ppm,False,0.0
+zscore,103,bias,co2_ppm,True,0.003236245954692557
+zscore,103,bias,co2_ppm,True,0.0032679738562091504
+zscore,103,spike,temp_c,True,1.0
+zscore,103,drift,temp_c,True,0.41545893719806765
+zscore,103,spike,co2_ppm,True,0.5
+zscore,103,dropout,both,False,0.0
+zscore,103,spike,co2_ppm,True,1.0
+zscore,103,spike,temp_c,True,0.3333333333333333
+zscore,103,stuck,temp_c,True,0.0963855421686747
+zscore,103,spike,temp_c,True,1.0
+zscore,103,stuck,co2_ppm,False,0.0
+zscore,103,spike,temp_c,True,0.5
+zscore,103,spike,temp_c,True,0.5
+zscore,103,drift,temp_c,True,0.5343680709534369
+zscore,103,stuck,co2_ppm,False,0.0
+zscore,103,dropout,both,False,0.0
+zscore,103,stuck,temp_c,False,0.0
+zscore,103,bias,co2_ppm,True,0.005376344086021506
+zscore,103,spike,co2_ppm,True,0.3333333333333333
+zscore,103,spike,temp_c,True,0.3333333333333333
+zscore,103,dropout,both,False,0.0
+zscore,103,spike,co2_ppm,True,0.3333333333333333
+zscore,103,spike,co2_ppm,True,1.0
+iforest,103,drift,temp_c,False,0.0
+iforest,103,stuck,co2_ppm,False,0.0
+iforest,103,drift,temp_c,True,0.17484008528784648
+iforest,103,spike,temp_c,True,1.0
+iforest,103,spike,temp_c,True,0.3333333333333333
+iforest,103,dropout,both,False,0.0
+iforest,103,spike,co2_ppm,False,0.0
+iforest,103,dropout,both,False,0.0
+iforest,103,bias,temp_c,True,0.041176470588235294
+iforest,103,spike,temp_c,True,0.3333333333333333
+iforest,103,dropout,both,False,0.0
+iforest,103,bias,co2_ppm,False,0.0
+iforest,103,stuck,co2_ppm,False,0.0
+iforest,103,bias,co2_ppm,False,0.0
+iforest,103,bias,co2_ppm,False,0.0
+iforest,103,spike,temp_c,True,1.0
+iforest,103,drift,temp_c,False,0.0
+iforest,103,spike,co2_ppm,True,0.5
+iforest,103,dropout,both,False,0.0
+iforest,103,spike,co2_ppm,True,1.0
+iforest,103,spike,temp_c,True,0.6666666666666666
+iforest,103,stuck,temp_c,False,0.0
+iforest,103,spike,temp_c,True,1.0
+iforest,103,stuck,co2_ppm,False,0.0
+iforest,103,spike,temp_c,True,0.5
+iforest,103,spike,temp_c,True,1.0
+iforest,103,drift,temp_c,False,0.0
+iforest,103,stuck,co2_ppm,False,0.0
+iforest,103,dropout,both,False,0.0
+iforest,103,stuck,temp_c,False,0.0
+iforest,103,bias,co2_ppm,False,0.0
+iforest,103,spike,co2_ppm,True,0.3333333333333333
+iforest,103,spike,temp_c,True,0.3333333333333333
+iforest,103,dropout,both,False,0.0
+iforest,103,spike,co2_ppm,True,0.3333333333333333
+iforest,103,spike,co2_ppm,True,1.0
+autoencoder,103,drift,temp_c,True,0.8118022328548644
+autoencoder,103,stuck,co2_ppm,False,0.0
+autoencoder,103,drift,temp_c,True,0.7846481876332623
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,dropout,both,False,0.0
+autoencoder,103,spike,co2_ppm,False,0.0
+autoencoder,103,dropout,both,False,0.0
+autoencoder,103,bias,temp_c,True,1.0
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,dropout,both,False,0.0
+autoencoder,103,bias,co2_ppm,False,0.0
+autoencoder,103,stuck,co2_ppm,False,0.0
+autoencoder,103,bias,co2_ppm,False,0.0
+autoencoder,103,bias,co2_ppm,False,0.0
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,drift,temp_c,True,0.8743961352657005
+autoencoder,103,spike,co2_ppm,True,1.0
+autoencoder,103,dropout,both,False,0.0
+autoencoder,103,spike,co2_ppm,True,1.0
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,stuck,temp_c,True,0.12650602409638553
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,stuck,co2_ppm,False,0.0
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,drift,temp_c,True,0.8070953436807096
+autoencoder,103,stuck,co2_ppm,False,0.0
+autoencoder,103,dropout,both,False,0.0
+autoencoder,103,stuck,temp_c,False,0.0
+autoencoder,103,bias,co2_ppm,False,0.0
+autoencoder,103,spike,co2_ppm,True,1.0
+autoencoder,103,spike,temp_c,True,1.0
+autoencoder,103,dropout,both,False,0.0
+autoencoder,103,spike,co2_ppm,True,1.0
+autoencoder,103,spike,co2_ppm,True,1.0
+правила + autoencoder,103,drift,temp_c,True,0.8118022328548644
+правила + autoencoder,103,stuck,co2_ppm,True,0.8205128205128205
+правила + autoencoder,103,drift,temp_c,True,0.7846481876332623
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,dropout,both,True,0.9886363636363636
+правила + autoencoder,103,spike,co2_ppm,True,0.5
+правила + autoencoder,103,dropout,both,True,0.9444444444444444
+правила + autoencoder,103,bias,temp_c,True,1.0
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,dropout,both,True,0.990909090909091
+правила + autoencoder,103,bias,co2_ppm,True,0.003968253968253968
+правила + autoencoder,103,stuck,co2_ppm,True,0.9125
+правила + autoencoder,103,bias,co2_ppm,False,0.0
+правила + autoencoder,103,bias,co2_ppm,True,0.006535947712418301
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,drift,temp_c,True,0.8743961352657005
+правила + autoencoder,103,spike,co2_ppm,True,1.0
+правила + autoencoder,103,dropout,both,True,0.9821428571428571
+правила + autoencoder,103,spike,co2_ppm,True,1.0
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,stuck,temp_c,True,0.9156626506024096
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,stuck,co2_ppm,True,0.86
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,drift,temp_c,True,0.8070953436807096
+правила + autoencoder,103,stuck,co2_ppm,True,0.9247311827956989
+правила + autoencoder,103,dropout,both,True,0.9871794871794872
+правила + autoencoder,103,stuck,temp_c,True,0.910828025477707
+правила + autoencoder,103,bias,co2_ppm,False,0.0
+правила + autoencoder,103,spike,co2_ppm,True,1.0
+правила + autoencoder,103,spike,temp_c,True,1.0
+правила + autoencoder,103,dropout,both,True,0.9911504424778761
+правила + autoencoder,103,spike,co2_ppm,True,1.0
+правила + autoencoder,103,spike,co2_ppm,True,1.0
+правила,104,bias,temp_c,True,0.9595959595959596
+правила,104,drift,co2_ppm,False,0.0
+правила,104,bias,temp_c,True,0.9749216300940439
+правила,104,stuck,temp_c,True,0.8602150537634409
+правила,104,bias,co2_ppm,False,0.0
+правила,104,stuck,temp_c,True,0.889763779527559
+правила,104,spike,co2_ppm,True,1.0
+правила,104,dropout,both,True,0.9846153846153847
+правила,104,stuck,co2_ppm,True,0.9243243243243243
+правила,104,dropout,both,True,0.9655172413793104
+правила,104,spike,temp_c,True,1.0
+правила,104,drift,co2_ppm,False,0.0
+правила,104,dropout,both,True,0.9886363636363636
+правила,104,spike,temp_c,True,0.3333333333333333
+правила,104,spike,co2_ppm,True,1.0
+правила,104,dropout,both,True,0.9876543209876543
+правила,104,spike,co2_ppm,True,1.0
+правила,104,bias,temp_c,True,0.981859410430839
+правила,104,spike,temp_c,True,0.3333333333333333
+правила,104,drift,temp_c,True,0.3230769230769231
+правила,104,spike,temp_c,True,0.3333333333333333
+правила,104,spike,temp_c,True,1.0
+правила,104,spike,co2_ppm,True,1.0
+правила,104,spike,temp_c,True,0.3333333333333333
+правила,104,spike,co2_ppm,True,1.0
+правила,104,bias,co2_ppm,False,0.0
+правила,104,spike,co2_ppm,True,1.0
+правила,104,stuck,co2_ppm,True,0.8782608695652174
+правила,104,drift,co2_ppm,True,0.0045662100456621
+правила,104,stuck,co2_ppm,True,0.9251336898395722
+правила,104,dropout,both,True,0.9230769230769231
+правила,104,spike,co2_ppm,True,1.0
+правила,104,dropout,both,True,0.9838709677419355
+правила,104,spike,temp_c,True,0.3333333333333333
+правила,104,stuck,temp_c,True,0.8955223880597015
+правила,104,spike,temp_c,True,0.5
+zscore,104,bias,temp_c,True,0.9848484848484849
+zscore,104,drift,co2_ppm,False,0.0
+zscore,104,bias,temp_c,True,0.9905956112852664
+zscore,104,stuck,temp_c,True,0.7956989247311828
+zscore,104,bias,co2_ppm,True,0.002564102564102564
+zscore,104,stuck,temp_c,False,0.0
+zscore,104,spike,co2_ppm,True,0.3333333333333333
+zscore,104,dropout,both,False,0.0
+zscore,104,stuck,co2_ppm,False,0.0
+zscore,104,dropout,both,False,0.0
+zscore,104,spike,temp_c,True,1.0
+zscore,104,drift,co2_ppm,False,0.0
+zscore,104,dropout,both,False,0.0
+zscore,104,spike,temp_c,True,0.3333333333333333
+zscore,104,spike,co2_ppm,True,1.0
+zscore,104,dropout,both,False,0.0
+zscore,104,spike,co2_ppm,True,0.5
+zscore,104,bias,temp_c,True,0.9931972789115646
+zscore,104,spike,temp_c,True,0.3333333333333333
+zscore,104,drift,temp_c,True,0.4725274725274725
+zscore,104,spike,temp_c,True,0.3333333333333333
+zscore,104,spike,temp_c,True,1.0
+zscore,104,spike,co2_ppm,True,1.0
+zscore,104,spike,temp_c,True,0.3333333333333333
+zscore,104,spike,co2_ppm,True,0.3333333333333333
+zscore,104,bias,co2_ppm,True,0.00625
+zscore,104,spike,co2_ppm,True,0.3333333333333333
+zscore,104,stuck,co2_ppm,False,0.0
+zscore,104,drift,co2_ppm,False,0.0
+zscore,104,stuck,co2_ppm,False,0.0
+zscore,104,dropout,both,False,0.0
+zscore,104,spike,co2_ppm,True,0.5
+zscore,104,dropout,both,False,0.0
+zscore,104,spike,temp_c,True,0.3333333333333333
+zscore,104,stuck,temp_c,False,0.0
+zscore,104,spike,temp_c,True,0.5
+iforest,104,bias,temp_c,True,0.010101010101010102
+iforest,104,drift,co2_ppm,False,0.0
+iforest,104,bias,temp_c,True,0.10658307210031348
+iforest,104,stuck,temp_c,True,0.8817204301075269
+iforest,104,bias,co2_ppm,False,0.0
+iforest,104,stuck,temp_c,False,0.0
+iforest,104,spike,co2_ppm,True,0.3333333333333333
+iforest,104,dropout,both,False,0.0
+iforest,104,stuck,co2_ppm,False,0.0
+iforest,104,dropout,both,False,0.0
+iforest,104,spike,temp_c,False,0.0
+iforest,104,drift,co2_ppm,False,0.0
+iforest,104,dropout,both,False,0.0
+iforest,104,spike,temp_c,True,0.3333333333333333
+iforest,104,spike,co2_ppm,True,1.0
+iforest,104,dropout,both,False,0.0
+iforest,104,spike,co2_ppm,True,0.5
+iforest,104,bias,temp_c,True,0.0022675736961451248
+iforest,104,spike,temp_c,True,1.0
+iforest,104,drift,temp_c,True,0.006593406593406593
+iforest,104,spike,temp_c,True,0.6666666666666666
+iforest,104,spike,temp_c,True,1.0
+iforest,104,spike,co2_ppm,True,1.0
+iforest,104,spike,temp_c,True,0.3333333333333333
+iforest,104,spike,co2_ppm,True,1.0
+iforest,104,bias,co2_ppm,False,0.0
+iforest,104,spike,co2_ppm,True,0.3333333333333333
+iforest,104,stuck,co2_ppm,False,0.0
+iforest,104,drift,co2_ppm,False,0.0
+iforest,104,stuck,co2_ppm,False,0.0
+iforest,104,dropout,both,False,0.0
+iforest,104,spike,co2_ppm,True,0.5
+iforest,104,dropout,both,False,0.0
+iforest,104,spike,temp_c,True,0.3333333333333333
+iforest,104,stuck,temp_c,False,0.0
+iforest,104,spike,temp_c,True,0.5
+autoencoder,104,bias,temp_c,True,1.0
+autoencoder,104,drift,co2_ppm,False,0.0
+autoencoder,104,bias,temp_c,True,1.0
+autoencoder,104,stuck,temp_c,True,0.9032258064516129
+autoencoder,104,bias,co2_ppm,False,0.0
+autoencoder,104,stuck,temp_c,True,0.3543307086614173
+autoencoder,104,spike,co2_ppm,True,1.0
+autoencoder,104,dropout,both,False,0.0
+autoencoder,104,stuck,co2_ppm,False,0.0
+autoencoder,104,dropout,both,False,0.0
+autoencoder,104,spike,temp_c,True,1.0
+autoencoder,104,drift,co2_ppm,False,0.0
+autoencoder,104,dropout,both,False,0.0
+autoencoder,104,spike,temp_c,True,1.0
+autoencoder,104,spike,co2_ppm,True,1.0
+autoencoder,104,dropout,both,True,0.8641975308641975
+autoencoder,104,spike,co2_ppm,True,1.0
+autoencoder,104,bias,temp_c,True,1.0
+autoencoder,104,spike,temp_c,True,1.0
+autoencoder,104,drift,temp_c,True,0.8417582417582418
+autoencoder,104,spike,temp_c,True,1.0
+autoencoder,104,spike,temp_c,True,1.0
+autoencoder,104,spike,co2_ppm,True,1.0
+autoencoder,104,spike,temp_c,True,1.0
+autoencoder,104,spike,co2_ppm,True,1.0
+autoencoder,104,bias,co2_ppm,False,0.0
+autoencoder,104,spike,co2_ppm,True,1.0
+autoencoder,104,stuck,co2_ppm,False,0.0
+autoencoder,104,drift,co2_ppm,True,0.0015220700152207
+autoencoder,104,stuck,co2_ppm,False,0.0
+autoencoder,104,dropout,both,False,0.0
+autoencoder,104,spike,co2_ppm,True,1.0
+autoencoder,104,dropout,both,False,0.0
+autoencoder,104,spike,temp_c,True,1.0
+autoencoder,104,stuck,temp_c,False,0.0
+autoencoder,104,spike,temp_c,True,1.0
+правила + autoencoder,104,bias,temp_c,True,1.0
+правила + autoencoder,104,drift,co2_ppm,False,0.0
+правила + autoencoder,104,bias,temp_c,True,1.0
+правила + autoencoder,104,stuck,temp_c,True,0.9032258064516129
+правила + autoencoder,104,bias,co2_ppm,False,0.0
+правила + autoencoder,104,stuck,temp_c,True,0.889763779527559
+правила + autoencoder,104,spike,co2_ppm,True,1.0
+правила + autoencoder,104,dropout,both,True,0.9846153846153847
+правила + autoencoder,104,stuck,co2_ppm,True,0.9243243243243243
+правила + autoencoder,104,dropout,both,True,0.9655172413793104
+правила + autoencoder,104,spike,temp_c,True,1.0
+правила + autoencoder,104,drift,co2_ppm,False,0.0
+правила + autoencoder,104,dropout,both,True,0.9886363636363636
+правила + autoencoder,104,spike,temp_c,True,1.0
+правила + autoencoder,104,spike,co2_ppm,True,1.0
+правила + autoencoder,104,dropout,both,True,0.9876543209876543
+правила + autoencoder,104,spike,co2_ppm,True,1.0
+правила + autoencoder,104,bias,temp_c,True,1.0
+правила + autoencoder,104,spike,temp_c,True,1.0
+правила + autoencoder,104,drift,temp_c,True,0.8417582417582418
+правила + autoencoder,104,spike,temp_c,True,1.0
+правила + autoencoder,104,spike,temp_c,True,1.0
+правила + autoencoder,104,spike,co2_ppm,True,1.0
+правила + autoencoder,104,spike,temp_c,True,1.0
+правила + autoencoder,104,spike,co2_ppm,True,1.0
+правила + autoencoder,104,bias,co2_ppm,False,0.0
+правила + autoencoder,104,spike,co2_ppm,True,1.0
+правила + autoencoder,104,stuck,co2_ppm,True,0.8782608695652174
+правила + autoencoder,104,drift,co2_ppm,True,0.0060882800608828
+правила + autoencoder,104,stuck,co2_ppm,True,0.9251336898395722
+правила + autoencoder,104,dropout,both,True,0.9230769230769231
+правила + autoencoder,104,spike,co2_ppm,True,1.0
+правила + autoencoder,104,dropout,both,True,0.9838709677419355
+правила + autoencoder,104,spike,temp_c,True,1.0
+правила + autoencoder,104,stuck,temp_c,True,0.8955223880597015
+правила + autoencoder,104,spike,temp_c,True,1.0
+правила,105,drift,co2_ppm,False,0.0
+правила,105,spike,co2_ppm,True,0.3333333333333333
+правила,105,bias,co2_ppm,False,0.0
+правила,105,spike,co2_ppm,True,1.0
+правила,105,spike,temp_c,True,0.5
+правила,105,dropout,both,True,0.9914529914529915
+правила,105,dropout,both,True,0.9913793103448276
+правила,105,spike,temp_c,True,0.5
+правила,105,drift,co2_ppm,False,0.0
+правила,105,stuck,co2_ppm,True,0.8931297709923665
+правила,105,drift,co2_ppm,False,0.0
+правила,105,drift,co2_ppm,False,0.0
+правила,105,spike,temp_c,True,0.3333333333333333
+правила,105,bias,co2_ppm,False,0.0
+правила,105,spike,co2_ppm,True,1.0
+правила,105,stuck,co2_ppm,True,0.9204545454545454
+правила,105,spike,co2_ppm,True,1.0
+правила,105,dropout,both,True,0.96
+правила,105,spike,co2_ppm,True,1.0
+правила,105,stuck,temp_c,True,0.910828025477707
+правила,105,spike,temp_c,True,0.5
+правила,105,dropout,both,True,0.9876543209876543
+правила,105,spike,temp_c,True,0.5
+правила,105,spike,temp_c,True,1.0
+правила,105,stuck,temp_c,True,0.8727272727272727
+правила,105,dropout,both,True,0.98989898989899
+правила,105,stuck,co2_ppm,True,0.9414225941422594
+правила,105,spike,co2_ppm,True,1.0
+правила,105,bias,temp_c,True,0.9822616407982262
+правила,105,bias,temp_c,True,0.978021978021978
+правила,105,bias,temp_c,True,0.9719298245614035
+правила,105,dropout,both,True,0.9861111111111112
+правила,105,spike,co2_ppm,True,1.0
+правила,105,stuck,co2_ppm,True,0.9234972677595629
+правила,105,spike,temp_c,True,1.0
+правила,105,spike,temp_c,True,0.5
+zscore,105,drift,co2_ppm,False,0.0
+zscore,105,spike,co2_ppm,True,0.3333333333333333
+zscore,105,bias,co2_ppm,True,0.002702702702702703
+zscore,105,spike,co2_ppm,True,1.0
+zscore,105,spike,temp_c,True,0.5
+zscore,105,dropout,both,False,0.0
+zscore,105,dropout,both,False,0.0
+zscore,105,spike,temp_c,True,0.5
+zscore,105,drift,co2_ppm,True,0.0017857142857142857
+zscore,105,stuck,co2_ppm,False,0.0
+zscore,105,drift,co2_ppm,True,0.008948545861297539
+zscore,105,drift,co2_ppm,False,0.0
+zscore,105,spike,temp_c,True,0.3333333333333333
+zscore,105,bias,co2_ppm,True,0.002352941176470588
+zscore,105,spike,co2_ppm,True,1.0
+zscore,105,stuck,co2_ppm,False,0.0
+zscore,105,spike,co2_ppm,True,0.5
+zscore,105,dropout,both,False,0.0
+zscore,105,spike,co2_ppm,True,1.0
+zscore,105,stuck,temp_c,True,0.6687898089171974
+zscore,105,spike,temp_c,True,0.5
+zscore,105,dropout,both,False,0.0
+zscore,105,spike,temp_c,True,0.5
+zscore,105,spike,temp_c,True,1.0
+zscore,105,stuck,temp_c,True,0.08181818181818182
+zscore,105,dropout,both,False,0.0
+zscore,105,stuck,co2_ppm,False,0.0
+zscore,105,spike,co2_ppm,True,0.3333333333333333
+zscore,105,bias,temp_c,True,0.9933481152993349
+zscore,105,bias,temp_c,True,0.9917582417582418
+zscore,105,bias,temp_c,True,0.9894736842105263
+zscore,105,dropout,both,False,0.0
+zscore,105,spike,co2_ppm,True,0.5
+zscore,105,stuck,co2_ppm,False,0.0
+zscore,105,spike,temp_c,True,1.0
+zscore,105,spike,temp_c,True,0.5
+iforest,105,drift,co2_ppm,False,0.0
+iforest,105,spike,co2_ppm,True,0.3333333333333333
+iforest,105,bias,co2_ppm,True,0.013513513513513514
+iforest,105,spike,co2_ppm,True,1.0
+iforest,105,spike,temp_c,True,0.5
+iforest,105,dropout,both,False,0.0
+iforest,105,dropout,both,False,0.0
+iforest,105,spike,temp_c,True,0.5
+iforest,105,drift,co2_ppm,True,0.0017857142857142857
+iforest,105,stuck,co2_ppm,False,0.0
+iforest,105,drift,co2_ppm,False,0.0
+iforest,105,drift,co2_ppm,False,0.0
+iforest,105,spike,temp_c,True,0.6666666666666666
+iforest,105,bias,co2_ppm,True,0.009411764705882352
+iforest,105,spike,co2_ppm,True,1.0
+iforest,105,stuck,co2_ppm,False,0.0
+iforest,105,spike,co2_ppm,True,0.5
+iforest,105,dropout,both,False,0.0
+iforest,105,spike,co2_ppm,True,1.0
+iforest,105,stuck,temp_c,True,0.9235668789808917
+iforest,105,spike,temp_c,True,0.5
+iforest,105,dropout,both,False,0.0
+iforest,105,spike,temp_c,True,0.5
+iforest,105,spike,temp_c,True,1.0
+iforest,105,stuck,temp_c,True,0.06363636363636363
+iforest,105,dropout,both,False,0.0
+iforest,105,stuck,co2_ppm,False,0.0
+iforest,105,spike,co2_ppm,True,1.0
+iforest,105,bias,temp_c,True,0.004434589800443459
+iforest,105,bias,temp_c,True,0.008241758241758242
+iforest,105,bias,temp_c,True,0.05263157894736842
+iforest,105,dropout,both,False,0.0
+iforest,105,spike,co2_ppm,False,0.0
+iforest,105,stuck,co2_ppm,False,0.0
+iforest,105,spike,temp_c,True,1.0
+iforest,105,spike,temp_c,True,0.5
+autoencoder,105,drift,co2_ppm,False,0.0
+autoencoder,105,spike,co2_ppm,True,1.0
+autoencoder,105,bias,co2_ppm,True,0.008108108108108109
+autoencoder,105,spike,co2_ppm,True,1.0
+autoencoder,105,spike,temp_c,True,1.0
+autoencoder,105,dropout,both,False,0.0
+autoencoder,105,dropout,both,False,0.0
+autoencoder,105,spike,temp_c,True,1.0
+autoencoder,105,drift,co2_ppm,False,0.0
+autoencoder,105,stuck,co2_ppm,False,0.0
+autoencoder,105,drift,co2_ppm,False,0.0
+autoencoder,105,drift,co2_ppm,False,0.0
+autoencoder,105,spike,temp_c,True,1.0
+autoencoder,105,bias,co2_ppm,False,0.0
+autoencoder,105,spike,co2_ppm,True,1.0
+autoencoder,105,stuck,co2_ppm,False,0.0
+autoencoder,105,spike,co2_ppm,True,1.0
+autoencoder,105,dropout,both,False,0.0
+autoencoder,105,spike,co2_ppm,True,1.0
+autoencoder,105,stuck,temp_c,True,0.6687898089171974
+autoencoder,105,spike,temp_c,True,1.0
+autoencoder,105,dropout,both,False,0.0
+autoencoder,105,spike,temp_c,True,1.0
+autoencoder,105,spike,temp_c,True,1.0
+autoencoder,105,stuck,temp_c,True,0.7636363636363637
+autoencoder,105,dropout,both,False,0.0
+autoencoder,105,stuck,co2_ppm,True,0.0041841004184100415
+autoencoder,105,spike,co2_ppm,True,1.0
+autoencoder,105,bias,temp_c,True,1.0
+autoencoder,105,bias,temp_c,True,1.0
+autoencoder,105,bias,temp_c,True,1.0
+autoencoder,105,dropout,both,False,0.0
+autoencoder,105,spike,co2_ppm,True,1.0
+autoencoder,105,stuck,co2_ppm,False,0.0
+autoencoder,105,spike,temp_c,True,1.0
+autoencoder,105,spike,temp_c,True,1.0
+правила + autoencoder,105,drift,co2_ppm,False,0.0
+правила + autoencoder,105,spike,co2_ppm,True,1.0
+правила + autoencoder,105,bias,co2_ppm,True,0.008108108108108109
+правила + autoencoder,105,spike,co2_ppm,True,1.0
+правила + autoencoder,105,spike,temp_c,True,1.0
+правила + autoencoder,105,dropout,both,True,0.9914529914529915
+правила + autoencoder,105,dropout,both,True,0.9913793103448276
+правила + autoencoder,105,spike,temp_c,True,1.0
+правила + autoencoder,105,drift,co2_ppm,False,0.0
+правила + autoencoder,105,stuck,co2_ppm,True,0.8931297709923665
+правила + autoencoder,105,drift,co2_ppm,False,0.0
+правила + autoencoder,105,drift,co2_ppm,False,0.0
+правила + autoencoder,105,spike,temp_c,True,1.0
+правила + autoencoder,105,bias,co2_ppm,False,0.0
+правила + autoencoder,105,spike,co2_ppm,True,1.0
+правила + autoencoder,105,stuck,co2_ppm,True,0.9204545454545454
+правила + autoencoder,105,spike,co2_ppm,True,1.0
+правила + autoencoder,105,dropout,both,True,0.96
+правила + autoencoder,105,spike,co2_ppm,True,1.0
+правила + autoencoder,105,stuck,temp_c,True,0.910828025477707
+правила + autoencoder,105,spike,temp_c,True,1.0
+правила + autoencoder,105,dropout,both,True,0.9876543209876543
+правила + autoencoder,105,spike,temp_c,True,1.0
+правила + autoencoder,105,spike,temp_c,True,1.0
+правила + autoencoder,105,stuck,temp_c,True,0.8727272727272727
+правила + autoencoder,105,dropout,both,True,0.98989898989899
+правила + autoencoder,105,stuck,co2_ppm,True,0.9414225941422594
+правила + autoencoder,105,spike,co2_ppm,True,1.0
+правила + autoencoder,105,bias,temp_c,True,1.0
+правила + autoencoder,105,bias,temp_c,True,1.0
+правила + autoencoder,105,bias,temp_c,True,1.0
+правила + autoencoder,105,dropout,both,True,0.9861111111111112
+правила + autoencoder,105,spike,co2_ppm,True,1.0
+правила + autoencoder,105,stuck,co2_ppm,True,0.9234972677595629
+правила + autoencoder,105,spike,temp_c,True,1.0
+правила + autoencoder,105,spike,temp_c,True,1.0
+правила,106,drift,co2_ppm,False,0.0
+правила,106,drift,temp_c,True,0.0512
+правила,106,bias,temp_c,True,0.975975975975976
+правила,106,spike,co2_ppm,True,1.0
+правила,106,spike,co2_ppm,True,1.0
+правила,106,spike,temp_c,True,1.0
+правила,106,stuck,co2_ppm,True,0.7910447761194029
+правила,106,spike,temp_c,True,1.0
+правила,106,stuck,co2_ppm,True,0.9401709401709402
+правила,106,dropout,both,True,0.9906542056074766
+правила,106,drift,co2_ppm,False,0.0
+правила,106,stuck,co2_ppm,True,0.8181818181818182
+правила,106,bias,co2_ppm,False,0.0
+правила,106,dropout,both,True,0.9895833333333334
+правила,106,drift,co2_ppm,False,0.0
+правила,106,bias,temp_c,True,0.9585492227979274
+правила,106,spike,co2_ppm,True,1.0
+правила,106,stuck,co2_ppm,True,0.9310344827586207
+правила,106,spike,co2_ppm,True,1.0
+правила,106,spike,temp_c,True,0.3333333333333333
+правила,106,spike,temp_c,True,0.3333333333333333
+правила,106,dropout,both,True,0.9914529914529915
+правила,106,bias,temp_c,True,0.9737704918032787
+правила,106,stuck,co2_ppm,True,0.851063829787234
+правила,106,spike,co2_ppm,True,1.0
+правила,106,spike,co2_ppm,True,1.0
+правила,106,spike,temp_c,True,0.3333333333333333
+правила,106,dropout,both,True,0.9787234042553191
+правила,106,spike,co2_ppm,True,0.3333333333333333
+правила,106,spike,temp_c,True,0.5
+правила,106,spike,temp_c,True,0.3333333333333333
+правила,106,dropout,both,True,0.975609756097561
+правила,106,bias,co2_ppm,False,0.0
+правила,106,spike,temp_c,True,0.3333333333333333
+правила,106,stuck,co2_ppm,True,0.9119496855345912
+правила,106,dropout,both,True,0.9897959183673469
+zscore,106,drift,co2_ppm,False,0.0
+zscore,106,drift,temp_c,True,0.2608
+zscore,106,bias,temp_c,True,0.987987987987988
+zscore,106,spike,co2_ppm,True,1.0
+zscore,106,spike,co2_ppm,True,1.0
+zscore,106,spike,temp_c,True,1.0
+zscore,106,stuck,co2_ppm,False,0.0
+zscore,106,spike,temp_c,True,1.0
+zscore,106,stuck,co2_ppm,False,0.0
+zscore,106,dropout,both,False,0.0
+zscore,106,drift,co2_ppm,True,0.03140096618357488
+zscore,106,stuck,co2_ppm,False,0.0
+zscore,106,bias,co2_ppm,True,0.0022172949002217295
+zscore,106,dropout,both,False,0.0
+zscore,106,drift,co2_ppm,False,0.0
+zscore,106,bias,temp_c,True,0.9844559585492227
+zscore,106,spike,co2_ppm,True,1.0
+zscore,106,stuck,co2_ppm,False,0.0
+zscore,106,spike,co2_ppm,True,1.0
+zscore,106,spike,temp_c,True,0.3333333333333333
+zscore,106,spike,temp_c,True,0.3333333333333333
+zscore,106,dropout,both,False,0.0
+zscore,106,bias,temp_c,True,0.9868852459016394
+zscore,106,stuck,co2_ppm,False,0.0
+zscore,106,spike,co2_ppm,True,0.5
+zscore,106,spike,co2_ppm,True,0.5
+zscore,106,spike,temp_c,True,0.3333333333333333
+zscore,106,dropout,both,False,0.0
+zscore,106,spike,co2_ppm,True,0.3333333333333333
+zscore,106,spike,temp_c,True,0.5
+zscore,106,spike,temp_c,True,0.3333333333333333
+zscore,106,dropout,both,False,0.0
+zscore,106,bias,co2_ppm,True,0.003355704697986577
+zscore,106,spike,temp_c,True,0.3333333333333333
+zscore,106,stuck,co2_ppm,False,0.0
+zscore,106,dropout,both,False,0.0
+iforest,106,drift,co2_ppm,False,0.0
+iforest,106,drift,temp_c,False,0.0
+iforest,106,bias,temp_c,True,0.03003003003003003
+iforest,106,spike,co2_ppm,True,1.0
+iforest,106,spike,co2_ppm,True,1.0
+iforest,106,spike,temp_c,True,1.0
+iforest,106,stuck,co2_ppm,False,0.0
+iforest,106,spike,temp_c,True,1.0
+iforest,106,stuck,co2_ppm,False,0.0
+iforest,106,dropout,both,False,0.0
+iforest,106,drift,co2_ppm,True,0.07729468599033816
+iforest,106,stuck,co2_ppm,False,0.0
+iforest,106,bias,co2_ppm,False,0.0
+iforest,106,dropout,both,False,0.0
+iforest,106,drift,co2_ppm,True,0.008368200836820083
+iforest,106,bias,temp_c,True,0.0051813471502590676
+iforest,106,spike,co2_ppm,True,1.0
+iforest,106,stuck,co2_ppm,False,0.0
+iforest,106,spike,co2_ppm,True,1.0
+iforest,106,spike,temp_c,False,0.0
+iforest,106,spike,temp_c,True,1.0
+iforest,106,dropout,both,False,0.0
+iforest,106,bias,temp_c,True,0.029508196721311476
+iforest,106,stuck,co2_ppm,False,0.0
+iforest,106,spike,co2_ppm,True,0.5
+iforest,106,spike,co2_ppm,True,0.5
+iforest,106,spike,temp_c,False,0.0
+iforest,106,dropout,both,False,0.0
+iforest,106,spike,co2_ppm,True,0.3333333333333333
+iforest,106,spike,temp_c,True,1.0
+iforest,106,spike,temp_c,True,1.0
+iforest,106,dropout,both,False,0.0
+iforest,106,bias,co2_ppm,False,0.0
+iforest,106,spike,temp_c,True,0.3333333333333333
+iforest,106,stuck,co2_ppm,False,0.0
+iforest,106,dropout,both,False,0.0
+autoencoder,106,drift,co2_ppm,True,0.003656307129798903
+autoencoder,106,drift,temp_c,True,0.8048
+autoencoder,106,bias,temp_c,True,1.0
+autoencoder,106,spike,co2_ppm,False,0.0
+autoencoder,106,spike,co2_ppm,True,1.0
+autoencoder,106,spike,temp_c,True,1.0
+autoencoder,106,stuck,co2_ppm,False,0.0
+autoencoder,106,spike,temp_c,True,1.0
+autoencoder,106,stuck,co2_ppm,False,0.0
+autoencoder,106,dropout,both,False,0.0
+autoencoder,106,drift,co2_ppm,True,0.0024154589371980675
+autoencoder,106,stuck,co2_ppm,False,0.0
+autoencoder,106,bias,co2_ppm,True,0.004434589800443459
+autoencoder,106,dropout,both,False,0.0
+autoencoder,106,drift,co2_ppm,False,0.0
+autoencoder,106,bias,temp_c,True,1.0
+autoencoder,106,spike,co2_ppm,True,1.0
+autoencoder,106,stuck,co2_ppm,False,0.0
+autoencoder,106,spike,co2_ppm,True,1.0
+autoencoder,106,spike,temp_c,True,1.0
+autoencoder,106,spike,temp_c,True,1.0
+autoencoder,106,dropout,both,False,0.0
+autoencoder,106,bias,temp_c,True,1.0
+autoencoder,106,stuck,co2_ppm,True,0.010638297872340425
+autoencoder,106,spike,co2_ppm,True,1.0
+autoencoder,106,spike,co2_ppm,True,1.0
+autoencoder,106,spike,temp_c,True,1.0
+autoencoder,106,dropout,both,False,0.0
+autoencoder,106,spike,co2_ppm,True,1.0
+autoencoder,106,spike,temp_c,True,1.0
+autoencoder,106,spike,temp_c,True,1.0
+autoencoder,106,dropout,both,False,0.0
+autoencoder,106,bias,co2_ppm,False,0.0
+autoencoder,106,spike,temp_c,True,1.0
+autoencoder,106,stuck,co2_ppm,False,0.0
+autoencoder,106,dropout,both,False,0.0
+правила + autoencoder,106,drift,co2_ppm,True,0.003656307129798903
+правила + autoencoder,106,drift,temp_c,True,0.8048
+правила + autoencoder,106,bias,temp_c,True,1.0
+правила + autoencoder,106,spike,co2_ppm,True,1.0
+правила + autoencoder,106,spike,co2_ppm,True,1.0
+правила + autoencoder,106,spike,temp_c,True,1.0
+правила + autoencoder,106,stuck,co2_ppm,True,0.7910447761194029
+правила + autoencoder,106,spike,temp_c,True,1.0
+правила + autoencoder,106,stuck,co2_ppm,True,0.9401709401709402
+правила + autoencoder,106,dropout,both,True,0.9906542056074766
+правила + autoencoder,106,drift,co2_ppm,True,0.0024154589371980675
+правила + autoencoder,106,stuck,co2_ppm,True,0.8181818181818182
+правила + autoencoder,106,bias,co2_ppm,True,0.004434589800443459
+правила + autoencoder,106,dropout,both,True,0.9895833333333334
+правила + autoencoder,106,drift,co2_ppm,False,0.0
+правила + autoencoder,106,bias,temp_c,True,1.0
+правила + autoencoder,106,spike,co2_ppm,True,1.0
+правила + autoencoder,106,stuck,co2_ppm,True,0.9310344827586207
+правила + autoencoder,106,spike,co2_ppm,True,1.0
+правила + autoencoder,106,spike,temp_c,True,1.0
+правила + autoencoder,106,spike,temp_c,True,1.0
+правила + autoencoder,106,dropout,both,True,0.9914529914529915
+правила + autoencoder,106,bias,temp_c,True,1.0
+правила + autoencoder,106,stuck,co2_ppm,True,0.851063829787234
+правила + autoencoder,106,spike,co2_ppm,True,1.0
+правила + autoencoder,106,spike,co2_ppm,True,1.0
+правила + autoencoder,106,spike,temp_c,True,1.0
+правила + autoencoder,106,dropout,both,True,0.9787234042553191
+правила + autoencoder,106,spike,co2_ppm,True,1.0
+правила + autoencoder,106,spike,temp_c,True,1.0
+правила + autoencoder,106,spike,temp_c,True,1.0
+правила + autoencoder,106,dropout,both,True,0.975609756097561
+правила + autoencoder,106,bias,co2_ppm,False,0.0
+правила + autoencoder,106,spike,temp_c,True,1.0
+правила + autoencoder,106,stuck,co2_ppm,True,0.9119496855345912
+правила + autoencoder,106,dropout,both,True,0.9897959183673469
+правила,107,dropout,both,True,0.9375
+правила,107,bias,co2_ppm,False,0.0
+правила,107,dropout,both,True,0.96
+правила,107,spike,temp_c,True,0.3333333333333333
+правила,107,spike,temp_c,True,0.5
+правила,107,drift,co2_ppm,False,0.0
+правила,107,dropout,both,True,0.9866666666666667
+правила,107,bias,co2_ppm,False,0.0
+правила,107,bias,co2_ppm,True,0.0022471910112359553
+правила,107,stuck,co2_ppm,True,0.7878787878787878
+правила,107,stuck,co2_ppm,True,0.9054054054054054
+правила,107,spike,co2_ppm,True,1.0
+правила,107,spike,co2_ppm,True,1.0
+правила,107,spike,co2_ppm,True,1.0
+правила,107,spike,temp_c,True,1.0
+правила,107,spike,temp_c,True,0.3333333333333333
+правила,107,spike,co2_ppm,True,0.5
+правила,107,drift,co2_ppm,False,0.0
+правила,107,bias,temp_c,True,0.9620853080568721
+правила,107,spike,co2_ppm,True,1.0
+правила,107,stuck,temp_c,True,0.8227848101265823
+правила,107,bias,temp_c,True,0.9682539682539683
+правила,107,drift,co2_ppm,False,0.0
+правила,107,spike,co2_ppm,True,1.0
+правила,107,stuck,temp_c,True,0.8738738738738738
+правила,107,spike,temp_c,True,0.3333333333333333
+правила,107,dropout,both,True,0.9916666666666667
+правила,107,stuck,temp_c,True,0.9041095890410958
+правила,107,spike,temp_c,True,1.0
+правила,107,dropout,both,True,0.9666666666666667
+правила,107,dropout,both,True,0.9827586206896551
+правила,107,spike,temp_c,True,0.3333333333333333
+правила,107,spike,temp_c,True,1.0
+правила,107,spike,temp_c,True,1.0
+правила,107,drift,co2_ppm,False,0.0
+правила,107,stuck,co2_ppm,True,0.9414225941422594
+zscore,107,dropout,both,False,0.0
+zscore,107,bias,co2_ppm,True,0.002320185614849188
+zscore,107,dropout,both,False,0.0
+zscore,107,spike,temp_c,True,0.3333333333333333
+zscore,107,spike,temp_c,True,0.5
+zscore,107,drift,co2_ppm,True,0.002109704641350211
+zscore,107,dropout,both,False,0.0
+zscore,107,bias,co2_ppm,True,0.003816793893129771
+zscore,107,bias,co2_ppm,True,0.0022471910112359553
+zscore,107,stuck,co2_ppm,False,0.0
+zscore,107,stuck,co2_ppm,False,0.0
+zscore,107,spike,co2_ppm,True,0.5
+zscore,107,spike,co2_ppm,True,1.0
+zscore,107,spike,co2_ppm,True,0.5
+zscore,107,spike,temp_c,True,1.0
+zscore,107,spike,temp_c,True,0.3333333333333333
+zscore,107,spike,co2_ppm,True,0.5
+zscore,107,drift,co2_ppm,True,0.052060737527114966
+zscore,107,bias,temp_c,True,0.990521327014218
+zscore,107,spike,co2_ppm,True,0.5
+zscore,107,stuck,temp_c,True,0.012658227848101266
+zscore,107,bias,temp_c,True,0.9880952380952381
+zscore,107,drift,co2_ppm,True,0.002277904328018223
+zscore,107,spike,co2_ppm,True,0.5
+zscore,107,stuck,temp_c,True,0.13513513513513514
+zscore,107,spike,temp_c,True,0.3333333333333333
+zscore,107,dropout,both,False,0.0
+zscore,107,stuck,temp_c,False,0.0
+zscore,107,spike,temp_c,True,1.0
+zscore,107,dropout,both,False,0.0
+zscore,107,dropout,both,False,0.0
+zscore,107,spike,temp_c,True,0.3333333333333333
+zscore,107,spike,temp_c,True,1.0
+zscore,107,spike,temp_c,True,1.0
+zscore,107,drift,co2_ppm,False,0.0
+zscore,107,stuck,co2_ppm,False,0.0
+iforest,107,dropout,both,False,0.0
+iforest,107,bias,co2_ppm,False,0.0
+iforest,107,dropout,both,False,0.0
+iforest,107,spike,temp_c,True,0.3333333333333333
+iforest,107,spike,temp_c,True,0.5
+iforest,107,drift,co2_ppm,True,0.002109704641350211
+iforest,107,dropout,both,False,0.0
+iforest,107,bias,co2_ppm,False,0.0
+iforest,107,bias,co2_ppm,True,0.008988764044943821
+iforest,107,stuck,co2_ppm,False,0.0
+iforest,107,stuck,co2_ppm,False,0.0
+iforest,107,spike,co2_ppm,True,0.5
+iforest,107,spike,co2_ppm,True,1.0
+iforest,107,spike,co2_ppm,True,0.5
+iforest,107,spike,temp_c,False,0.0
+iforest,107,spike,temp_c,False,0.0
+iforest,107,spike,co2_ppm,True,0.5
+iforest,107,drift,co2_ppm,True,0.13882863340563992
+iforest,107,bias,temp_c,True,0.07109004739336493
+iforest,107,spike,co2_ppm,True,1.0
+iforest,107,stuck,temp_c,False,0.0
+iforest,107,bias,temp_c,True,0.007936507936507936
+iforest,107,drift,co2_ppm,False,0.0
+iforest,107,spike,co2_ppm,True,0.5
+iforest,107,stuck,temp_c,False,0.0
+iforest,107,spike,temp_c,True,0.3333333333333333
+iforest,107,dropout,both,False,0.0
+iforest,107,stuck,temp_c,False,0.0
+iforest,107,spike,temp_c,True,1.0
+iforest,107,dropout,both,False,0.0
+iforest,107,dropout,both,False,0.0
+iforest,107,spike,temp_c,True,0.6666666666666666
+iforest,107,spike,temp_c,False,0.0
+iforest,107,spike,temp_c,True,1.0
+iforest,107,drift,co2_ppm,False,0.0
+iforest,107,stuck,co2_ppm,False,0.0
+autoencoder,107,dropout,both,False,0.0
+autoencoder,107,bias,co2_ppm,False,0.0
+autoencoder,107,dropout,both,False,0.0
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,drift,co2_ppm,False,0.0
+autoencoder,107,dropout,both,True,0.8666666666666667
+autoencoder,107,bias,co2_ppm,False,0.0
+autoencoder,107,bias,co2_ppm,False,0.0
+autoencoder,107,stuck,co2_ppm,False,0.0
+autoencoder,107,stuck,co2_ppm,False,0.0
+autoencoder,107,spike,co2_ppm,True,1.0
+autoencoder,107,spike,co2_ppm,True,1.0
+autoencoder,107,spike,co2_ppm,True,1.0
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,spike,co2_ppm,True,1.0
+autoencoder,107,drift,co2_ppm,False,0.0
+autoencoder,107,bias,temp_c,True,1.0
+autoencoder,107,spike,co2_ppm,True,1.0
+autoencoder,107,stuck,temp_c,False,0.0
+autoencoder,107,bias,temp_c,True,1.0
+autoencoder,107,drift,co2_ppm,True,0.002277904328018223
+autoencoder,107,spike,co2_ppm,True,1.0
+autoencoder,107,stuck,temp_c,True,0.17117117117117117
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,dropout,both,False,0.0
+autoencoder,107,stuck,temp_c,False,0.0
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,dropout,both,False,0.0
+autoencoder,107,dropout,both,False,0.0
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,spike,temp_c,True,1.0
+autoencoder,107,drift,co2_ppm,False,0.0
+autoencoder,107,stuck,co2_ppm,False,0.0
+правила + autoencoder,107,dropout,both,True,0.9375
+правила + autoencoder,107,bias,co2_ppm,False,0.0
+правила + autoencoder,107,dropout,both,True,0.96
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,drift,co2_ppm,False,0.0
+правила + autoencoder,107,dropout,both,True,0.9866666666666667
+правила + autoencoder,107,bias,co2_ppm,False,0.0
+правила + autoencoder,107,bias,co2_ppm,True,0.0022471910112359553
+правила + autoencoder,107,stuck,co2_ppm,True,0.7878787878787878
+правила + autoencoder,107,stuck,co2_ppm,True,0.9054054054054054
+правила + autoencoder,107,spike,co2_ppm,True,1.0
+правила + autoencoder,107,spike,co2_ppm,True,1.0
+правила + autoencoder,107,spike,co2_ppm,True,1.0
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,spike,co2_ppm,True,1.0
+правила + autoencoder,107,drift,co2_ppm,False,0.0
+правила + autoencoder,107,bias,temp_c,True,1.0
+правила + autoencoder,107,spike,co2_ppm,True,1.0
+правила + autoencoder,107,stuck,temp_c,True,0.8227848101265823
+правила + autoencoder,107,bias,temp_c,True,1.0
+правила + autoencoder,107,drift,co2_ppm,True,0.002277904328018223
+правила + autoencoder,107,spike,co2_ppm,True,1.0
+правила + autoencoder,107,stuck,temp_c,True,0.8738738738738738
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,dropout,both,True,0.9916666666666667
+правила + autoencoder,107,stuck,temp_c,True,0.9041095890410958
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,dropout,both,True,0.9666666666666667
+правила + autoencoder,107,dropout,both,True,0.9827586206896551
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,spike,temp_c,True,1.0
+правила + autoencoder,107,drift,co2_ppm,False,0.0
+правила + autoencoder,107,stuck,co2_ppm,True,0.9414225941422594
+правила,108,drift,temp_c,True,0.4607438016528926
+правила,108,spike,temp_c,True,0.3333333333333333
+правила,108,bias,co2_ppm,False,0.0
+правила,108,bias,temp_c,True,0.9802955665024631
+правила,108,dropout,both,True,0.9850746268656716
+правила,108,spike,temp_c,True,1.0
+правила,108,stuck,co2_ppm,True,0.9195402298850575
+правила,108,drift,co2_ppm,False,0.0
+правила,108,spike,temp_c,True,1.0
+правила,108,bias,co2_ppm,True,0.04129793510324484
+правила,108,spike,temp_c,True,0.5
+правила,108,stuck,co2_ppm,True,0.9366515837104072
+правила,108,bias,temp_c,True,0.9777777777777777
+правила,108,spike,temp_c,True,1.0
+правила,108,stuck,temp_c,True,0.7878787878787878
+правила,108,bias,temp_c,True,0.979381443298969
+правила,108,drift,co2_ppm,False,0.0
+правила,108,stuck,co2_ppm,True,0.8
+правила,108,dropout,both,True,0.9090909090909091
+правила,108,spike,co2_ppm,True,1.0
+правила,108,spike,co2_ppm,True,0.5
+правила,108,spike,temp_c,True,1.0
+правила,108,dropout,both,True,0.975
+правила,108,drift,temp_c,True,0.3477088948787062
+правила,108,spike,co2_ppm,True,1.0
+правила,108,dropout,both,True,0.9565217391304348
+правила,108,spike,temp_c,True,0.5
+правила,108,spike,co2_ppm,True,1.0
+правила,108,spike,temp_c,True,0.5
+правила,108,stuck,co2_ppm,True,0.8640776699029126
+правила,108,stuck,temp_c,True,0.7666666666666667
+правила,108,spike,co2_ppm,True,1.0
+правила,108,spike,co2_ppm,True,1.0
+правила,108,dropout,both,True,0.9722222222222222
+правила,108,dropout,both,True,0.9863013698630136
+правила,108,spike,co2_ppm,True,1.0
+zscore,108,drift,temp_c,True,0.5723140495867769
+zscore,108,spike,temp_c,True,0.3333333333333333
+zscore,108,bias,co2_ppm,True,0.0035971223021582736
+zscore,108,bias,temp_c,True,0.9926108374384236
+zscore,108,dropout,both,False,0.0
+zscore,108,spike,temp_c,True,1.0
+zscore,108,stuck,co2_ppm,False,0.0
+zscore,108,drift,co2_ppm,False,0.0
+zscore,108,spike,temp_c,True,1.0
+zscore,108,bias,co2_ppm,True,0.032448377581120944
+zscore,108,spike,temp_c,True,0.5
+zscore,108,stuck,co2_ppm,False,0.0
+zscore,108,bias,temp_c,True,0.9916666666666667
+zscore,108,spike,temp_c,True,1.0
+zscore,108,stuck,temp_c,False,0.0
+zscore,108,bias,temp_c,True,0.9922680412371134
+zscore,108,drift,co2_ppm,False,0.0
+zscore,108,stuck,co2_ppm,False,0.0
+zscore,108,dropout,both,False,0.0
+zscore,108,spike,co2_ppm,True,1.0
+zscore,108,spike,co2_ppm,True,0.5
+zscore,108,spike,temp_c,True,1.0
+zscore,108,dropout,both,False,0.0
+zscore,108,drift,temp_c,True,0.4797843665768194
+zscore,108,spike,co2_ppm,True,0.5
+zscore,108,dropout,both,False,0.0
+zscore,108,spike,temp_c,True,0.5
+zscore,108,spike,co2_ppm,True,0.3333333333333333
+zscore,108,spike,temp_c,True,0.5
+zscore,108,stuck,co2_ppm,False,0.0
+zscore,108,stuck,temp_c,False,0.0
+zscore,108,spike,co2_ppm,True,0.3333333333333333
+zscore,108,spike,co2_ppm,True,0.3333333333333333
+zscore,108,dropout,both,False,0.0
+zscore,108,dropout,both,False,0.0
+zscore,108,spike,co2_ppm,True,0.3333333333333333
+iforest,108,drift,temp_c,False,0.0
+iforest,108,spike,temp_c,True,1.0
+iforest,108,bias,co2_ppm,False,0.0
+iforest,108,bias,temp_c,True,0.06896551724137931
+iforest,108,dropout,both,False,0.0
+iforest,108,spike,temp_c,True,1.0
+iforest,108,stuck,co2_ppm,False,0.0
+iforest,108,drift,co2_ppm,False,0.0
+iforest,108,spike,temp_c,False,0.0
+iforest,108,bias,co2_ppm,True,0.0855457227138643
+iforest,108,spike,temp_c,True,1.0
+iforest,108,stuck,co2_ppm,False,0.0
+iforest,108,bias,temp_c,True,0.025
+iforest,108,spike,temp_c,True,1.0
+iforest,108,stuck,temp_c,False,0.0
+iforest,108,bias,temp_c,False,0.0
+iforest,108,drift,co2_ppm,False,0.0
+iforest,108,stuck,co2_ppm,False,0.0
+iforest,108,dropout,both,False,0.0
+iforest,108,spike,co2_ppm,True,1.0
+iforest,108,spike,co2_ppm,True,1.0
+iforest,108,spike,temp_c,True,1.0
+iforest,108,dropout,both,False,0.0
+iforest,108,drift,temp_c,True,0.0026954177897574125
+iforest,108,spike,co2_ppm,True,0.5
+iforest,108,dropout,both,False,0.0
+iforest,108,spike,temp_c,True,0.5
+iforest,108,spike,co2_ppm,True,0.3333333333333333
+iforest,108,spike,temp_c,False,0.0
+iforest,108,stuck,co2_ppm,False,0.0
+iforest,108,stuck,temp_c,False,0.0
+iforest,108,spike,co2_ppm,True,0.6666666666666666
+iforest,108,spike,co2_ppm,True,0.3333333333333333
+iforest,108,dropout,both,False,0.0
+iforest,108,dropout,both,False,0.0
+iforest,108,spike,co2_ppm,True,0.6666666666666666
+autoencoder,108,drift,temp_c,True,0.859504132231405
+autoencoder,108,spike,temp_c,True,1.0
+autoencoder,108,bias,co2_ppm,False,0.0
+autoencoder,108,bias,temp_c,True,1.0
+autoencoder,108,dropout,both,False,0.0
+autoencoder,108,spike,temp_c,True,1.0
+autoencoder,108,stuck,co2_ppm,False,0.0
+autoencoder,108,drift,co2_ppm,True,0.0028328611898017
+autoencoder,108,spike,temp_c,True,1.0
+autoencoder,108,bias,co2_ppm,True,0.0029498525073746312
+autoencoder,108,spike,temp_c,True,1.0
+autoencoder,108,stuck,co2_ppm,False,0.0
+autoencoder,108,bias,temp_c,True,1.0
+autoencoder,108,spike,temp_c,True,1.0
+autoencoder,108,stuck,temp_c,False,0.0
+autoencoder,108,bias,temp_c,True,1.0
+autoencoder,108,drift,co2_ppm,False,0.0
+autoencoder,108,stuck,co2_ppm,False,0.0
+autoencoder,108,dropout,both,False,0.0
+autoencoder,108,spike,co2_ppm,True,1.0
+autoencoder,108,spike,co2_ppm,True,1.0
+autoencoder,108,spike,temp_c,True,1.0
+autoencoder,108,dropout,both,False,0.0
+autoencoder,108,drift,temp_c,True,0.8301886792452831
+autoencoder,108,spike,co2_ppm,False,0.0
+autoencoder,108,dropout,both,True,0.6521739130434783
+autoencoder,108,spike,temp_c,True,1.0
+autoencoder,108,spike,co2_ppm,True,1.0
+autoencoder,108,spike,temp_c,True,1.0
+autoencoder,108,stuck,co2_ppm,False,0.0
+autoencoder,108,stuck,temp_c,False,0.0
+autoencoder,108,spike,co2_ppm,True,1.0
+autoencoder,108,spike,co2_ppm,True,1.0
+autoencoder,108,dropout,both,False,0.0
+autoencoder,108,dropout,both,False,0.0
+autoencoder,108,spike,co2_ppm,True,1.0
+правила + autoencoder,108,drift,temp_c,True,0.859504132231405
+правила + autoencoder,108,spike,temp_c,True,1.0
+правила + autoencoder,108,bias,co2_ppm,False,0.0
+правила + autoencoder,108,bias,temp_c,True,1.0
+правила + autoencoder,108,dropout,both,True,0.9850746268656716
+правила + autoencoder,108,spike,temp_c,True,1.0
+правила + autoencoder,108,stuck,co2_ppm,True,0.9195402298850575
+правила + autoencoder,108,drift,co2_ppm,True,0.0028328611898017
+правила + autoencoder,108,spike,temp_c,True,1.0
+правила + autoencoder,108,bias,co2_ppm,True,0.04424778761061947
+правила + autoencoder,108,spike,temp_c,True,1.0
+правила + autoencoder,108,stuck,co2_ppm,True,0.9366515837104072
+правила + autoencoder,108,bias,temp_c,True,1.0
+правила + autoencoder,108,spike,temp_c,True,1.0
+правила + autoencoder,108,stuck,temp_c,True,0.7878787878787878
+правила + autoencoder,108,bias,temp_c,True,1.0
+правила + autoencoder,108,drift,co2_ppm,False,0.0
+правила + autoencoder,108,stuck,co2_ppm,True,0.8
+правила + autoencoder,108,dropout,both,True,0.9090909090909091
+правила + autoencoder,108,spike,co2_ppm,True,1.0
+правила + autoencoder,108,spike,co2_ppm,True,1.0
+правила + autoencoder,108,spike,temp_c,True,1.0
+правила + autoencoder,108,dropout,both,True,0.975
+правила + autoencoder,108,drift,temp_c,True,0.8301886792452831
+правила + autoencoder,108,spike,co2_ppm,True,1.0
+правила + autoencoder,108,dropout,both,True,0.9565217391304348
+правила + autoencoder,108,spike,temp_c,True,1.0
+правила + autoencoder,108,spike,co2_ppm,True,1.0
+правила + autoencoder,108,spike,temp_c,True,1.0
+правила + autoencoder,108,stuck,co2_ppm,True,0.8640776699029126
+правила + autoencoder,108,stuck,temp_c,True,0.7666666666666667
+правила + autoencoder,108,spike,co2_ppm,True,1.0
+правила + autoencoder,108,spike,co2_ppm,True,1.0
+правила + autoencoder,108,dropout,both,True,0.9722222222222222
+правила + autoencoder,108,dropout,both,True,0.9863013698630136
+правила + autoencoder,108,spike,co2_ppm,True,1.0
+правила,109,stuck,co2_ppm,True,0.9166666666666666
+правила,109,drift,co2_ppm,False,0.0
+правила,109,bias,temp_c,True,0.9661016949152542
+правила,109,spike,temp_c,True,0.5
+правила,109,stuck,co2_ppm,True,0.9377777777777778
+правила,109,dropout,both,True,0.9891304347826086
+правила,109,dropout,both,True,0.9905660377358491
+правила,109,spike,temp_c,True,1.0
+правила,109,spike,temp_c,True,1.0
+правила,109,bias,co2_ppm,False,0.0
+правила,109,dropout,both,True,0.9814814814814815
+правила,109,stuck,co2_ppm,True,0.8541666666666666
+правила,109,dropout,both,True,0.9824561403508771
+правила,109,stuck,temp_c,True,0.9339622641509434
+правила,109,spike,co2_ppm,True,1.0
+правила,109,drift,co2_ppm,False,0.0
+правила,109,spike,temp_c,True,0.3333333333333333
+правила,109,stuck,co2_ppm,True,0.9125
+правила,109,spike,co2_ppm,True,1.0
+правила,109,spike,temp_c,True,0.5
+правила,109,bias,co2_ppm,True,0.003703703703703704
+правила,109,dropout,both,True,0.9852941176470589
+правила,109,spike,temp_c,True,0.5
+правила,109,spike,temp_c,True,0.3333333333333333
+правила,109,drift,temp_c,True,0.13117283950617284
+правила,109,bias,temp_c,True,0.9728813559322034
+правила,109,spike,temp_c,True,0.3333333333333333
+правила,109,spike,co2_ppm,True,1.0
+правила,109,stuck,temp_c,True,0.9113924050632911
+правила,109,spike,co2_ppm,True,0.3333333333333333
+правила,109,spike,temp_c,True,1.0
+правила,109,dropout,both,True,0.9897959183673469
+правила,109,bias,temp_c,True,0.9822222222222222
+правила,109,spike,co2_ppm,True,1.0
+правила,109,drift,co2_ppm,False,0.0
+правила,109,spike,temp_c,True,0.5
+zscore,109,stuck,co2_ppm,False,0.0
+zscore,109,drift,co2_ppm,False,0.0
+zscore,109,bias,temp_c,True,0.9872881355932204
+zscore,109,spike,temp_c,True,0.5
+zscore,109,stuck,co2_ppm,False,0.0
+zscore,109,dropout,both,False,0.0
+zscore,109,dropout,both,False,0.0
+zscore,109,spike,temp_c,True,1.0
+zscore,109,spike,temp_c,True,1.0
+zscore,109,bias,co2_ppm,True,0.02122641509433962
+zscore,109,dropout,both,False,0.0
+zscore,109,stuck,co2_ppm,False,0.0
+zscore,109,dropout,both,False,0.0
+zscore,109,stuck,temp_c,False,0.0
+zscore,109,spike,co2_ppm,True,1.0
+zscore,109,drift,co2_ppm,False,0.0
+zscore,109,spike,temp_c,True,0.3333333333333333
+zscore,109,stuck,co2_ppm,False,0.0
+zscore,109,spike,co2_ppm,True,1.0
+zscore,109,spike,temp_c,True,0.5
+zscore,109,bias,co2_ppm,True,0.003703703703703704
+zscore,109,dropout,both,False,0.0
+zscore,109,spike,temp_c,True,0.5
+zscore,109,spike,temp_c,True,0.3333333333333333
+zscore,109,drift,temp_c,True,0.2993827160493827
+zscore,109,bias,temp_c,True,0.9864406779661017
+zscore,109,spike,temp_c,True,0.3333333333333333
+zscore,109,spike,co2_ppm,True,0.3333333333333333
+zscore,109,stuck,temp_c,False,0.0
+zscore,109,spike,co2_ppm,True,0.3333333333333333
+zscore,109,spike,temp_c,True,1.0
+zscore,109,dropout,both,False,0.0
+zscore,109,bias,temp_c,True,0.9933333333333333
+zscore,109,spike,co2_ppm,True,0.5
+zscore,109,drift,co2_ppm,False,0.0
+zscore,109,spike,temp_c,True,0.5
+iforest,109,stuck,co2_ppm,False,0.0
+iforest,109,drift,co2_ppm,False,0.0
+iforest,109,bias,temp_c,True,0.2796610169491525
+iforest,109,spike,temp_c,True,0.5
+iforest,109,stuck,co2_ppm,False,0.0
+iforest,109,dropout,both,False,0.0
+iforest,109,dropout,both,False,0.0
+iforest,109,spike,temp_c,True,1.0
+iforest,109,spike,temp_c,True,1.0
+iforest,109,bias,co2_ppm,True,0.03773584905660377
+iforest,109,dropout,both,False,0.0
+iforest,109,stuck,co2_ppm,False,0.0
+iforest,109,dropout,both,False,0.0
+iforest,109,stuck,temp_c,False,0.0
+iforest,109,spike,co2_ppm,True,1.0
+iforest,109,drift,co2_ppm,False,0.0
+iforest,109,spike,temp_c,True,0.3333333333333333
+iforest,109,stuck,co2_ppm,False,0.0
+iforest,109,spike,co2_ppm,True,1.0
+iforest,109,spike,temp_c,True,1.0
+iforest,109,bias,co2_ppm,True,0.003703703703703704
+iforest,109,dropout,both,False,0.0
+iforest,109,spike,temp_c,True,1.0
+iforest,109,spike,temp_c,True,1.0
+iforest,109,drift,temp_c,False,0.0
+iforest,109,bias,temp_c,True,0.006779661016949152
+iforest,109,spike,temp_c,True,0.3333333333333333
+iforest,109,spike,co2_ppm,True,0.3333333333333333
+iforest,109,stuck,temp_c,False,0.0
+iforest,109,spike,co2_ppm,True,0.3333333333333333
+iforest,109,spike,temp_c,True,1.0
+iforest,109,dropout,both,False,0.0
+iforest,109,bias,temp_c,True,0.008888888888888889
+iforest,109,spike,co2_ppm,True,0.5
+iforest,109,drift,co2_ppm,False,0.0
+iforest,109,spike,temp_c,False,0.0
+autoencoder,109,stuck,co2_ppm,False,0.0
+autoencoder,109,drift,co2_ppm,False,0.0
+autoencoder,109,bias,temp_c,True,1.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,stuck,co2_ppm,False,0.0
+autoencoder,109,dropout,both,False,0.0
+autoencoder,109,dropout,both,False,0.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,bias,co2_ppm,True,0.0023584905660377358
+autoencoder,109,dropout,both,False,0.0
+autoencoder,109,stuck,co2_ppm,False,0.0
+autoencoder,109,dropout,both,False,0.0
+autoencoder,109,stuck,temp_c,True,0.5707547169811321
+autoencoder,109,spike,co2_ppm,True,1.0
+autoencoder,109,drift,co2_ppm,False,0.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,stuck,co2_ppm,False,0.0
+autoencoder,109,spike,co2_ppm,True,1.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,bias,co2_ppm,False,0.0
+autoencoder,109,dropout,both,False,0.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,drift,temp_c,True,0.8240740740740741
+autoencoder,109,bias,temp_c,True,1.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,spike,co2_ppm,True,1.0
+autoencoder,109,stuck,temp_c,False,0.0
+autoencoder,109,spike,co2_ppm,True,1.0
+autoencoder,109,spike,temp_c,True,1.0
+autoencoder,109,dropout,both,False,0.0
+autoencoder,109,bias,temp_c,True,1.0
+autoencoder,109,spike,co2_ppm,True,1.0
+autoencoder,109,drift,co2_ppm,False,0.0
+autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,stuck,co2_ppm,True,0.9166666666666666
+правила + autoencoder,109,drift,co2_ppm,False,0.0
+правила + autoencoder,109,bias,temp_c,True,1.0
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,stuck,co2_ppm,True,0.9377777777777778
+правила + autoencoder,109,dropout,both,True,0.9891304347826086
+правила + autoencoder,109,dropout,both,True,0.9905660377358491
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,bias,co2_ppm,True,0.0023584905660377358
+правила + autoencoder,109,dropout,both,True,0.9814814814814815
+правила + autoencoder,109,stuck,co2_ppm,True,0.8541666666666666
+правила + autoencoder,109,dropout,both,True,0.9824561403508771
+правила + autoencoder,109,stuck,temp_c,True,0.9339622641509434
+правила + autoencoder,109,spike,co2_ppm,True,1.0
+правила + autoencoder,109,drift,co2_ppm,False,0.0
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,stuck,co2_ppm,True,0.9125
+правила + autoencoder,109,spike,co2_ppm,True,1.0
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,bias,co2_ppm,True,0.003703703703703704
+правила + autoencoder,109,dropout,both,True,0.9852941176470589
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,drift,temp_c,True,0.8240740740740741
+правила + autoencoder,109,bias,temp_c,True,1.0
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,spike,co2_ppm,True,1.0
+правила + autoencoder,109,stuck,temp_c,True,0.9113924050632911
+правила + autoencoder,109,spike,co2_ppm,True,1.0
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила + autoencoder,109,dropout,both,True,0.9897959183673469
+правила + autoencoder,109,bias,temp_c,True,1.0
+правила + autoencoder,109,spike,co2_ppm,True,1.0
+правила + autoencoder,109,drift,co2_ppm,False,0.0
+правила + autoencoder,109,spike,temp_c,True,1.0
+правила,110,bias,co2_ppm,True,0.061224489795918366
+правила,110,spike,co2_ppm,True,0.3333333333333333
+правила,110,spike,co2_ppm,True,1.0
+правила,110,spike,co2_ppm,True,0.5
+правила,110,spike,temp_c,True,0.3333333333333333
+правила,110,dropout,both,True,0.9787234042553191
+правила,110,bias,temp_c,True,0.9806763285024155
+правила,110,spike,temp_c,True,0.3333333333333333
+правила,110,stuck,temp_c,True,0.9078947368421053
+правила,110,drift,temp_c,True,0.29922779922779924
+правила,110,bias,temp_c,True,0.9576719576719577
+правила,110,spike,co2_ppm,True,1.0
+правила,110,spike,co2_ppm,True,1.0
+правила,110,bias,temp_c,True,0.9827956989247312
+правила,110,stuck,co2_ppm,True,0.9247311827956989
+правила,110,drift,temp_c,True,0.05060728744939271
+правила,110,dropout,both,True,0.96875
+правила,110,bias,co2_ppm,True,0.0034482758620689655
+правила,110,drift,co2_ppm,False,0.0
+правила,110,spike,temp_c,True,0.5
+правила,110,spike,temp_c,True,1.0
+правила,110,stuck,temp_c,True,0.9084967320261438
+правила,110,dropout,both,True,0.96
+правила,110,spike,co2_ppm,True,1.0
+правила,110,spike,co2_ppm,True,1.0
+правила,110,spike,temp_c,True,1.0
+правила,110,drift,temp_c,True,0.2879120879120879
+правила,110,stuck,co2_ppm,True,0.9357798165137615
+правила,110,dropout,both,True,0.9743589743589743
+правила,110,dropout,both,True,0.9787234042553191
+правила,110,stuck,temp_c,True,0.9166666666666666
+правила,110,spike,co2_ppm,True,1.0
+правила,110,dropout,both,True,0.9852941176470589
+правила,110,spike,temp_c,True,0.5
+правила,110,spike,co2_ppm,True,1.0
+правила,110,stuck,co2_ppm,True,0.8181818181818182
+zscore,110,bias,co2_ppm,True,0.004081632653061225
+zscore,110,spike,co2_ppm,True,0.3333333333333333
+zscore,110,spike,co2_ppm,True,0.3333333333333333
+zscore,110,spike,co2_ppm,True,0.5
+zscore,110,spike,temp_c,True,0.3333333333333333
+zscore,110,dropout,both,False,0.0
+zscore,110,bias,temp_c,True,0.9927536231884058
+zscore,110,spike,temp_c,True,0.3333333333333333
+zscore,110,stuck,temp_c,True,0.5263157894736842
+zscore,110,drift,temp_c,True,0.42277992277992277
+zscore,110,bias,temp_c,True,0.9841269841269841
+zscore,110,spike,co2_ppm,True,1.0
+zscore,110,spike,co2_ppm,True,0.3333333333333333
+zscore,110,bias,temp_c,True,0.9935483870967742
+zscore,110,stuck,co2_ppm,False,0.0
+zscore,110,drift,temp_c,True,0.2813765182186235
+zscore,110,dropout,both,False,0.0
+zscore,110,bias,co2_ppm,True,0.09655172413793103
+zscore,110,drift,co2_ppm,True,0.03142857142857143
+zscore,110,spike,temp_c,True,0.5
+zscore,110,spike,temp_c,True,1.0
+zscore,110,stuck,temp_c,True,0.6797385620915033
+zscore,110,dropout,both,False,0.0
+zscore,110,spike,co2_ppm,True,0.3333333333333333
+zscore,110,spike,co2_ppm,True,0.3333333333333333
+zscore,110,spike,temp_c,True,1.0
+zscore,110,drift,temp_c,True,0.46593406593406594
+zscore,110,stuck,co2_ppm,False,0.0
+zscore,110,dropout,both,False,0.0
+zscore,110,dropout,both,False,0.0
+zscore,110,stuck,temp_c,False,0.0
+zscore,110,spike,co2_ppm,True,1.0
+zscore,110,dropout,both,False,0.0
+zscore,110,spike,temp_c,True,0.5
+zscore,110,spike,co2_ppm,True,0.3333333333333333
+zscore,110,stuck,co2_ppm,False,0.0
+iforest,110,bias,co2_ppm,False,0.0
+iforest,110,spike,co2_ppm,False,0.0
+iforest,110,spike,co2_ppm,True,0.3333333333333333
+iforest,110,spike,co2_ppm,True,1.0
+iforest,110,spike,temp_c,True,0.6666666666666666
+iforest,110,dropout,both,False,0.0
+iforest,110,bias,temp_c,True,0.021739130434782608
+iforest,110,spike,temp_c,True,0.6666666666666666
+iforest,110,stuck,temp_c,False,0.0
+iforest,110,drift,temp_c,True,0.04826254826254826
+iforest,110,bias,temp_c,True,0.042328042328042326
+iforest,110,spike,co2_ppm,True,1.0
+iforest,110,spike,co2_ppm,True,0.3333333333333333
+iforest,110,bias,temp_c,True,0.002150537634408602
+iforest,110,stuck,co2_ppm,False,0.0
+iforest,110,drift,temp_c,True,0.0020242914979757085
+iforest,110,dropout,both,False,0.0
+iforest,110,bias,co2_ppm,True,0.22413793103448276
+iforest,110,drift,co2_ppm,True,0.04857142857142857
+iforest,110,spike,temp_c,True,0.5
+iforest,110,spike,temp_c,True,1.0
+iforest,110,stuck,temp_c,False,0.0
+iforest,110,dropout,both,False,0.0
+iforest,110,spike,co2_ppm,True,1.0
+iforest,110,spike,co2_ppm,True,0.3333333333333333
+iforest,110,spike,temp_c,True,1.0
+iforest,110,drift,temp_c,True,0.004395604395604396
+iforest,110,stuck,co2_ppm,False,0.0
+iforest,110,dropout,both,False,0.0
+iforest,110,dropout,both,False,0.0
+iforest,110,stuck,temp_c,False,0.0
+iforest,110,spike,co2_ppm,False,0.0
+iforest,110,dropout,both,False,0.0
+iforest,110,spike,temp_c,True,0.5
+iforest,110,spike,co2_ppm,True,0.6666666666666666
+iforest,110,stuck,co2_ppm,False,0.0
+autoencoder,110,bias,co2_ppm,False,0.0
+autoencoder,110,spike,co2_ppm,True,0.6666666666666666
+autoencoder,110,spike,co2_ppm,True,1.0
+autoencoder,110,spike,co2_ppm,True,1.0
+autoencoder,110,spike,temp_c,True,1.0
+autoencoder,110,dropout,both,False,0.0
+autoencoder,110,bias,temp_c,True,1.0
+autoencoder,110,spike,temp_c,True,1.0
+autoencoder,110,stuck,temp_c,True,0.5657894736842105
+autoencoder,110,drift,temp_c,True,0.8706563706563707
+autoencoder,110,bias,temp_c,True,1.0
+autoencoder,110,spike,co2_ppm,True,1.0
+autoencoder,110,spike,co2_ppm,True,1.0
+autoencoder,110,bias,temp_c,True,1.0
+autoencoder,110,stuck,co2_ppm,False,0.0
+autoencoder,110,drift,temp_c,True,0.8016194331983806
+autoencoder,110,dropout,both,False,0.0
+autoencoder,110,bias,co2_ppm,False,0.0
+autoencoder,110,drift,co2_ppm,False,0.0
+autoencoder,110,spike,temp_c,True,1.0
+autoencoder,110,spike,temp_c,True,1.0
+autoencoder,110,stuck,temp_c,True,0.7254901960784313
+autoencoder,110,dropout,both,False,0.0
+autoencoder,110,spike,co2_ppm,True,1.0
+autoencoder,110,spike,co2_ppm,True,1.0
+autoencoder,110,spike,temp_c,True,1.0
+autoencoder,110,drift,temp_c,True,0.8791208791208791
+autoencoder,110,stuck,co2_ppm,False,0.0
+autoencoder,110,dropout,both,False,0.0
+autoencoder,110,dropout,both,False,0.0
+autoencoder,110,stuck,temp_c,False,0.0
+autoencoder,110,spike,co2_ppm,True,1.0
+autoencoder,110,dropout,both,False,0.0
+autoencoder,110,spike,temp_c,True,1.0
+autoencoder,110,spike,co2_ppm,True,1.0
+autoencoder,110,stuck,co2_ppm,False,0.0
+правила + autoencoder,110,bias,co2_ppm,True,0.061224489795918366
+правила + autoencoder,110,spike,co2_ppm,True,0.6666666666666666
+правила + autoencoder,110,spike,co2_ppm,True,1.0
+правила + autoencoder,110,spike,co2_ppm,True,1.0
+правила + autoencoder,110,spike,temp_c,True,1.0
+правила + autoencoder,110,dropout,both,True,0.9787234042553191
+правила + autoencoder,110,bias,temp_c,True,1.0
+правила + autoencoder,110,spike,temp_c,True,1.0
+правила + autoencoder,110,stuck,temp_c,True,0.9078947368421053
+правила + autoencoder,110,drift,temp_c,True,0.8706563706563707
+правила + autoencoder,110,bias,temp_c,True,1.0
+правила + autoencoder,110,spike,co2_ppm,True,1.0
+правила + autoencoder,110,spike,co2_ppm,True,1.0
+правила + autoencoder,110,bias,temp_c,True,1.0
+правила + autoencoder,110,stuck,co2_ppm,True,0.9247311827956989
+правила + autoencoder,110,drift,temp_c,True,0.8016194331983806
+правила + autoencoder,110,dropout,both,True,0.96875
+правила + autoencoder,110,bias,co2_ppm,True,0.0034482758620689655
+правила + autoencoder,110,drift,co2_ppm,False,0.0
+правила + autoencoder,110,spike,temp_c,True,1.0
+правила + autoencoder,110,spike,temp_c,True,1.0
+правила + autoencoder,110,stuck,temp_c,True,0.9084967320261438
+правила + autoencoder,110,dropout,both,True,0.96
+правила + autoencoder,110,spike,co2_ppm,True,1.0
+правила + autoencoder,110,spike,co2_ppm,True,1.0
+правила + autoencoder,110,spike,temp_c,True,1.0
+правила + autoencoder,110,drift,temp_c,True,0.8791208791208791
+правила + autoencoder,110,stuck,co2_ppm,True,0.9357798165137615
+правила + autoencoder,110,dropout,both,True,0.9743589743589743
+правила + autoencoder,110,dropout,both,True,0.9787234042553191
+правила + autoencoder,110,stuck,temp_c,True,0.9166666666666666
+правила + autoencoder,110,spike,co2_ppm,True,1.0
+правила + autoencoder,110,dropout,both,True,0.9852941176470589
+правила + autoencoder,110,spike,temp_c,True,1.0
+правила + autoencoder,110,spike,co2_ppm,True,1.0
+правила + autoencoder,110,stuck,co2_ppm,True,0.8181818181818182
+правила,111,spike,co2_ppm,True,1.0
+правила,111,spike,co2_ppm,True,0.5
+правила,111,spike,co2_ppm,True,1.0
+правила,111,drift,temp_c,True,0.04893617021276596
+правила,111,dropout,both,True,0.96
+правила,111,stuck,temp_c,True,0.8227848101265823
+правила,111,stuck,temp_c,True,0.903448275862069
+правила,111,dropout,both,True,0.9722222222222222
+правила,111,dropout,both,True,0.9886363636363636
+правила,111,spike,co2_ppm,True,1.0
+правила,111,spike,temp_c,True,0.5
+правила,111,spike,co2_ppm,True,1.0
+правила,111,drift,co2_ppm,False,0.0
+правила,111,bias,co2_ppm,False,0.0
+правила,111,spike,temp_c,True,1.0
+правила,111,spike,co2_ppm,True,1.0
+правила,111,spike,co2_ppm,True,1.0
+правила,111,bias,temp_c,True,0.9787798408488063
+правила,111,dropout,both,True,0.9871794871794872
+правила,111,stuck,co2_ppm,True,0.8653846153846154
+правила,111,spike,co2_ppm,True,1.0
+правила,111,bias,temp_c,True,0.9747634069400631
+правила,111,spike,co2_ppm,True,0.5
+правила,111,dropout,both,True,0.9876543209876543
+правила,111,stuck,temp_c,True,0.888
+правила,111,spike,temp_c,True,1.0
+правила,111,spike,co2_ppm,True,1.0
+правила,111,spike,co2_ppm,True,1.0
+правила,111,spike,temp_c,True,1.0
+правила,111,stuck,temp_c,True,0.8444444444444444
+правила,111,bias,temp_c,True,0.9634703196347032
+правила,111,dropout,both,True,0.9908256880733946
+правила,111,bias,co2_ppm,True,0.003246753246753247
+правила,111,drift,co2_ppm,False,0.0
+правила,111,drift,co2_ppm,False,0.0
+правила,111,stuck,co2_ppm,True,0.9020979020979021
+zscore,111,spike,co2_ppm,True,0.3333333333333333
+zscore,111,spike,co2_ppm,True,0.5
+zscore,111,spike,co2_ppm,True,0.5
+zscore,111,drift,temp_c,True,0.27872340425531916
+zscore,111,dropout,both,False,0.0
+zscore,111,stuck,temp_c,False,0.0
+zscore,111,stuck,temp_c,False,0.0
+zscore,111,dropout,both,False,0.0
+zscore,111,dropout,both,False,0.0
+zscore,111,spike,co2_ppm,True,0.5
+zscore,111,spike,temp_c,True,0.5
+zscore,111,spike,co2_ppm,True,1.0
+zscore,111,drift,co2_ppm,False,0.0
+zscore,111,bias,co2_ppm,True,0.00392156862745098
+zscore,111,spike,temp_c,True,1.0
+zscore,111,spike,co2_ppm,True,0.3333333333333333
+zscore,111,spike,co2_ppm,True,1.0
+zscore,111,bias,temp_c,True,0.9920424403183024
+zscore,111,dropout,both,False,0.0
+zscore,111,stuck,co2_ppm,False,0.0
+zscore,111,spike,co2_ppm,True,1.0
+zscore,111,bias,temp_c,True,0.9905362776025236
+zscore,111,spike,co2_ppm,True,0.5
+zscore,111,dropout,both,False,0.0
+zscore,111,stuck,temp_c,False,0.0
+zscore,111,spike,temp_c,True,1.0
+zscore,111,spike,co2_ppm,True,1.0
+zscore,111,spike,co2_ppm,True,1.0
+zscore,111,spike,temp_c,True,1.0
+zscore,111,stuck,temp_c,False,0.0
+zscore,111,bias,temp_c,True,0.9863013698630136
+zscore,111,dropout,both,False,0.0
+zscore,111,bias,co2_ppm,True,0.003246753246753247
+zscore,111,drift,co2_ppm,False,0.0
+zscore,111,drift,co2_ppm,False,0.0
+zscore,111,stuck,co2_ppm,False,0.0
+iforest,111,spike,co2_ppm,True,0.3333333333333333
+iforest,111,spike,co2_ppm,True,0.5
+iforest,111,spike,co2_ppm,True,0.5
+iforest,111,drift,temp_c,True,0.03404255319148936
+iforest,111,dropout,both,False,0.0
+iforest,111,stuck,temp_c,False,0.0
+iforest,111,stuck,temp_c,False,0.0
+iforest,111,dropout,both,False,0.0
+iforest,111,dropout,both,False,0.0
+iforest,111,spike,co2_ppm,True,0.5
+iforest,111,spike,temp_c,True,0.5
+iforest,111,spike,co2_ppm,True,1.0
+iforest,111,drift,co2_ppm,False,0.0
+iforest,111,bias,co2_ppm,False,0.0
+iforest,111,spike,temp_c,True,1.0
+iforest,111,spike,co2_ppm,True,0.3333333333333333
+iforest,111,spike,co2_ppm,True,1.0
+iforest,111,bias,temp_c,True,0.002652519893899204
+iforest,111,dropout,both,False,0.0
+iforest,111,stuck,co2_ppm,False,0.0
+iforest,111,spike,co2_ppm,True,1.0
+iforest,111,bias,temp_c,False,0.0
+iforest,111,spike,co2_ppm,True,0.5
+iforest,111,dropout,both,False,0.0
+iforest,111,stuck,temp_c,False,0.0
+iforest,111,spike,temp_c,True,1.0
+iforest,111,spike,co2_ppm,True,1.0
+iforest,111,spike,co2_ppm,True,1.0
+iforest,111,spike,temp_c,True,1.0
+iforest,111,stuck,temp_c,False,0.0
+iforest,111,bias,temp_c,True,0.0593607305936073
+iforest,111,dropout,both,False,0.0
+iforest,111,bias,co2_ppm,False,0.0
+iforest,111,drift,co2_ppm,False,0.0
+iforest,111,drift,co2_ppm,False,0.0
+iforest,111,stuck,co2_ppm,False,0.0
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,spike,co2_ppm,True,0.5
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,drift,temp_c,True,0.7914893617021277
+autoencoder,111,dropout,both,True,0.16
+autoencoder,111,stuck,temp_c,False,0.0
+autoencoder,111,stuck,temp_c,False,0.0
+autoencoder,111,dropout,both,True,0.5833333333333334
+autoencoder,111,dropout,both,False,0.0
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,spike,temp_c,True,1.0
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,drift,co2_ppm,True,0.0038314176245210726
+autoencoder,111,bias,co2_ppm,False,0.0
+autoencoder,111,spike,temp_c,True,1.0
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,bias,temp_c,True,1.0
+autoencoder,111,dropout,both,False,0.0
+autoencoder,111,stuck,co2_ppm,False,0.0
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,bias,temp_c,True,1.0
+autoencoder,111,spike,co2_ppm,False,0.0
+autoencoder,111,dropout,both,False,0.0
+autoencoder,111,stuck,temp_c,False,0.0
+autoencoder,111,spike,temp_c,True,1.0
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,spike,co2_ppm,True,1.0
+autoencoder,111,spike,temp_c,True,1.0
+autoencoder,111,stuck,temp_c,False,0.0
+autoencoder,111,bias,temp_c,True,1.0
+autoencoder,111,dropout,both,False,0.0
+autoencoder,111,bias,co2_ppm,False,0.0
+autoencoder,111,drift,co2_ppm,False,0.0
+autoencoder,111,drift,co2_ppm,False,0.0
+autoencoder,111,stuck,co2_ppm,False,0.0
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,drift,temp_c,True,0.7914893617021277
+правила + autoencoder,111,dropout,both,True,0.96
+правила + autoencoder,111,stuck,temp_c,True,0.8227848101265823
+правила + autoencoder,111,stuck,temp_c,True,0.903448275862069
+правила + autoencoder,111,dropout,both,True,0.9722222222222222
+правила + autoencoder,111,dropout,both,True,0.9886363636363636
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,spike,temp_c,True,1.0
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,drift,co2_ppm,True,0.0038314176245210726
+правила + autoencoder,111,bias,co2_ppm,False,0.0
+правила + autoencoder,111,spike,temp_c,True,1.0
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,bias,temp_c,True,1.0
+правила + autoencoder,111,dropout,both,True,0.9871794871794872
+правила + autoencoder,111,stuck,co2_ppm,True,0.8653846153846154
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,bias,temp_c,True,1.0
+правила + autoencoder,111,spike,co2_ppm,True,0.5
+правила + autoencoder,111,dropout,both,True,0.9876543209876543
+правила + autoencoder,111,stuck,temp_c,True,0.888
+правила + autoencoder,111,spike,temp_c,True,1.0
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,spike,co2_ppm,True,1.0
+правила + autoencoder,111,spike,temp_c,True,1.0
+правила + autoencoder,111,stuck,temp_c,True,0.8444444444444444
+правила + autoencoder,111,bias,temp_c,True,1.0
+правила + autoencoder,111,dropout,both,True,0.9908256880733946
+правила + autoencoder,111,bias,co2_ppm,True,0.003246753246753247
+правила + autoencoder,111,drift,co2_ppm,False,0.0
+правила + autoencoder,111,drift,co2_ppm,False,0.0
+правила + autoencoder,111,stuck,co2_ppm,True,0.9020979020979021
+правила,112,spike,temp_c,True,1.0
+правила,112,stuck,co2_ppm,True,0.9289340101522843
+правила,112,bias,temp_c,True,0.9611650485436893
+правила,112,stuck,co2_ppm,True,0.8082191780821918
+правила,112,spike,co2_ppm,True,1.0
+правила,112,stuck,temp_c,True,0.851063829787234
+правила,112,dropout,both,True,0.9803921568627451
+правила,112,bias,co2_ppm,True,0.024539877300613498
+правила,112,dropout,both,True,0.9887640449438202
+правила,112,bias,co2_ppm,False,0.0
+правила,112,spike,temp_c,True,0.5
+правила,112,dropout,both,True,0.9915966386554622
+правила,112,spike,temp_c,True,0.3333333333333333
+правила,112,spike,temp_c,True,1.0
+правила,112,dropout,both,True,0.9855072463768116
+правила,112,dropout,both,True,0.9886363636363636
+правила,112,spike,temp_c,True,0.3333333333333333
+правила,112,spike,co2_ppm,True,1.0
+правила,112,drift,co2_ppm,False,0.0
+правила,112,bias,co2_ppm,False,0.0
+правила,112,spike,temp_c,True,0.5
+правила,112,spike,co2_ppm,True,1.0
+правила,112,drift,temp_c,True,0.1134453781512605
+правила,112,stuck,temp_c,True,0.9339622641509434
+правила,112,drift,co2_ppm,False,0.0
+правила,112,spike,co2_ppm,True,1.0
+правила,112,drift,temp_c,True,0.481638418079096
+правила,112,stuck,temp_c,True,0.9084967320261438
+правила,112,spike,temp_c,True,0.3333333333333333
+правила,112,spike,temp_c,True,0.3333333333333333
+правила,112,spike,co2_ppm,True,1.0
+правила,112,spike,temp_c,True,0.3333333333333333
+правила,112,spike,co2_ppm,True,1.0
+правила,112,bias,temp_c,True,0.956989247311828
+правила,112,dropout,both,True,0.98
+правила,112,stuck,co2_ppm,True,0.8691588785046729
+zscore,112,spike,temp_c,True,1.0
+zscore,112,stuck,co2_ppm,False,0.0
+zscore,112,bias,temp_c,True,0.9854368932038835
+zscore,112,stuck,co2_ppm,False,0.0
+zscore,112,spike,co2_ppm,True,0.5
+zscore,112,stuck,temp_c,False,0.0
+zscore,112,dropout,both,False,0.0
+zscore,112,bias,co2_ppm,True,0.04294478527607362
+zscore,112,dropout,both,False,0.0
+zscore,112,bias,co2_ppm,True,0.00234192037470726
+zscore,112,spike,temp_c,True,0.5
+zscore,112,dropout,both,False,0.0
+zscore,112,spike,temp_c,True,0.3333333333333333
+zscore,112,spike,temp_c,True,1.0
+zscore,112,dropout,both,False,0.0
+zscore,112,dropout,both,False,0.0
+zscore,112,spike,temp_c,True,0.3333333333333333
+zscore,112,spike,co2_ppm,True,0.5
+zscore,112,drift,co2_ppm,False,0.0
+zscore,112,bias,co2_ppm,True,0.03818615751789976
+zscore,112,spike,temp_c,True,0.5
+zscore,112,spike,co2_ppm,True,1.0
+zscore,112,drift,temp_c,True,0.29551820728291317
+zscore,112,stuck,temp_c,False,0.0
+zscore,112,drift,co2_ppm,False,0.0
+zscore,112,spike,co2_ppm,True,1.0
+zscore,112,drift,temp_c,True,0.614406779661017
+zscore,112,stuck,temp_c,False,0.0
+zscore,112,spike,temp_c,True,0.3333333333333333
+zscore,112,spike,temp_c,True,0.3333333333333333
+zscore,112,spike,co2_ppm,True,1.0
+zscore,112,spike,temp_c,True,0.3333333333333333
+zscore,112,spike,co2_ppm,True,0.5
+zscore,112,bias,temp_c,True,0.9838709677419355
+zscore,112,dropout,both,False,0.0
+zscore,112,stuck,co2_ppm,False,0.0
+iforest,112,spike,temp_c,False,0.0
+iforest,112,stuck,co2_ppm,False,0.0
+iforest,112,bias,temp_c,True,0.0048543689320388345
+iforest,112,stuck,co2_ppm,False,0.0
+iforest,112,spike,co2_ppm,True,0.5
+iforest,112,stuck,temp_c,False,0.0
+iforest,112,dropout,both,False,0.0
+iforest,112,bias,co2_ppm,True,0.09202453987730061
+iforest,112,dropout,both,False,0.0
+iforest,112,bias,co2_ppm,False,0.0
+iforest,112,spike,temp_c,True,1.0
+iforest,112,dropout,both,False,0.0
+iforest,112,spike,temp_c,True,0.6666666666666666
+iforest,112,spike,temp_c,False,0.0
+iforest,112,dropout,both,False,0.0
+iforest,112,dropout,both,False,0.0
+iforest,112,spike,temp_c,False,0.0
+iforest,112,spike,co2_ppm,True,0.5
+iforest,112,drift,co2_ppm,False,0.0
+iforest,112,bias,co2_ppm,True,0.13365155131264916
+iforest,112,spike,temp_c,True,1.0
+iforest,112,spike,co2_ppm,True,1.0
+iforest,112,drift,temp_c,True,0.1400560224089636
+iforest,112,stuck,temp_c,False,0.0
+iforest,112,drift,co2_ppm,False,0.0
+iforest,112,spike,co2_ppm,True,1.0
+iforest,112,drift,temp_c,False,0.0
+iforest,112,stuck,temp_c,False,0.0
+iforest,112,spike,temp_c,True,0.3333333333333333
+iforest,112,spike,temp_c,True,0.3333333333333333
+iforest,112,spike,co2_ppm,True,1.0
+iforest,112,spike,temp_c,True,0.6666666666666666
+iforest,112,spike,co2_ppm,True,0.5
+iforest,112,bias,temp_c,False,0.0
+iforest,112,dropout,both,False,0.0
+iforest,112,stuck,co2_ppm,False,0.0
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,stuck,co2_ppm,False,0.0
+autoencoder,112,bias,temp_c,True,1.0
+autoencoder,112,stuck,co2_ppm,False,0.0
+autoencoder,112,spike,co2_ppm,True,1.0
+autoencoder,112,stuck,temp_c,False,0.0
+autoencoder,112,dropout,both,False,0.0
+autoencoder,112,bias,co2_ppm,True,0.003067484662576687
+autoencoder,112,dropout,both,False,0.0
+autoencoder,112,bias,co2_ppm,False,0.0
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,dropout,both,True,0.8235294117647058
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,dropout,both,True,0.7681159420289855
+autoencoder,112,dropout,both,False,0.0
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,spike,co2_ppm,True,1.0
+autoencoder,112,drift,co2_ppm,True,0.002840909090909091
+autoencoder,112,bias,co2_ppm,False,0.0
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,spike,co2_ppm,True,1.0
+autoencoder,112,drift,temp_c,True,0.7717086834733894
+autoencoder,112,stuck,temp_c,False,0.0
+autoencoder,112,drift,co2_ppm,True,0.0016207455429497568
+autoencoder,112,spike,co2_ppm,True,1.0
+autoencoder,112,drift,temp_c,True,0.8615819209039548
+autoencoder,112,stuck,temp_c,True,0.6078431372549019
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,spike,co2_ppm,True,1.0
+autoencoder,112,spike,temp_c,True,1.0
+autoencoder,112,spike,co2_ppm,True,1.0
+autoencoder,112,bias,temp_c,True,1.0
+autoencoder,112,dropout,both,False,0.0
+autoencoder,112,stuck,co2_ppm,False,0.0
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,stuck,co2_ppm,True,0.9289340101522843
+правила + autoencoder,112,bias,temp_c,True,1.0
+правила + autoencoder,112,stuck,co2_ppm,True,0.8082191780821918
+правила + autoencoder,112,spike,co2_ppm,True,1.0
+правила + autoencoder,112,stuck,temp_c,True,0.851063829787234
+правила + autoencoder,112,dropout,both,True,0.9803921568627451
+правила + autoencoder,112,bias,co2_ppm,True,0.027607361963190184
+правила + autoencoder,112,dropout,both,True,0.9887640449438202
+правила + autoencoder,112,bias,co2_ppm,False,0.0
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,dropout,both,True,0.9915966386554622
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,dropout,both,True,0.9855072463768116
+правила + autoencoder,112,dropout,both,True,0.9886363636363636
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,spike,co2_ppm,True,1.0
+правила + autoencoder,112,drift,co2_ppm,True,0.002840909090909091
+правила + autoencoder,112,bias,co2_ppm,False,0.0
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,spike,co2_ppm,True,1.0
+правила + autoencoder,112,drift,temp_c,True,0.7717086834733894
+правила + autoencoder,112,stuck,temp_c,True,0.9339622641509434
+правила + autoencoder,112,drift,co2_ppm,True,0.0016207455429497568
+правила + autoencoder,112,spike,co2_ppm,True,1.0
+правила + autoencoder,112,drift,temp_c,True,0.8615819209039548
+правила + autoencoder,112,stuck,temp_c,True,0.9084967320261438
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,spike,co2_ppm,True,1.0
+правила + autoencoder,112,spike,temp_c,True,1.0
+правила + autoencoder,112,spike,co2_ppm,True,1.0
+правила + autoencoder,112,bias,temp_c,True,1.0
+правила + autoencoder,112,dropout,both,True,0.98
+правила + autoencoder,112,stuck,co2_ppm,True,0.8691588785046729
+правила,113,stuck,temp_c,True,0.9020979020979021
+правила,113,bias,temp_c,True,0.9798488664987406
+правила,113,stuck,temp_c,True,0.875
+правила,113,drift,co2_ppm,False,0.0
+правила,113,spike,temp_c,True,0.5
+правила,113,bias,co2_ppm,False,0.0
+правила,113,spike,co2_ppm,True,1.0
+правила,113,spike,co2_ppm,True,1.0
+правила,113,spike,co2_ppm,True,1.0
+правила,113,bias,co2_ppm,False,0.0
+правила,113,spike,co2_ppm,True,1.0
+правила,113,spike,temp_c,True,1.0
+правила,113,spike,co2_ppm,True,1.0
+правила,113,stuck,co2_ppm,True,0.8444444444444444
+правила,113,dropout,both,True,0.9896907216494846
+правила,113,spike,co2_ppm,True,1.0
+правила,113,spike,temp_c,True,0.5
+правила,113,spike,co2_ppm,True,1.0
+правила,113,stuck,co2_ppm,True,0.9399141630901288
+правила,113,dropout,both,True,0.96
+правила,113,bias,temp_c,True,0.9831932773109243
+правила,113,spike,co2_ppm,True,1.0
+правила,113,stuck,temp_c,True,0.8947368421052632
+правила,113,drift,temp_c,True,0.43209876543209874
+правила,113,spike,co2_ppm,True,1.0
+правила,113,drift,co2_ppm,False,0.0
+правила,113,dropout,both,True,0.9906542056074766
+правила,113,stuck,co2_ppm,True,0.8390804597701149
+правила,113,spike,co2_ppm,True,1.0
+правила,113,drift,co2_ppm,False,0.0
+правила,113,dropout,both,True,0.9841269841269841
+правила,113,dropout,both,True,0.9772727272727273
+правила,113,spike,co2_ppm,True,1.0
+правила,113,spike,temp_c,True,1.0
+правила,113,dropout,both,True,0.9583333333333334
+правила,113,bias,co2_ppm,False,0.0
+zscore,113,stuck,temp_c,False,0.0
+zscore,113,bias,temp_c,True,0.9924433249370277
+zscore,113,stuck,temp_c,False,0.0
+zscore,113,drift,co2_ppm,False,0.0
+zscore,113,spike,temp_c,True,0.5
+zscore,113,bias,co2_ppm,True,0.0029850746268656717
+zscore,113,spike,co2_ppm,True,1.0
+zscore,113,spike,co2_ppm,True,0.3333333333333333
+zscore,113,spike,co2_ppm,True,0.3333333333333333
+zscore,113,bias,co2_ppm,True,0.004149377593360996
+zscore,113,spike,co2_ppm,True,0.5
+zscore,113,spike,temp_c,True,1.0
+zscore,113,spike,co2_ppm,True,0.3333333333333333
+zscore,113,stuck,co2_ppm,False,0.0
+zscore,113,dropout,both,False,0.0
+zscore,113,spike,co2_ppm,True,0.5
+zscore,113,spike,temp_c,True,0.5
+zscore,113,spike,co2_ppm,True,0.5
+zscore,113,stuck,co2_ppm,False,0.0
+zscore,113,dropout,both,False,0.0
+zscore,113,bias,temp_c,True,0.9936974789915967
+zscore,113,spike,co2_ppm,True,0.5
+zscore,113,stuck,temp_c,False,0.0
+zscore,113,drift,temp_c,True,0.5632716049382716
+zscore,113,spike,co2_ppm,True,1.0
+zscore,113,drift,co2_ppm,True,0.0016638935108153079
+zscore,113,dropout,both,False,0.0
+zscore,113,stuck,co2_ppm,False,0.0
+zscore,113,spike,co2_ppm,True,0.5
+zscore,113,drift,co2_ppm,False,0.0
+zscore,113,dropout,both,False,0.0
+zscore,113,dropout,both,False,0.0
+zscore,113,spike,co2_ppm,True,0.3333333333333333
+zscore,113,spike,temp_c,True,1.0
+zscore,113,dropout,both,False,0.0
+zscore,113,bias,co2_ppm,True,0.004464285714285714
+iforest,113,stuck,temp_c,False,0.0
+iforest,113,bias,temp_c,True,0.012594458438287154
+iforest,113,stuck,temp_c,False,0.0
+iforest,113,drift,co2_ppm,True,0.01079913606911447
+iforest,113,spike,temp_c,True,0.5
+iforest,113,bias,co2_ppm,False,0.0
+iforest,113,spike,co2_ppm,True,1.0
+iforest,113,spike,co2_ppm,True,0.3333333333333333
+iforest,113,spike,co2_ppm,True,0.3333333333333333
+iforest,113,bias,co2_ppm,False,0.0
+iforest,113,spike,co2_ppm,True,0.5
+iforest,113,spike,temp_c,True,1.0
+iforest,113,spike,co2_ppm,True,0.3333333333333333
+iforest,113,stuck,co2_ppm,False,0.0
+iforest,113,dropout,both,False,0.0
+iforest,113,spike,co2_ppm,True,0.5
+iforest,113,spike,temp_c,True,0.5
+iforest,113,spike,co2_ppm,True,0.5
+iforest,113,stuck,co2_ppm,False,0.0
+iforest,113,dropout,both,False,0.0
+iforest,113,bias,temp_c,True,0.35714285714285715
+iforest,113,spike,co2_ppm,True,0.5
+iforest,113,stuck,temp_c,True,0.015037593984962405
+iforest,113,drift,temp_c,True,0.25
+iforest,113,spike,co2_ppm,True,1.0
+iforest,113,drift,co2_ppm,False,0.0
+iforest,113,dropout,both,False,0.0
+iforest,113,stuck,co2_ppm,False,0.0
+iforest,113,spike,co2_ppm,True,1.0
+iforest,113,drift,co2_ppm,False,0.0
+iforest,113,dropout,both,False,0.0
+iforest,113,dropout,both,False,0.0
+iforest,113,spike,co2_ppm,True,0.3333333333333333
+iforest,113,spike,temp_c,False,0.0
+iforest,113,dropout,both,False,0.0
+iforest,113,bias,co2_ppm,False,0.0
+autoencoder,113,stuck,temp_c,True,0.5454545454545454
+autoencoder,113,bias,temp_c,True,1.0
+autoencoder,113,stuck,temp_c,True,0.24107142857142858
+autoencoder,113,drift,co2_ppm,True,0.0064794816414686825
+autoencoder,113,spike,temp_c,True,1.0
+autoencoder,113,bias,co2_ppm,True,0.005970149253731343
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,bias,co2_ppm,False,0.0
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,spike,temp_c,True,1.0
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,stuck,co2_ppm,False,0.0
+autoencoder,113,dropout,both,False,0.0
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,spike,temp_c,True,1.0
+autoencoder,113,spike,co2_ppm,False,0.0
+autoencoder,113,stuck,co2_ppm,False,0.0
+autoencoder,113,dropout,both,False,0.0
+autoencoder,113,bias,temp_c,True,1.0
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,stuck,temp_c,True,0.631578947368421
+autoencoder,113,drift,temp_c,True,0.904320987654321
+autoencoder,113,spike,co2_ppm,False,0.0
+autoencoder,113,drift,co2_ppm,True,0.0016638935108153079
+autoencoder,113,dropout,both,False,0.0
+autoencoder,113,stuck,co2_ppm,False,0.0
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,drift,co2_ppm,False,0.0
+autoencoder,113,dropout,both,False,0.0
+autoencoder,113,dropout,both,False,0.0
+autoencoder,113,spike,co2_ppm,True,1.0
+autoencoder,113,spike,temp_c,True,1.0
+autoencoder,113,dropout,both,False,0.0
+autoencoder,113,bias,co2_ppm,False,0.0
+правила + autoencoder,113,stuck,temp_c,True,0.9020979020979021
+правила + autoencoder,113,bias,temp_c,True,1.0
+правила + autoencoder,113,stuck,temp_c,True,0.875
+правила + autoencoder,113,drift,co2_ppm,True,0.0064794816414686825
+правила + autoencoder,113,spike,temp_c,True,1.0
+правила + autoencoder,113,bias,co2_ppm,True,0.005970149253731343
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,bias,co2_ppm,False,0.0
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,spike,temp_c,True,1.0
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,stuck,co2_ppm,True,0.8444444444444444
+правила + autoencoder,113,dropout,both,True,0.9896907216494846
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,spike,temp_c,True,1.0
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,stuck,co2_ppm,True,0.9399141630901288
+правила + autoencoder,113,dropout,both,True,0.96
+правила + autoencoder,113,bias,temp_c,True,1.0
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,stuck,temp_c,True,0.8947368421052632
+правила + autoencoder,113,drift,temp_c,True,0.904320987654321
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,drift,co2_ppm,True,0.0016638935108153079
+правила + autoencoder,113,dropout,both,True,0.9906542056074766
+правила + autoencoder,113,stuck,co2_ppm,True,0.8390804597701149
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,drift,co2_ppm,False,0.0
+правила + autoencoder,113,dropout,both,True,0.9841269841269841
+правила + autoencoder,113,dropout,both,True,0.9772727272727273
+правила + autoencoder,113,spike,co2_ppm,True,1.0
+правила + autoencoder,113,spike,temp_c,True,1.0
+правила + autoencoder,113,dropout,both,True,0.9583333333333334
+правила + autoencoder,113,bias,co2_ppm,False,0.0
+правила,114,stuck,temp_c,True,0.9078947368421053
+правила,114,spike,temp_c,True,1.0
+правила,114,stuck,co2_ppm,True,0.8352941176470589
+правила,114,dropout,both,True,0.9230769230769231
+правила,114,spike,temp_c,True,1.0
+правила,114,spike,co2_ppm,True,1.0
+правила,114,drift,co2_ppm,False,0.0
+правила,114,spike,co2_ppm,True,1.0
+правила,114,spike,temp_c,True,0.3333333333333333
+правила,114,dropout,both,True,0.9791666666666666
+правила,114,dropout,both,True,0.9824561403508771
+правила,114,spike,co2_ppm,True,1.0
+правила,114,spike,temp_c,True,0.3333333333333333
+правила,114,bias,co2_ppm,True,0.011811023622047244
+правила,114,drift,co2_ppm,False,0.0
+правила,114,spike,temp_c,True,0.3333333333333333
+правила,114,stuck,temp_c,True,0.9235294117647059
+правила,114,dropout,both,True,0.9814814814814815
+правила,114,stuck,co2_ppm,True,0.9195402298850575
+правила,114,spike,co2_ppm,True,1.0
+правила,114,spike,co2_ppm,True,1.0
+правила,114,spike,temp_c,True,1.0
+правила,114,spike,co2_ppm,True,1.0
+правила,114,bias,co2_ppm,False,0.0
+правила,114,spike,temp_c,True,1.0
+правила,114,drift,temp_c,True,0.3611111111111111
+правила,114,bias,co2_ppm,True,0.03825136612021858
+правила,114,stuck,temp_c,True,0.8962962962962963
+правила,114,stuck,temp_c,True,0.8426966292134831
+правила,114,spike,co2_ppm,True,1.0
+правила,114,drift,temp_c,True,0.30935251798561153
+правила,114,bias,co2_ppm,True,0.019083969465648856
+правила,114,dropout,both,True,0.9886363636363636
+правила,114,dropout,both,True,0.9833333333333333
+правила,114,spike,co2_ppm,True,1.0
+правила,114,bias,co2_ppm,True,0.03305785123966942
+zscore,114,stuck,temp_c,False,0.0
+zscore,114,spike,temp_c,True,1.0
+zscore,114,stuck,co2_ppm,False,0.0
+zscore,114,dropout,both,False,0.0
+zscore,114,spike,temp_c,True,1.0
+zscore,114,spike,co2_ppm,True,1.0
+zscore,114,drift,co2_ppm,True,0.01932367149758454
+zscore,114,spike,co2_ppm,True,0.5
+zscore,114,spike,temp_c,True,0.3333333333333333
+zscore,114,dropout,both,False,0.0
+zscore,114,dropout,both,False,0.0
+zscore,114,spike,co2_ppm,True,1.0
+zscore,114,spike,temp_c,True,0.3333333333333333
+zscore,114,bias,co2_ppm,True,0.003937007874015748
+zscore,114,drift,co2_ppm,False,0.0
+zscore,114,spike,temp_c,True,0.3333333333333333
+zscore,114,stuck,temp_c,True,0.029411764705882353
+zscore,114,dropout,both,False,0.0
+zscore,114,stuck,co2_ppm,False,0.0
+zscore,114,spike,co2_ppm,True,1.0
+zscore,114,spike,co2_ppm,True,0.5
+zscore,114,spike,temp_c,True,1.0
+zscore,114,spike,co2_ppm,True,1.0
+zscore,114,bias,co2_ppm,True,0.004761904761904762
+zscore,114,spike,temp_c,True,1.0
+zscore,114,drift,temp_c,True,0.4351851851851852
+zscore,114,bias,co2_ppm,True,0.00546448087431694
+zscore,114,stuck,temp_c,True,0.9037037037037037
+zscore,114,stuck,temp_c,False,0.0
+zscore,114,spike,co2_ppm,True,0.3333333333333333
+zscore,114,drift,temp_c,True,0.3405275779376499
+zscore,114,bias,co2_ppm,True,0.003816793893129771
+zscore,114,dropout,both,False,0.0
+zscore,114,dropout,both,False,0.0
+zscore,114,spike,co2_ppm,True,1.0
+zscore,114,bias,co2_ppm,True,0.0027548209366391185
+iforest,114,stuck,temp_c,False,0.0
+iforest,114,spike,temp_c,True,1.0
+iforest,114,stuck,co2_ppm,False,0.0
+iforest,114,dropout,both,False,0.0
+iforest,114,spike,temp_c,True,1.0
+iforest,114,spike,co2_ppm,True,1.0
+iforest,114,drift,co2_ppm,True,0.040257648953301126
+iforest,114,spike,co2_ppm,True,1.0
+iforest,114,spike,temp_c,True,0.6666666666666666
+iforest,114,dropout,both,False,0.0
+iforest,114,dropout,both,False,0.0
+iforest,114,spike,co2_ppm,True,1.0
+iforest,114,spike,temp_c,True,0.6666666666666666
+iforest,114,bias,co2_ppm,False,0.0
+iforest,114,drift,co2_ppm,False,0.0
+iforest,114,spike,temp_c,False,0.0
+iforest,114,stuck,temp_c,False,0.0
+iforest,114,dropout,both,False,0.0
+iforest,114,stuck,co2_ppm,False,0.0
+iforest,114,spike,co2_ppm,True,1.0
+iforest,114,spike,co2_ppm,True,0.5
+iforest,114,spike,temp_c,True,1.0
+iforest,114,spike,co2_ppm,True,1.0
+iforest,114,bias,co2_ppm,False,0.0
+iforest,114,spike,temp_c,True,1.0
+iforest,114,drift,temp_c,True,0.011111111111111112
+iforest,114,bias,co2_ppm,False,0.0
+iforest,114,stuck,temp_c,False,0.0
+iforest,114,stuck,temp_c,False,0.0
+iforest,114,spike,co2_ppm,True,0.3333333333333333
+iforest,114,drift,temp_c,False,0.0
+iforest,114,bias,co2_ppm,False,0.0
+iforest,114,dropout,both,False,0.0
+iforest,114,dropout,both,False,0.0
+iforest,114,spike,co2_ppm,True,1.0
+iforest,114,bias,co2_ppm,False,0.0
+autoencoder,114,stuck,temp_c,True,0.45394736842105265
+autoencoder,114,spike,temp_c,True,1.0
+autoencoder,114,stuck,co2_ppm,False,0.0
+autoencoder,114,dropout,both,False,0.0
+autoencoder,114,spike,temp_c,True,1.0
+autoencoder,114,spike,co2_ppm,False,0.0
+autoencoder,114,drift,co2_ppm,True,0.00322061191626409
+autoencoder,114,spike,co2_ppm,True,1.0
+autoencoder,114,spike,temp_c,True,1.0
+autoencoder,114,dropout,both,True,0.7291666666666666
+autoencoder,114,dropout,both,False,0.0
+autoencoder,114,spike,co2_ppm,True,1.0
+autoencoder,114,spike,temp_c,True,1.0
+autoencoder,114,bias,co2_ppm,False,0.0
+autoencoder,114,drift,co2_ppm,False,0.0
+autoencoder,114,spike,temp_c,True,1.0
+autoencoder,114,stuck,temp_c,True,0.052941176470588235
+autoencoder,114,dropout,both,False,0.0
+autoencoder,114,stuck,co2_ppm,False,0.0
+autoencoder,114,spike,co2_ppm,True,1.0
+autoencoder,114,spike,co2_ppm,True,1.0
+autoencoder,114,spike,temp_c,True,1.0
+autoencoder,114,spike,co2_ppm,True,1.0
+autoencoder,114,bias,co2_ppm,True,0.009523809523809525
+autoencoder,114,spike,temp_c,True,1.0
+autoencoder,114,drift,temp_c,True,0.8277777777777777
+autoencoder,114,bias,co2_ppm,False,0.0
+autoencoder,114,stuck,temp_c,True,0.9481481481481482
+autoencoder,114,stuck,temp_c,False,0.0
+autoencoder,114,spike,co2_ppm,True,1.0
+autoencoder,114,drift,temp_c,True,0.7961630695443646
+autoencoder,114,bias,co2_ppm,False,0.0
+autoencoder,114,dropout,both,False,0.0
+autoencoder,114,dropout,both,False,0.0
+autoencoder,114,spike,co2_ppm,True,1.0
+autoencoder,114,bias,co2_ppm,False,0.0
+правила + autoencoder,114,stuck,temp_c,True,0.9078947368421053
+правила + autoencoder,114,spike,temp_c,True,1.0
+правила + autoencoder,114,stuck,co2_ppm,True,0.8352941176470589
+правила + autoencoder,114,dropout,both,True,0.9230769230769231
+правила + autoencoder,114,spike,temp_c,True,1.0
+правила + autoencoder,114,spike,co2_ppm,True,1.0
+правила + autoencoder,114,drift,co2_ppm,True,0.00322061191626409
+правила + autoencoder,114,spike,co2_ppm,True,1.0
+правила + autoencoder,114,spike,temp_c,True,1.0
+правила + autoencoder,114,dropout,both,True,0.9791666666666666
+правила + autoencoder,114,dropout,both,True,0.9824561403508771
+правила + autoencoder,114,spike,co2_ppm,True,1.0
+правила + autoencoder,114,spike,temp_c,True,1.0
+правила + autoencoder,114,bias,co2_ppm,True,0.011811023622047244
+правила + autoencoder,114,drift,co2_ppm,False,0.0
+правила + autoencoder,114,spike,temp_c,True,1.0
+правила + autoencoder,114,stuck,temp_c,True,0.9235294117647059
+правила + autoencoder,114,dropout,both,True,0.9814814814814815
+правила + autoencoder,114,stuck,co2_ppm,True,0.9195402298850575
+правила + autoencoder,114,spike,co2_ppm,True,1.0
+правила + autoencoder,114,spike,co2_ppm,True,1.0
+правила + autoencoder,114,spike,temp_c,True,1.0
+правила + autoencoder,114,spike,co2_ppm,True,1.0
+правила + autoencoder,114,bias,co2_ppm,True,0.009523809523809525
+правила + autoencoder,114,spike,temp_c,True,1.0
+правила + autoencoder,114,drift,temp_c,True,0.8277777777777777
+правила + autoencoder,114,bias,co2_ppm,True,0.03825136612021858
+правила + autoencoder,114,stuck,temp_c,True,0.9481481481481482
+правила + autoencoder,114,stuck,temp_c,True,0.8426966292134831
+правила + autoencoder,114,spike,co2_ppm,True,1.0
+правила + autoencoder,114,drift,temp_c,True,0.7961630695443646
+правила + autoencoder,114,bias,co2_ppm,True,0.019083969465648856
+правила + autoencoder,114,dropout,both,True,0.9886363636363636
+правила + autoencoder,114,dropout,both,True,0.9833333333333333
+правила + autoencoder,114,spike,co2_ppm,True,1.0
+правила + autoencoder,114,bias,co2_ppm,True,0.03305785123966942
+правила,115,stuck,co2_ppm,True,0.7666666666666667
+правила,115,dropout,both,True,0.9772727272727273
+правила,115,spike,temp_c,True,0.3333333333333333
+правила,115,spike,co2_ppm,True,1.0
+правила,115,spike,co2_ppm,True,1.0
+правила,115,drift,temp_c,True,0.40955631399317405
+правила,115,spike,temp_c,True,0.3333333333333333
+правила,115,bias,co2_ppm,True,0.08108108108108109
+правила,115,bias,co2_ppm,False,0.0
+правила,115,stuck,temp_c,True,0.9171597633136095
+правила,115,spike,co2_ppm,True,1.0
+правила,115,dropout,both,True,0.9583333333333334
+правила,115,spike,temp_c,True,0.5
+правила,115,stuck,co2_ppm,True,0.8955223880597015
+правила,115,spike,co2_ppm,True,1.0
+правила,115,spike,co2_ppm,True,1.0
+правила,115,drift,co2_ppm,False,0.0
+правила,115,bias,temp_c,True,0.9761904761904762
+правила,115,spike,co2_ppm,True,1.0
+правила,115,dropout,both,True,0.9883720930232558
+правила,115,bias,co2_ppm,False,0.0
+правила,115,bias,temp_c,True,0.9591836734693877
+правила,115,spike,co2_ppm,True,1.0
+правила,115,stuck,temp_c,True,0.9186046511627907
+правила,115,drift,co2_ppm,False,0.0
+правила,115,spike,temp_c,True,1.0
+правила,115,stuck,co2_ppm,True,0.9190751445086706
+правила,115,spike,co2_ppm,True,1.0
+правила,115,spike,temp_c,True,1.0
+правила,115,dropout,both,True,0.9333333333333333
+правила,115,dropout,both,True,0.98
+правила,115,stuck,co2_ppm,True,0.9047619047619048
+правила,115,spike,co2_ppm,True,1.0
+правила,115,dropout,both,True,0.9666666666666667
+правила,115,drift,co2_ppm,False,0.0
+правила,115,spike,co2_ppm,True,1.0
+zscore,115,stuck,co2_ppm,False,0.0
+zscore,115,dropout,both,False,0.0
+zscore,115,spike,temp_c,True,0.3333333333333333
+zscore,115,spike,co2_ppm,True,0.5
+zscore,115,spike,co2_ppm,True,0.5
+zscore,115,drift,temp_c,True,0.5358361774744027
+zscore,115,spike,temp_c,True,0.3333333333333333
+zscore,115,bias,co2_ppm,True,0.005405405405405406
+zscore,115,bias,co2_ppm,True,0.004739336492890996
+zscore,115,stuck,temp_c,True,0.33136094674556216
+zscore,115,spike,co2_ppm,True,1.0
+zscore,115,dropout,both,False,0.0
+zscore,115,spike,temp_c,True,0.5
+zscore,115,stuck,co2_ppm,False,0.0
+zscore,115,spike,co2_ppm,True,0.5
+zscore,115,spike,co2_ppm,True,0.5
+zscore,115,drift,co2_ppm,False,0.0
+zscore,115,bias,temp_c,True,0.9910714285714286
+zscore,115,spike,co2_ppm,True,0.5
+zscore,115,dropout,both,False,0.0
+zscore,115,bias,co2_ppm,True,0.06622516556291391
+zscore,115,bias,temp_c,True,0.9846938775510204
+zscore,115,spike,co2_ppm,True,1.0
+zscore,115,stuck,temp_c,False,0.0
+zscore,115,drift,co2_ppm,False,0.0
+zscore,115,spike,temp_c,True,1.0
+zscore,115,stuck,co2_ppm,False,0.0
+zscore,115,spike,co2_ppm,True,1.0
+zscore,115,spike,temp_c,True,1.0
+zscore,115,dropout,both,False,0.0
+zscore,115,dropout,both,False,0.0
+zscore,115,stuck,co2_ppm,False,0.0
+zscore,115,spike,co2_ppm,True,0.3333333333333333
+zscore,115,dropout,both,False,0.0
+zscore,115,drift,co2_ppm,False,0.0
+zscore,115,spike,co2_ppm,True,1.0
+iforest,115,stuck,co2_ppm,False,0.0
+iforest,115,dropout,both,False,0.0
+iforest,115,spike,temp_c,True,0.3333333333333333
+iforest,115,spike,co2_ppm,True,0.5
+iforest,115,spike,co2_ppm,True,0.5
+iforest,115,drift,temp_c,True,0.14505119453924914
+iforest,115,spike,temp_c,True,0.3333333333333333
+iforest,115,bias,co2_ppm,False,0.0
+iforest,115,bias,co2_ppm,False,0.0
+iforest,115,stuck,temp_c,True,0.42011834319526625
+iforest,115,spike,co2_ppm,True,1.0
+iforest,115,dropout,both,False,0.0
+iforest,115,spike,temp_c,True,0.5
+iforest,115,stuck,co2_ppm,False,0.0
+iforest,115,spike,co2_ppm,True,1.0
+iforest,115,spike,co2_ppm,True,0.5
+iforest,115,drift,co2_ppm,False,0.0
+iforest,115,bias,temp_c,True,0.002976190476190476
+iforest,115,spike,co2_ppm,True,0.5
+iforest,115,dropout,both,False,0.0
+iforest,115,bias,co2_ppm,True,0.11258278145695365
+iforest,115,bias,temp_c,True,0.02040816326530612
+iforest,115,spike,co2_ppm,True,1.0
+iforest,115,stuck,temp_c,True,0.13953488372093023
+iforest,115,drift,co2_ppm,False,0.0
+iforest,115,spike,temp_c,True,1.0
+iforest,115,stuck,co2_ppm,False,0.0
+iforest,115,spike,co2_ppm,True,1.0
+iforest,115,spike,temp_c,True,1.0
+iforest,115,dropout,both,False,0.0
+iforest,115,dropout,both,False,0.0
+iforest,115,stuck,co2_ppm,False,0.0
+iforest,115,spike,co2_ppm,True,0.3333333333333333
+iforest,115,dropout,both,False,0.0
+iforest,115,drift,co2_ppm,False,0.0
+iforest,115,spike,co2_ppm,True,1.0
+autoencoder,115,stuck,co2_ppm,False,0.0
+autoencoder,115,dropout,both,False,0.0
+autoencoder,115,spike,temp_c,True,1.0
+autoencoder,115,spike,co2_ppm,True,1.0
+autoencoder,115,spike,co2_ppm,True,1.0
+autoencoder,115,drift,temp_c,True,0.8907849829351536
+autoencoder,115,spike,temp_c,True,1.0
+autoencoder,115,bias,co2_ppm,False,0.0
+autoencoder,115,bias,co2_ppm,False,0.0
+autoencoder,115,stuck,temp_c,True,0.5976331360946746
+autoencoder,115,spike,co2_ppm,True,1.0
+autoencoder,115,dropout,both,False,0.0
+autoencoder,115,spike,temp_c,True,1.0
+autoencoder,115,stuck,co2_ppm,False,0.0
+autoencoder,115,spike,co2_ppm,True,1.0
+autoencoder,115,spike,co2_ppm,True,1.0
+autoencoder,115,drift,co2_ppm,False,0.0
+autoencoder,115,bias,temp_c,True,1.0
+autoencoder,115,spike,co2_ppm,True,1.0
+autoencoder,115,dropout,both,False,0.0
+autoencoder,115,bias,co2_ppm,False,0.0
+autoencoder,115,bias,temp_c,True,1.0
+autoencoder,115,spike,co2_ppm,True,1.0
+autoencoder,115,stuck,temp_c,True,0.2616279069767442
+autoencoder,115,drift,co2_ppm,False,0.0
+autoencoder,115,spike,temp_c,True,1.0
+autoencoder,115,stuck,co2_ppm,True,0.005780346820809248
+autoencoder,115,spike,co2_ppm,True,1.0
+autoencoder,115,spike,temp_c,True,1.0
+autoencoder,115,dropout,both,False,0.0
+autoencoder,115,dropout,both,True,0.7
+autoencoder,115,stuck,co2_ppm,False,0.0
+autoencoder,115,spike,co2_ppm,True,0.3333333333333333
+autoencoder,115,dropout,both,False,0.0
+autoencoder,115,drift,co2_ppm,False,0.0
+autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,stuck,co2_ppm,True,0.7666666666666667
+правила + autoencoder,115,dropout,both,True,0.9772727272727273
+правила + autoencoder,115,spike,temp_c,True,1.0
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,drift,temp_c,True,0.8907849829351536
+правила + autoencoder,115,spike,temp_c,True,1.0
+правила + autoencoder,115,bias,co2_ppm,True,0.08108108108108109
+правила + autoencoder,115,bias,co2_ppm,False,0.0
+правила + autoencoder,115,stuck,temp_c,True,0.9171597633136095
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,dropout,both,True,0.9583333333333334
+правила + autoencoder,115,spike,temp_c,True,1.0
+правила + autoencoder,115,stuck,co2_ppm,True,0.8955223880597015
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,drift,co2_ppm,False,0.0
+правила + autoencoder,115,bias,temp_c,True,1.0
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,dropout,both,True,0.9883720930232558
+правила + autoencoder,115,bias,co2_ppm,False,0.0
+правила + autoencoder,115,bias,temp_c,True,1.0
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,stuck,temp_c,True,0.9186046511627907
+правила + autoencoder,115,drift,co2_ppm,False,0.0
+правила + autoencoder,115,spike,temp_c,True,1.0
+правила + autoencoder,115,stuck,co2_ppm,True,0.9190751445086706
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,spike,temp_c,True,1.0
+правила + autoencoder,115,dropout,both,True,0.9333333333333333
+правила + autoencoder,115,dropout,both,True,0.98
+правила + autoencoder,115,stuck,co2_ppm,True,0.9047619047619048
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила + autoencoder,115,dropout,both,True,0.9666666666666667
+правила + autoencoder,115,drift,co2_ppm,False,0.0
+правила + autoencoder,115,spike,co2_ppm,True,1.0
+правила,116,spike,co2_ppm,True,1.0
+правила,116,dropout,both,True,0.9846153846153847
+правила,116,drift,temp_c,True,0.4828571428571429
+правила,116,bias,temp_c,True,0.979381443298969
+правила,116,stuck,temp_c,True,0.9072847682119205
+правила,116,drift,temp_c,True,0.4007421150278293
+правила,116,stuck,temp_c,True,0.8627450980392157
+правила,116,dropout,both,True,0.9714285714285714
+правила,116,spike,temp_c,True,1.0
+правила,116,stuck,temp_c,True,0.9357798165137615
+правила,116,spike,temp_c,True,1.0
+правила,116,spike,temp_c,True,0.5
+правила,116,spike,co2_ppm,True,0.3333333333333333
+правила,116,stuck,temp_c,True,0.8823529411764706
+правила,116,bias,temp_c,True,0.9821826280623608
+правила,116,drift,temp_c,True,0.3442265795206972
+правила,116,drift,temp_c,True,0.06960556844547564
+правила,116,dropout,both,True,0.967741935483871
+правила,116,dropout,both,True,0.9791666666666666
+правила,116,spike,co2_ppm,True,1.0
+правила,116,spike,co2_ppm,True,1.0
+правила,116,dropout,both,True,0.9841269841269841
+правила,116,spike,temp_c,True,0.3333333333333333
+правила,116,stuck,temp_c,True,0.8793103448275862
+правила,116,spike,co2_ppm,True,0.5
+правила,116,bias,temp_c,True,0.9800995024875622
+правила,116,spike,temp_c,True,0.5
+правила,116,bias,co2_ppm,True,0.05
+правила,116,spike,co2_ppm,True,1.0
+правила,116,dropout,both,True,0.9896907216494846
+правила,116,spike,co2_ppm,True,1.0
+правила,116,stuck,co2_ppm,True,0.9320388349514563
+правила,116,spike,co2_ppm,True,1.0
+правила,116,spike,co2_ppm,True,1.0
+правила,116,spike,co2_ppm,True,1.0
+правила,116,bias,co2_ppm,True,0.0673076923076923
+zscore,116,spike,co2_ppm,True,0.3333333333333333
+zscore,116,dropout,both,False,0.0
+zscore,116,drift,temp_c,True,0.5957142857142858
+zscore,116,bias,temp_c,True,0.9922680412371134
+zscore,116,stuck,temp_c,False,0.0
+zscore,116,drift,temp_c,True,0.5064935064935064
+zscore,116,stuck,temp_c,False,0.0
+zscore,116,dropout,both,False,0.0
+zscore,116,spike,temp_c,True,1.0
+zscore,116,stuck,temp_c,False,0.0
+zscore,116,spike,temp_c,True,1.0
+zscore,116,spike,temp_c,True,0.5
+zscore,116,spike,co2_ppm,True,0.3333333333333333
+zscore,116,stuck,temp_c,False,0.0
+zscore,116,bias,temp_c,True,0.9933184855233853
+zscore,116,drift,temp_c,True,0.4989106753812636
+zscore,116,drift,temp_c,True,0.2529002320185615
+zscore,116,dropout,both,False,0.0
+zscore,116,dropout,both,False,0.0
+zscore,116,spike,co2_ppm,True,1.0
+zscore,116,spike,co2_ppm,True,0.3333333333333333
+zscore,116,dropout,both,False,0.0
+zscore,116,spike,temp_c,True,0.3333333333333333
+zscore,116,stuck,temp_c,False,0.0
+zscore,116,spike,co2_ppm,True,0.5
+zscore,116,bias,temp_c,True,0.9925373134328358
+zscore,116,spike,temp_c,True,0.5
+zscore,116,bias,co2_ppm,True,0.0038461538461538464
+zscore,116,spike,co2_ppm,True,1.0
+zscore,116,dropout,both,False,0.0
+zscore,116,spike,co2_ppm,True,1.0
+zscore,116,stuck,co2_ppm,False,0.0
+zscore,116,spike,co2_ppm,True,0.5
+zscore,116,spike,co2_ppm,True,0.3333333333333333
+zscore,116,spike,co2_ppm,True,0.3333333333333333
+zscore,116,bias,co2_ppm,True,0.004807692307692308
+iforest,116,spike,co2_ppm,True,1.0
+iforest,116,dropout,both,False,0.0
+iforest,116,drift,temp_c,False,0.0
+iforest,116,bias,temp_c,True,0.005154639175257732
+iforest,116,stuck,temp_c,False,0.0
+iforest,116,drift,temp_c,True,0.06307977736549165
+iforest,116,stuck,temp_c,False,0.0
+iforest,116,dropout,both,False,0.0
+iforest,116,spike,temp_c,True,1.0
+iforest,116,stuck,temp_c,False,0.0
+iforest,116,spike,temp_c,True,1.0
+iforest,116,spike,temp_c,True,0.5
+iforest,116,spike,co2_ppm,True,0.3333333333333333
+iforest,116,stuck,temp_c,False,0.0
+iforest,116,bias,temp_c,True,0.008908685968819599
+iforest,116,drift,temp_c,False,0.0
+iforest,116,drift,temp_c,False,0.0
+iforest,116,dropout,both,False,0.0
+iforest,116,dropout,both,False,0.0
+iforest,116,spike,co2_ppm,True,1.0
+iforest,116,spike,co2_ppm,True,0.3333333333333333
+iforest,116,dropout,both,False,0.0
+iforest,116,spike,temp_c,True,0.3333333333333333
+iforest,116,stuck,temp_c,True,0.008620689655172414
+iforest,116,spike,co2_ppm,True,0.5
+iforest,116,bias,temp_c,True,0.44029850746268656
+iforest,116,spike,temp_c,True,1.0
+iforest,116,bias,co2_ppm,False,0.0
+iforest,116,spike,co2_ppm,True,1.0
+iforest,116,dropout,both,False,0.0
+iforest,116,spike,co2_ppm,True,1.0
+iforest,116,stuck,co2_ppm,False,0.0
+iforest,116,spike,co2_ppm,True,0.5
+iforest,116,spike,co2_ppm,True,0.3333333333333333
+iforest,116,spike,co2_ppm,True,0.3333333333333333
+iforest,116,bias,co2_ppm,False,0.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,dropout,both,True,0.8
+autoencoder,116,drift,temp_c,True,0.8657142857142858
+autoencoder,116,bias,temp_c,True,1.0
+autoencoder,116,stuck,temp_c,True,0.4900662251655629
+autoencoder,116,drift,temp_c,True,0.8664192949907236
+autoencoder,116,stuck,temp_c,True,0.12745098039215685
+autoencoder,116,dropout,both,False,0.0
+autoencoder,116,spike,temp_c,True,1.0
+autoencoder,116,stuck,temp_c,True,0.07339449541284404
+autoencoder,116,spike,temp_c,True,1.0
+autoencoder,116,spike,temp_c,True,1.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,stuck,temp_c,True,0.03361344537815126
+autoencoder,116,bias,temp_c,True,1.0
+autoencoder,116,drift,temp_c,True,0.8649237472766884
+autoencoder,116,drift,temp_c,True,0.7935034802784223
+autoencoder,116,dropout,both,False,0.0
+autoencoder,116,dropout,both,False,0.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,dropout,both,True,0.746031746031746
+autoencoder,116,spike,temp_c,True,1.0
+autoencoder,116,stuck,temp_c,True,0.6810344827586207
+autoencoder,116,spike,co2_ppm,False,0.0
+autoencoder,116,bias,temp_c,True,1.0
+autoencoder,116,spike,temp_c,True,1.0
+autoencoder,116,bias,co2_ppm,False,0.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,dropout,both,False,0.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,stuck,co2_ppm,False,0.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,spike,co2_ppm,True,1.0
+autoencoder,116,bias,co2_ppm,False,0.0
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,dropout,both,True,0.9846153846153847
+правила + autoencoder,116,drift,temp_c,True,0.8657142857142858
+правила + autoencoder,116,bias,temp_c,True,1.0
+правила + autoencoder,116,stuck,temp_c,True,0.9072847682119205
+правила + autoencoder,116,drift,temp_c,True,0.8664192949907236
+правила + autoencoder,116,stuck,temp_c,True,0.8627450980392157
+правила + autoencoder,116,dropout,both,True,0.9714285714285714
+правила + autoencoder,116,spike,temp_c,True,1.0
+правила + autoencoder,116,stuck,temp_c,True,0.9357798165137615
+правила + autoencoder,116,spike,temp_c,True,1.0
+правила + autoencoder,116,spike,temp_c,True,1.0
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,stuck,temp_c,True,0.8823529411764706
+правила + autoencoder,116,bias,temp_c,True,1.0
+правила + autoencoder,116,drift,temp_c,True,0.8649237472766884
+правила + autoencoder,116,drift,temp_c,True,0.7935034802784223
+правила + autoencoder,116,dropout,both,True,0.967741935483871
+правила + autoencoder,116,dropout,both,True,0.9791666666666666
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,dropout,both,True,0.9841269841269841
+правила + autoencoder,116,spike,temp_c,True,1.0
+правила + autoencoder,116,stuck,temp_c,True,0.8793103448275862
+правила + autoencoder,116,spike,co2_ppm,True,0.5
+правила + autoencoder,116,bias,temp_c,True,1.0
+правила + autoencoder,116,spike,temp_c,True,1.0
+правила + autoencoder,116,bias,co2_ppm,True,0.05
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,dropout,both,True,0.9896907216494846
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,stuck,co2_ppm,True,0.9320388349514563
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,spike,co2_ppm,True,1.0
+правила + autoencoder,116,bias,co2_ppm,True,0.0673076923076923
+правила,117,drift,co2_ppm,False,0.0
+правила,117,drift,temp_c,True,0.44165435745937964
+правила,117,stuck,co2_ppm,True,0.9078947368421053
+правила,117,bias,co2_ppm,False,0.0
+правила,117,spike,temp_c,True,1.0
+правила,117,spike,temp_c,True,1.0
+правила,117,stuck,temp_c,True,0.8409090909090909
+правила,117,spike,temp_c,True,1.0
+правила,117,dropout,both,True,0.98989898989899
+правила,117,spike,temp_c,True,0.5
+правила,117,spike,co2_ppm,True,1.0
+правила,117,dropout,both,True,0.9444444444444444
+правила,117,dropout,both,True,0.9915254237288136
+правила,117,dropout,both,True,0.9891304347826086
+правила,117,spike,co2_ppm,True,0.3333333333333333
+правила,117,spike,co2_ppm,True,1.0
+правила,117,stuck,temp_c,True,0.9326923076923077
+правила,117,spike,temp_c,True,0.5
+правила,117,spike,co2_ppm,True,1.0
+правила,117,stuck,co2_ppm,True,0.8923076923076924
+правила,117,bias,temp_c,True,0.9830866807610994
+правила,117,drift,co2_ppm,False,0.0
+правила,117,dropout,both,True,0.9761904761904762
+правила,117,drift,co2_ppm,False,0.0
+правила,117,stuck,co2_ppm,True,0.9404255319148936
+правила,117,bias,co2_ppm,False,0.0
+правила,117,spike,co2_ppm,True,1.0
+правила,117,bias,temp_c,True,0.9735099337748344
+правила,117,bias,co2_ppm,False,0.0
+правила,117,spike,co2_ppm,True,1.0
+правила,117,spike,co2_ppm,True,0.3333333333333333
+правила,117,spike,co2_ppm,True,1.0
+правила,117,spike,co2_ppm,True,1.0
+правила,117,stuck,co2_ppm,True,0.8333333333333334
+правила,117,spike,co2_ppm,True,1.0
+правила,117,dropout,both,True,0.9900990099009901
+zscore,117,drift,co2_ppm,False,0.0
+zscore,117,drift,temp_c,True,0.5657311669128509
+zscore,117,stuck,co2_ppm,False,0.0
+zscore,117,bias,co2_ppm,True,0.030303030303030304
+zscore,117,spike,temp_c,True,1.0
+zscore,117,spike,temp_c,True,1.0
+zscore,117,stuck,temp_c,False,0.0
+zscore,117,spike,temp_c,True,1.0
+zscore,117,dropout,both,False,0.0
+zscore,117,spike,temp_c,True,1.0
+zscore,117,spike,co2_ppm,True,0.5
+zscore,117,dropout,both,False,0.0
+zscore,117,dropout,both,False,0.0
+zscore,117,dropout,both,False,0.0
+zscore,117,spike,co2_ppm,True,0.3333333333333333
+zscore,117,spike,co2_ppm,True,1.0
+zscore,117,stuck,temp_c,False,0.0
+zscore,117,spike,temp_c,True,0.5
+zscore,117,spike,co2_ppm,True,0.5
+zscore,117,stuck,co2_ppm,False,0.0
+zscore,117,bias,temp_c,True,0.9936575052854123
+zscore,117,drift,co2_ppm,True,0.05432595573440644
+zscore,117,dropout,both,False,0.0
+zscore,117,drift,co2_ppm,True,0.0017452006980802793
+zscore,117,stuck,co2_ppm,False,0.0
+zscore,117,bias,co2_ppm,True,0.004901960784313725
+zscore,117,spike,co2_ppm,True,0.3333333333333333
+zscore,117,bias,temp_c,True,0.9867549668874173
+zscore,117,bias,co2_ppm,True,0.003257328990228013
+zscore,117,spike,co2_ppm,True,0.5
+zscore,117,spike,co2_ppm,True,0.3333333333333333
+zscore,117,spike,co2_ppm,True,1.0
+zscore,117,spike,co2_ppm,True,1.0
+zscore,117,stuck,co2_ppm,False,0.0
+zscore,117,spike,co2_ppm,True,1.0
+zscore,117,dropout,both,False,0.0
+iforest,117,drift,co2_ppm,False,0.0
+iforest,117,drift,temp_c,True,0.019202363367799114
+iforest,117,stuck,co2_ppm,False,0.0
+iforest,117,bias,co2_ppm,True,0.06313131313131314
+iforest,117,spike,temp_c,True,1.0
+iforest,117,spike,temp_c,True,1.0
+iforest,117,stuck,temp_c,False,0.0
+iforest,117,spike,temp_c,True,1.0
+iforest,117,dropout,both,False,0.0
+iforest,117,spike,temp_c,True,1.0
+iforest,117,spike,co2_ppm,True,0.5
+iforest,117,dropout,both,False,0.0
+iforest,117,dropout,both,False,0.0
+iforest,117,dropout,both,False,0.0
+iforest,117,spike,co2_ppm,True,0.3333333333333333
+iforest,117,spike,co2_ppm,True,1.0
+iforest,117,stuck,temp_c,False,0.0
+iforest,117,spike,temp_c,True,0.5
+iforest,117,spike,co2_ppm,True,0.5
+iforest,117,stuck,co2_ppm,False,0.0
+iforest,117,bias,temp_c,False,0.0
+iforest,117,drift,co2_ppm,True,0.12072434607645875
+iforest,117,dropout,both,True,0.6904761904761905
+iforest,117,drift,co2_ppm,False,0.0
+iforest,117,stuck,co2_ppm,False,0.0
+iforest,117,bias,co2_ppm,False,0.0
+iforest,117,spike,co2_ppm,True,0.3333333333333333
+iforest,117,bias,temp_c,True,0.04304635761589404
+iforest,117,bias,co2_ppm,False,0.0
+iforest,117,spike,co2_ppm,True,0.5
+iforest,117,spike,co2_ppm,True,0.3333333333333333
+iforest,117,spike,co2_ppm,True,1.0
+iforest,117,spike,co2_ppm,True,1.0
+iforest,117,stuck,co2_ppm,False,0.0
+iforest,117,spike,co2_ppm,True,1.0
+iforest,117,dropout,both,False,0.0
+autoencoder,117,drift,co2_ppm,True,0.0021008403361344537
+autoencoder,117,drift,temp_c,True,0.8788774002954209
+autoencoder,117,stuck,co2_ppm,False,0.0
+autoencoder,117,bias,co2_ppm,False,0.0
+autoencoder,117,spike,temp_c,True,1.0
+autoencoder,117,spike,temp_c,True,1.0
+autoencoder,117,stuck,temp_c,True,0.23863636363636365
+autoencoder,117,spike,temp_c,True,1.0
+autoencoder,117,dropout,both,False,0.0
+autoencoder,117,spike,temp_c,True,1.0
+autoencoder,117,spike,co2_ppm,False,0.0
+autoencoder,117,dropout,both,False,0.0
+autoencoder,117,dropout,both,False,0.0
+autoencoder,117,dropout,both,False,0.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,stuck,temp_c,False,0.0
+autoencoder,117,spike,temp_c,True,1.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,stuck,co2_ppm,False,0.0
+autoencoder,117,bias,temp_c,True,1.0
+autoencoder,117,drift,co2_ppm,False,0.0
+autoencoder,117,dropout,both,True,0.023809523809523808
+autoencoder,117,drift,co2_ppm,False,0.0
+autoencoder,117,stuck,co2_ppm,False,0.0
+autoencoder,117,bias,co2_ppm,False,0.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,bias,temp_c,True,1.0
+autoencoder,117,bias,co2_ppm,False,0.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,stuck,co2_ppm,False,0.0
+autoencoder,117,spike,co2_ppm,True,1.0
+autoencoder,117,dropout,both,False,0.0
+правила + autoencoder,117,drift,co2_ppm,True,0.0021008403361344537
+правила + autoencoder,117,drift,temp_c,True,0.8788774002954209
+правила + autoencoder,117,stuck,co2_ppm,True,0.9078947368421053
+правила + autoencoder,117,bias,co2_ppm,False,0.0
+правила + autoencoder,117,spike,temp_c,True,1.0
+правила + autoencoder,117,spike,temp_c,True,1.0
+правила + autoencoder,117,stuck,temp_c,True,0.8409090909090909
+правила + autoencoder,117,spike,temp_c,True,1.0
+правила + autoencoder,117,dropout,both,True,0.98989898989899
+правила + autoencoder,117,spike,temp_c,True,1.0
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,dropout,both,True,0.9444444444444444
+правила + autoencoder,117,dropout,both,True,0.9915254237288136
+правила + autoencoder,117,dropout,both,True,0.9891304347826086
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,stuck,temp_c,True,0.9326923076923077
+правила + autoencoder,117,spike,temp_c,True,1.0
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,stuck,co2_ppm,True,0.8923076923076924
+правила + autoencoder,117,bias,temp_c,True,1.0
+правила + autoencoder,117,drift,co2_ppm,False,0.0
+правила + autoencoder,117,dropout,both,True,0.9761904761904762
+правила + autoencoder,117,drift,co2_ppm,False,0.0
+правила + autoencoder,117,stuck,co2_ppm,True,0.9404255319148936
+правила + autoencoder,117,bias,co2_ppm,False,0.0
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,bias,temp_c,True,1.0
+правила + autoencoder,117,bias,co2_ppm,False,0.0
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,stuck,co2_ppm,True,0.8333333333333334
+правила + autoencoder,117,spike,co2_ppm,True,1.0
+правила + autoencoder,117,dropout,both,True,0.9900990099009901
+правила,118,dropout,both,True,0.9913793103448276
+правила,118,stuck,co2_ppm,True,0.9096774193548387
+правила,118,stuck,co2_ppm,True,0.9383259911894273
+правила,118,spike,co2_ppm,True,0.5
+правила,118,bias,co2_ppm,False,0.0
+правила,118,spike,temp_c,True,1.0
+правила,118,spike,co2_ppm,True,1.0
+правила,118,stuck,temp_c,True,0.9383886255924171
+правила,118,spike,co2_ppm,True,1.0
+правила,118,spike,temp_c,True,0.3333333333333333
+правила,118,spike,temp_c,True,1.0
+правила,118,spike,temp_c,True,0.5
+правила,118,dropout,both,True,0.9743589743589743
+правила,118,spike,temp_c,True,1.0
+правила,118,spike,co2_ppm,True,0.5
+правила,118,dropout,both,True,0.96
+правила,118,spike,temp_c,True,0.3333333333333333
+правила,118,spike,co2_ppm,True,1.0
+правила,118,bias,temp_c,True,0.9780821917808219
+правила,118,stuck,co2_ppm,True,0.9388646288209607
+правила,118,spike,co2_ppm,True,1.0
+правила,118,drift,temp_c,True,0.35334476843910806
+правила,118,drift,temp_c,True,0.266839378238342
+правила,118,drift,temp_c,True,0.43523316062176165
+правила,118,spike,co2_ppm,True,1.0
+правила,118,stuck,co2_ppm,True,0.9096774193548387
+правила,118,spike,temp_c,True,1.0
+правила,118,bias,co2_ppm,True,0.018867924528301886
+правила,118,dropout,both,True,0.9871794871794872
+правила,118,spike,co2_ppm,True,0.3333333333333333
+правила,118,dropout,both,True,0.9090909090909091
+правила,118,drift,temp_c,True,0.4513422818791946
+правила,118,bias,co2_ppm,True,0.010416666666666666
+правила,118,stuck,temp_c,True,0.8923076923076924
+правила,118,dropout,both,True,0.9772727272727273
+правила,118,bias,temp_c,True,0.9753846153846154
+zscore,118,dropout,both,False,0.0
+zscore,118,stuck,co2_ppm,False,0.0
+zscore,118,stuck,co2_ppm,False,0.0
+zscore,118,spike,co2_ppm,True,0.5
+zscore,118,bias,co2_ppm,True,0.025157232704402517
+zscore,118,spike,temp_c,True,1.0
+zscore,118,spike,co2_ppm,True,0.5
+zscore,118,stuck,temp_c,False,0.0
+zscore,118,spike,co2_ppm,True,0.3333333333333333
+zscore,118,spike,temp_c,True,0.3333333333333333
+zscore,118,spike,temp_c,True,1.0
+zscore,118,spike,temp_c,True,0.5
+zscore,118,dropout,both,False,0.0
+zscore,118,spike,temp_c,True,1.0
+zscore,118,spike,co2_ppm,True,0.5
+zscore,118,dropout,both,False,0.0
+zscore,118,spike,temp_c,True,0.3333333333333333
+zscore,118,spike,co2_ppm,True,1.0
+zscore,118,bias,temp_c,True,0.9917808219178083
+zscore,118,stuck,co2_ppm,False,0.0
+zscore,118,spike,co2_ppm,True,0.3333333333333333
+zscore,118,drift,temp_c,True,0.47684391080617494
+zscore,118,drift,temp_c,True,0.41968911917098445
+zscore,118,drift,temp_c,True,0.5872193436960277
+zscore,118,spike,co2_ppm,True,1.0
+zscore,118,stuck,co2_ppm,False,0.0
+zscore,118,spike,temp_c,True,1.0
+zscore,118,bias,co2_ppm,True,0.0026954177897574125
+zscore,118,dropout,both,False,0.0
+zscore,118,spike,co2_ppm,True,0.3333333333333333
+zscore,118,dropout,both,False,0.0
+zscore,118,drift,temp_c,True,0.5419463087248322
+zscore,118,bias,co2_ppm,True,0.005208333333333333
+zscore,118,stuck,temp_c,False,0.0
+zscore,118,dropout,both,False,0.0
+zscore,118,bias,temp_c,True,0.9907692307692307
+iforest,118,dropout,both,False,0.0
+iforest,118,stuck,co2_ppm,False,0.0
+iforest,118,stuck,co2_ppm,False,0.0
+iforest,118,spike,co2_ppm,True,0.5
+iforest,118,bias,co2_ppm,True,0.04612159329140461
+iforest,118,spike,temp_c,True,1.0
+iforest,118,spike,co2_ppm,True,0.5
+iforest,118,stuck,temp_c,False,0.0
+iforest,118,spike,co2_ppm,True,0.3333333333333333
+iforest,118,spike,temp_c,True,0.3333333333333333
+iforest,118,spike,temp_c,True,1.0
+iforest,118,spike,temp_c,True,1.0
+iforest,118,dropout,both,False,0.0
+iforest,118,spike,temp_c,True,1.0
+iforest,118,spike,co2_ppm,True,1.0
+iforest,118,dropout,both,False,0.0
+iforest,118,spike,temp_c,False,0.0
+iforest,118,spike,co2_ppm,True,1.0
+iforest,118,bias,temp_c,True,0.052054794520547946
+iforest,118,stuck,co2_ppm,False,0.0
+iforest,118,spike,co2_ppm,True,0.3333333333333333
+iforest,118,drift,temp_c,False,0.0
+iforest,118,drift,temp_c,True,0.007772020725388601
+iforest,118,drift,temp_c,True,0.06563039723661486
+iforest,118,spike,co2_ppm,True,1.0
+iforest,118,stuck,co2_ppm,False,0.0
+iforest,118,spike,temp_c,True,1.0
+iforest,118,bias,co2_ppm,False,0.0
+iforest,118,dropout,both,False,0.0
+iforest,118,spike,co2_ppm,True,0.6666666666666666
+iforest,118,dropout,both,False,0.0
+iforest,118,drift,temp_c,False,0.0
+iforest,118,bias,co2_ppm,False,0.0
+iforest,118,stuck,temp_c,False,0.0
+iforest,118,dropout,both,False,0.0
+iforest,118,bias,temp_c,True,0.003076923076923077
+autoencoder,118,dropout,both,False,0.0
+autoencoder,118,stuck,co2_ppm,False,0.0
+autoencoder,118,stuck,co2_ppm,False,0.0
+autoencoder,118,spike,co2_ppm,False,0.0
+autoencoder,118,bias,co2_ppm,False,0.0
+autoencoder,118,spike,temp_c,True,1.0
+autoencoder,118,spike,co2_ppm,True,1.0
+autoencoder,118,stuck,temp_c,False,0.0
+autoencoder,118,spike,co2_ppm,False,0.0
+autoencoder,118,spike,temp_c,True,1.0
+autoencoder,118,spike,temp_c,True,1.0
+autoencoder,118,spike,temp_c,True,1.0
+autoencoder,118,dropout,both,True,0.6153846153846154
+autoencoder,118,spike,temp_c,True,1.0
+autoencoder,118,spike,co2_ppm,True,1.0
+autoencoder,118,dropout,both,False,0.0
+autoencoder,118,spike,temp_c,True,1.0
+autoencoder,118,spike,co2_ppm,True,1.0
+autoencoder,118,bias,temp_c,True,1.0
+autoencoder,118,stuck,co2_ppm,False,0.0
+autoencoder,118,spike,co2_ppm,True,1.0
+autoencoder,118,drift,temp_c,True,0.8267581475128645
+autoencoder,118,drift,temp_c,True,0.7849740932642487
+autoencoder,118,drift,temp_c,True,0.8739205526770294
+autoencoder,118,spike,co2_ppm,False,0.0
+autoencoder,118,stuck,co2_ppm,False,0.0
+autoencoder,118,spike,temp_c,True,1.0
+autoencoder,118,bias,co2_ppm,True,0.0026954177897574125
+autoencoder,118,dropout,both,False,0.0
+autoencoder,118,spike,co2_ppm,True,1.0
+autoencoder,118,dropout,both,False,0.0
+autoencoder,118,drift,temp_c,True,0.8523489932885906
+autoencoder,118,bias,co2_ppm,False,0.0
+autoencoder,118,stuck,temp_c,False,0.0
+autoencoder,118,dropout,both,False,0.0
+autoencoder,118,bias,temp_c,True,1.0
+правила + autoencoder,118,dropout,both,True,0.9913793103448276
+правила + autoencoder,118,stuck,co2_ppm,True,0.9096774193548387
+правила + autoencoder,118,stuck,co2_ppm,True,0.9383259911894273
+правила + autoencoder,118,spike,co2_ppm,True,0.5
+правила + autoencoder,118,bias,co2_ppm,False,0.0
+правила + autoencoder,118,spike,temp_c,True,1.0
+правила + autoencoder,118,spike,co2_ppm,True,1.0
+правила + autoencoder,118,stuck,temp_c,True,0.9383886255924171
+правила + autoencoder,118,spike,co2_ppm,True,1.0
+правила + autoencoder,118,spike,temp_c,True,1.0
+правила + autoencoder,118,spike,temp_c,True,1.0
+правила + autoencoder,118,spike,temp_c,True,1.0
+правила + autoencoder,118,dropout,both,True,0.9743589743589743
+правила + autoencoder,118,spike,temp_c,True,1.0
+правила + autoencoder,118,spike,co2_ppm,True,1.0
+правила + autoencoder,118,dropout,both,True,0.96
+правила + autoencoder,118,spike,temp_c,True,1.0
+правила + autoencoder,118,spike,co2_ppm,True,1.0
+правила + autoencoder,118,bias,temp_c,True,1.0
+правила + autoencoder,118,stuck,co2_ppm,True,0.9388646288209607
+правила + autoencoder,118,spike,co2_ppm,True,1.0
+правила + autoencoder,118,drift,temp_c,True,0.8267581475128645
+правила + autoencoder,118,drift,temp_c,True,0.7849740932642487
+правила + autoencoder,118,drift,temp_c,True,0.8739205526770294
+правила + autoencoder,118,spike,co2_ppm,True,1.0
+правила + autoencoder,118,stuck,co2_ppm,True,0.9096774193548387
+правила + autoencoder,118,spike,temp_c,True,1.0
+правила + autoencoder,118,bias,co2_ppm,True,0.0215633423180593
+правила + autoencoder,118,dropout,both,True,0.9871794871794872
+правила + autoencoder,118,spike,co2_ppm,True,1.0
+правила + autoencoder,118,dropout,both,True,0.9090909090909091
+правила + autoencoder,118,drift,temp_c,True,0.8523489932885906
+правила + autoencoder,118,bias,co2_ppm,True,0.010416666666666666
+правила + autoencoder,118,stuck,temp_c,True,0.8923076923076924
+правила + autoencoder,118,dropout,both,True,0.9772727272727273
+правила + autoencoder,118,bias,temp_c,True,1.0
+правила,119,spike,temp_c,True,1.0
+правила,119,bias,temp_c,True,0.9601990049751243
+правила,119,dropout,both,True,0.9285714285714286
+правила,119,spike,temp_c,True,1.0
+правила,119,spike,temp_c,True,0.3333333333333333
+правила,119,spike,co2_ppm,True,0.3333333333333333
+правила,119,stuck,co2_ppm,True,0.9130434782608695
+правила,119,drift,co2_ppm,False,0.0
+правила,119,stuck,co2_ppm,True,0.9285714285714286
+правила,119,bias,co2_ppm,False,0.0
+правила,119,dropout,both,True,0.990990990990991
+правила,119,spike,temp_c,True,0.3333333333333333
+правила,119,dropout,both,True,0.9914529914529915
+правила,119,spike,co2_ppm,True,1.0
+правила,119,spike,co2_ppm,True,1.0
+правила,119,drift,co2_ppm,False,0.0
+правила,119,spike,co2_ppm,True,1.0
+правила,119,spike,co2_ppm,True,1.0
+правила,119,dropout,both,True,0.984375
+правила,119,dropout,both,True,0.9855072463768116
+правила,119,spike,co2_ppm,True,0.3333333333333333
+правила,119,stuck,co2_ppm,True,0.9306930693069307
+правила,119,spike,temp_c,True,0.3333333333333333
+правила,119,spike,temp_c,True,1.0
+правила,119,dropout,both,True,0.9894736842105263
+правила,119,stuck,temp_c,True,0.7777777777777778
+правила,119,stuck,temp_c,True,0.9270833333333334
+правила,119,bias,temp_c,True,0.9831932773109243
+правила,119,drift,temp_c,True,0.07847533632286996
+правила,119,spike,temp_c,True,0.5
+правила,119,bias,co2_ppm,False,0.0
+правила,119,drift,temp_c,True,0.41566265060240964
+правила,119,spike,temp_c,True,1.0
+правила,119,bias,temp_c,True,0.9567567567567568
+правила,119,stuck,temp_c,True,0.9051094890510949
+правила,119,spike,co2_ppm,True,1.0
+zscore,119,spike,temp_c,True,1.0
+zscore,119,bias,temp_c,True,0.9850746268656716
+zscore,119,dropout,both,False,0.0
+zscore,119,spike,temp_c,True,1.0
+zscore,119,spike,temp_c,True,0.3333333333333333
+zscore,119,spike,co2_ppm,True,0.3333333333333333
+zscore,119,stuck,co2_ppm,False,0.0
+zscore,119,drift,co2_ppm,False,0.0
+zscore,119,stuck,co2_ppm,False,0.0
+zscore,119,bias,co2_ppm,True,0.03021978021978022
+zscore,119,dropout,both,False,0.0
+zscore,119,spike,temp_c,True,0.3333333333333333
+zscore,119,dropout,both,False,0.0
+zscore,119,spike,co2_ppm,True,0.5
+zscore,119,spike,co2_ppm,True,1.0
+zscore,119,drift,co2_ppm,False,0.0
+zscore,119,spike,co2_ppm,True,1.0
+zscore,119,spike,co2_ppm,True,0.3333333333333333
+zscore,119,dropout,both,False,0.0
+zscore,119,dropout,both,False,0.0
+zscore,119,spike,co2_ppm,True,0.3333333333333333
+zscore,119,stuck,co2_ppm,False,0.0
+zscore,119,spike,temp_c,True,0.3333333333333333
+zscore,119,spike,temp_c,True,1.0
+zscore,119,dropout,both,False,0.0
+zscore,119,stuck,temp_c,True,0.8571428571428571
+zscore,119,stuck,temp_c,True,0.19791666666666666
+zscore,119,bias,temp_c,True,0.9936974789915967
+zscore,119,drift,temp_c,True,0.2825112107623318
+zscore,119,spike,temp_c,True,0.5
+zscore,119,bias,co2_ppm,True,0.0028653295128939827
+zscore,119,drift,temp_c,True,0.5020080321285141
+zscore,119,spike,temp_c,True,1.0
+zscore,119,bias,temp_c,True,0.9837837837837838
+zscore,119,stuck,temp_c,False,0.0
+zscore,119,spike,co2_ppm,True,0.5
+iforest,119,spike,temp_c,True,1.0
+iforest,119,bias,temp_c,True,0.06467661691542288
+iforest,119,dropout,both,False,0.0
+iforest,119,spike,temp_c,False,0.0
+iforest,119,spike,temp_c,True,1.0
+iforest,119,spike,co2_ppm,True,1.0
+iforest,119,stuck,co2_ppm,False,0.0
+iforest,119,drift,co2_ppm,False,0.0
+iforest,119,stuck,co2_ppm,False,0.0
+iforest,119,bias,co2_ppm,True,0.07967032967032966
+iforest,119,dropout,both,False,0.0
+iforest,119,spike,temp_c,True,1.0
+iforest,119,dropout,both,False,0.0
+iforest,119,spike,co2_ppm,True,0.5
+iforest,119,spike,co2_ppm,True,1.0
+iforest,119,drift,co2_ppm,True,0.006896551724137931
+iforest,119,spike,co2_ppm,True,1.0
+iforest,119,spike,co2_ppm,True,0.3333333333333333
+iforest,119,dropout,both,False,0.0
+iforest,119,dropout,both,False,0.0
+iforest,119,spike,co2_ppm,True,0.3333333333333333
+iforest,119,stuck,co2_ppm,False,0.0
+iforest,119,spike,temp_c,True,1.0
+iforest,119,spike,temp_c,True,1.0
+iforest,119,dropout,both,False,0.0
+iforest,119,stuck,temp_c,True,0.9047619047619048
+iforest,119,stuck,temp_c,False,0.0
+iforest,119,bias,temp_c,True,0.029411764705882353
+iforest,119,drift,temp_c,False,0.0
+iforest,119,spike,temp_c,False,0.0
+iforest,119,bias,co2_ppm,False,0.0
+iforest,119,drift,temp_c,False,0.0
+iforest,119,spike,temp_c,False,0.0
+iforest,119,bias,temp_c,True,0.005405405405405406
+iforest,119,stuck,temp_c,False,0.0
+iforest,119,spike,co2_ppm,True,1.0
+autoencoder,119,spike,temp_c,True,1.0
+autoencoder,119,bias,temp_c,True,1.0
+autoencoder,119,dropout,both,False,0.0
+autoencoder,119,spike,temp_c,True,1.0
+autoencoder,119,spike,temp_c,True,1.0
+autoencoder,119,spike,co2_ppm,True,1.0
+autoencoder,119,stuck,co2_ppm,False,0.0
+autoencoder,119,drift,co2_ppm,True,0.0044943820224719105
+autoencoder,119,stuck,co2_ppm,False,0.0
+autoencoder,119,bias,co2_ppm,True,0.0027472527472527475
+autoencoder,119,dropout,both,False,0.0
+autoencoder,119,spike,temp_c,True,1.0
+autoencoder,119,dropout,both,False,0.0
+autoencoder,119,spike,co2_ppm,True,1.0
+autoencoder,119,spike,co2_ppm,True,1.0
+autoencoder,119,drift,co2_ppm,False,0.0
+autoencoder,119,spike,co2_ppm,True,1.0
+autoencoder,119,spike,co2_ppm,True,1.0
+autoencoder,119,dropout,both,False,0.0
+autoencoder,119,dropout,both,False,0.0
+autoencoder,119,spike,co2_ppm,True,0.6666666666666666
+autoencoder,119,stuck,co2_ppm,False,0.0
+autoencoder,119,spike,temp_c,True,1.0
+autoencoder,119,spike,temp_c,True,1.0
+autoencoder,119,dropout,both,False,0.0
+autoencoder,119,stuck,temp_c,True,0.8412698412698413
+autoencoder,119,stuck,temp_c,True,0.22395833333333334
+autoencoder,119,bias,temp_c,True,1.0
+autoencoder,119,drift,temp_c,True,0.7802690582959642
+autoencoder,119,spike,temp_c,True,1.0
+autoencoder,119,bias,co2_ppm,False,0.0
+autoencoder,119,drift,temp_c,True,0.8433734939759037
+autoencoder,119,spike,temp_c,True,1.0
+autoencoder,119,bias,temp_c,True,1.0
+autoencoder,119,stuck,temp_c,False,0.0
+autoencoder,119,spike,co2_ppm,True,1.0
+правила + autoencoder,119,spike,temp_c,True,1.0
+правила + autoencoder,119,bias,temp_c,True,1.0
+правила + autoencoder,119,dropout,both,True,0.9285714285714286
+правила + autoencoder,119,spike,temp_c,True,1.0
+правила + autoencoder,119,spike,temp_c,True,1.0
+правила + autoencoder,119,spike,co2_ppm,True,1.0
+правила + autoencoder,119,stuck,co2_ppm,True,0.9130434782608695
+правила + autoencoder,119,drift,co2_ppm,True,0.0044943820224719105
+правила + autoencoder,119,stuck,co2_ppm,True,0.9285714285714286
+правила + autoencoder,119,bias,co2_ppm,True,0.0027472527472527475
+правила + autoencoder,119,dropout,both,True,0.990990990990991
+правила + autoencoder,119,spike,temp_c,True,1.0
+правила + autoencoder,119,dropout,both,True,0.9914529914529915
+правила + autoencoder,119,spike,co2_ppm,True,1.0
+правила + autoencoder,119,spike,co2_ppm,True,1.0
+правила + autoencoder,119,drift,co2_ppm,False,0.0
+правила + autoencoder,119,spike,co2_ppm,True,1.0
+правила + autoencoder,119,spike,co2_ppm,True,1.0
+правила + autoencoder,119,dropout,both,True,0.984375
+правила + autoencoder,119,dropout,both,True,0.9855072463768116
+правила + autoencoder,119,spike,co2_ppm,True,1.0
+правила + autoencoder,119,stuck,co2_ppm,True,0.9306930693069307
+правила + autoencoder,119,spike,temp_c,True,1.0
+правила + autoencoder,119,spike,temp_c,True,1.0
+правила + autoencoder,119,dropout,both,True,0.9894736842105263
+правила + autoencoder,119,stuck,temp_c,True,0.8412698412698413
+правила + autoencoder,119,stuck,temp_c,True,0.9270833333333334
+правила + autoencoder,119,bias,temp_c,True,1.0
+правила + autoencoder,119,drift,temp_c,True,0.7802690582959642
+правила + autoencoder,119,spike,temp_c,True,1.0
+правила + autoencoder,119,bias,co2_ppm,False,0.0
+правила + autoencoder,119,drift,temp_c,True,0.8433734939759037
+правила + autoencoder,119,spike,temp_c,True,1.0
+правила + autoencoder,119,bias,temp_c,True,1.0
+правила + autoencoder,119,stuck,temp_c,True,0.9051094890510949
+правила + autoencoder,119,spike,co2_ppm,True,1.0
